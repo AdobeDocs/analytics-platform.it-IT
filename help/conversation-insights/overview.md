@@ -30,12 +30,12 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: b8df7948f34976921078790fe74b57bf4489173b
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1179'
 ht-degree: 1%
 ---
-# Approfondimenti conversazione
+# Insight conversazionali
 
 {{release-limited-testing}}
 
@@ -59,6 +59,11 @@ Con Conversation Insights sei in grado di capire:
 * Impatto delle conversazioni sui KPI.
 
 Puoi determinare le prestazioni degli agenti rispetto alle direttive, la loro aderenza alle linee guida del marchio e se i risultati giustificano il costo di gestione degli agenti.
+
+>[!IMPORTANT]
+>
+>L’utente è responsabile di garantire che i dati di conversazione forniti ad Adobe siano conformi agli obblighi applicabili in materia di privacy e protezione dei dati, inclusa la rimozione o altri indirizzi di informazioni personali (PII, personally identifiable information) laddove richiesto. Adobe non esegue la scansione dei dati di conversazione per rilevare PII o altre informazioni riservate e non rimuove, rimuove o rimuove automaticamente tali informazioni dai dati forniti.
+
 
 
 ## Concetti
@@ -176,7 +181,7 @@ Conversation Insights si basa su tre funzionalità principali:
 * **Estrazione dei segnali e fusione delle conversazioni**: trasforma i prompt e le risposte non strutturati (noti anche come svolte) in punti dati da segnalare, come intento e sentiment. Gli utenti possono creare rapporti su questi punti di dati su larga scala.
 * **Generazione rapporti**: per determinare l&#39;efficacia e il ROI di un agente, analizzare le conversazioni su larga scala nel contesto del percorso di clienti.
 
-Il processo complessivo di raccolta dei dati, estrazione del segnale e fusione delle conversazioni è descritto di seguito.
+Il processo complessivo di raccolta dei dati, estrazione del segnale e fusione delle conversazioni è descritto nella sezione seguente.
 
 ![Illustrazione del funzionamento di Conversation Insights](assets/conversation-insights.png){zoomable="yes"}
 
