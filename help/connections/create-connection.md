@@ -205,7 +205,7 @@ L’esperienza del flusso di lavoro di creazione e modifica delle connessioni po
 
 >[!BEGINSHADEBOX]
 
-Vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Connetti a origini dati](https://experienceleague.adobe.com/it/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} per un video dimostrativo.
+Vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Connetti a origini dati](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} per un video dimostrativo.
 
 >[!ENDSHADEBOX]
 
@@ -273,8 +273,8 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
    | **[!UICONTROL ID persona]** | ID persona utilizzato per supportare la generazione di rapporti basati su persone per il set di dati. |
    | **[!UICONTROL Chiave]** | La chiave utilizzata per un set di dati di ricerca. |
    | **[!UICONTROL Chiave corrispondente]** | La chiave corrispondente utilizzata per un set di dati di ricerca. |
-   | **[!UICONTROL Importa nuovi dati]** | Stato dell’importazione di nuovi dati per il set di dati: <p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _Attivo]**&#x200B;se il set di dati è configurato per l’importazione di nuovi dati e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _x Disattivato_]** se il set di dati è configurato per non importare nuovi dati. |
-   | **[!UICONTROL Retrocompilazione dei dati]** | Stato dei dati di retrocompilazione per il set di dati.<p>![Stato rosso](assets/status-red.svg)   **[!UICONTROL _x _retrocompilazioni non riuscite]**&#x200B;per il numero di retrocompilazioni non riuscite,<p>![Stato rosso](assets/status-orange.svg)   **[!UICONTROL _x _retrocompilazioni in elaborazione]**&#x200B;per il numero di retrocompilazioni in elaborazione,<p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _retrocompilazioni completate]**&#x200B;per il numero di retrocompilazioni completate e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _Disattivato_]** se non è configurata alcuna retrocompilazione. |
+   | **[!UICONTROL Importa nuovi dati]** | Stato dell’importazione di nuovi dati per il set di dati: <p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _Attivo]**se il set di dati è configurato per l’importazione di nuovi dati e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _x Disattivato_]** se il set di dati è configurato per non importare nuovi dati. |
+   | **[!UICONTROL Retrocompilazione dei dati]** | Stato dei dati di retrocompilazione per il set di dati.<p>![Stato rosso](assets/status-red.svg)   **[!UICONTROL _x _retrocompilazioni non riuscite]**per il numero di retrocompilazioni non riuscite,<p>![Stato rosso](assets/status-orange.svg)   **[!UICONTROL _x _retrocompilazioni in elaborazione]**per il numero di retrocompilazioni in elaborazione,<p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _retrocompilazioni completate]**per il numero di retrocompilazioni completate e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _Disattivato_]** se non è configurata alcuna retrocompilazione. |
 
    Puoi cercare un set di dati specifico utilizzando il campo di ![ricerca](/help/assets/icons/Search.svg).
 
@@ -319,8 +319,8 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
    | **[!UICONTROL ID persona]** | ID persona utilizzato per supportare la generazione di rapporti basati su persone per il set di dati. |
    | **[!UICONTROL Chiave]** | La chiave utilizzata per un set di dati di ricerca. |
    | **[!UICONTROL Chiave corrispondente]** | La chiave corrispondente utilizzata per un set di dati di ricerca. |
-   | **[!UICONTROL Importa nuovi dati]** | Stato dell’importazione di nuovi dati per il set di dati: <p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _Attivo]**&#x200B;se il set di dati è configurato per l’importazione di nuovi dati e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _x Disattivato_]** se il set di dati è configurato per non importare nuovi dati. |
-   | **[!UICONTROL Retrocompilazione dei dati]** | Stato dei dati di retrocompilazione per il set di dati.<p>![Stato rosso](assets/status-red.svg)   **[!UICONTROL _x _retrocompilazioni non riuscite]**&#x200B;per il numero di retrocompilazioni non riuscite,<p>![Stato rosso](assets/status-orange.svg)   **[!UICONTROL _x _retrocompilazioni in elaborazione]**&#x200B;per il numero di retrocompilazioni in elaborazione,<p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _retrocompilazioni completate]**&#x200B;per il numero di retrocompilazioni completate e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _Disattivato_]** se non è configurata alcuna retrocompilazione. |
+   | **[!UICONTROL Importa nuovi dati]** | Stato dell’importazione di nuovi dati per il set di dati: <p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _Attivo]**se il set di dati è configurato per l’importazione di nuovi dati e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _x Disattivato_]** se il set di dati è configurato per non importare nuovi dati. |
+   | **[!UICONTROL Retrocompilazione dei dati]** | Stato dei dati di retrocompilazione per il set di dati.<p>![Stato rosso](assets/status-red.svg)   **[!UICONTROL _x _retrocompilazioni non riuscite]**per il numero di retrocompilazioni non riuscite,<p>![Stato rosso](assets/status-orange.svg)   **[!UICONTROL _x _retrocompilazioni in elaborazione]**per il numero di retrocompilazioni in elaborazione,<p>![Stato verde](assets/status-green.svg)   **[!UICONTROL _x _retrocompilazioni completate]**per il numero di retrocompilazioni completate e<p>![Stato grigio](assets/status-gray.svg)   **[!UICONTROL _Disattivato_]** se non è configurata alcuna retrocompilazione. |
 
    Puoi cercare un set di dati specifico utilizzando il campo di ![ricerca](/help/assets/icons/Search.svg).
 
@@ -344,7 +344,7 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
 >[!CONTEXTUALHELP]
 >id="cja_connection_optionalcontainers"
 >title="Contenitori opzionali"
->abstract="Seleziona contenitori aggiuntivi.<br/><br/>**[!UICONTROL Account globale &#x200B;]**: consente la configurazione di account globali in una connessione.<br/>**[!UICONTROL Opportunità]**: consente la configurazione di opportunità in una connessione.<br/>**[!UICONTROL Gruppo acquisti &#x200B;]**: abilita la configurazione dei gruppi di acquisto in una connessione."
+>abstract="Seleziona contenitori aggiuntivi.<br/><br/>**[!UICONTROL Account globale ]**: consente la configurazione di account globali in una connessione.<br/>**[!UICONTROL Opportunità]**: consente la configurazione di opportunità in una connessione.<br/>**[!UICONTROL Gruppo acquisti ]**: abilita la configurazione dei gruppi di acquisto in una connessione."
 
 >[!CONTEXTUALHELP]
 >id="cja_connection_accountid"
@@ -409,7 +409,7 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
 >[!CONTEXTUALHELP]
 >id="connection_optionalcontainers"
 >title="Contenitori opzionali"
->abstract="Seleziona contenitori aggiuntivi.<br/><br/>**[!UICONTROL Account globale &#x200B;]**: consente la configurazione di account globali in una connessione.<br/>**[!UICONTROL Opportunità]**: consente la configurazione di opportunità in una connessione.<br/>**[!UICONTROL Gruppo acquisti &#x200B;]**: abilita la configurazione dei gruppi di acquisto in una connessione."
+>abstract="Seleziona contenitori aggiuntivi.<br/><br/>**[!UICONTROL Account globale ]**: consente la configurazione di account globali in una connessione.<br/>**[!UICONTROL Opportunità]**: consente la configurazione di opportunità in una connessione.<br/>**[!UICONTROL Gruppo acquisti ]**: abilita la configurazione dei gruppi di acquisto in una connessione."
 
 >[!CONTEXTUALHELP]
 >id="connection_personid"
@@ -459,7 +459,7 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
 >[!CONTEXTUALHELP]
 >id="connection_matchingkeytype"
 >title="Tipo di chiave di corrispondenza"
->abstract="Seleziona la modalità di unione: in base a una corrispondenza per campo o per contenitore.<br/><br/>**[!UICONTROL Corrispondenza per campo &#x200B;]**: seleziona un campo da unire in uno dei set di dati dell’evento. Se questo elenco è vuoto, probabilmente non hai aggiunto o configurato un set di dati evento.<br/>**[!UICONTROL Corrispondenza per contenitore]**: seleziona un contenitore da utilizzare per l’unione con uno dei set di dati dell’evento."
+>abstract="Seleziona la modalità di unione: in base a una corrispondenza per campo o per contenitore.<br/><br/>**[!UICONTROL Corrispondenza per campo ]**: seleziona un campo da unire in uno dei set di dati dell’evento. Se questo elenco è vuoto, probabilmente non hai aggiunto o configurato un set di dati evento.<br/>**[!UICONTROL Corrispondenza per contenitore]**: seleziona un contenitore da utilizzare per l’unione con uno dei set di dati dell’evento."
 
 >[!CONTEXTUALHELP]
 >id="connection_importnewdata"
@@ -485,37 +485,37 @@ Nella schermata **[!UICONTROL Connessioni]** > **[!UICONTROL *Nome della conness
 >id="connection_stitching_enable"
 >title="Abilitare l’unione di identità"
 >abstract="Abilita l’unione di identità per elevare questo set di dati evento per l’analisi cross-channel."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 >[!CONTEXTUALHELP]
 >id="connection_stitching_dialog"
 >title="Unione delle identità"
 >abstract="L’unione delle identità ricava le informazioni sull’identità utente da un set di dati o dal grafo di identità. Questo processo può includere l’unione di dati utente provenienti da sessioni autenticate e non autenticate.<br/><br/>L’utente è responsabile del rispetto delle leggi e delle normative applicabili. Nell’ambito di tali requisiti di conformità, prima di attivare l’unione delle identità su un set di dati dovrai ottenere le necessarie autorizzazioni degli utenti finali."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 >[!CONTEXTUALHELP]
 >id="connection_persistentid"
 >title="ID persistente"
 >abstract="Seleziona un ID persistente dalle identità disponibili. Un ID persistente è un identificatore disponibile su tutti gli eventi nel set di dati evento."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 >[!CONTEXTUALHELP]
 >id="connection_lookbackwindow"
 >title="Intervallo di ripetizione"
 >abstract="Seleziona il periodo di tempo appropriato per l’intervallo di ripetizione da utilizzare nell’unione delle identità."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 >[!CONTEXTUALHELP]
 >id="connection_namespace_map"
 >title="Mappa di identità dello spazio dei nomi"
 >abstract="Seleziona lo spazio dei nomi da utilizzare per scegliere l’identificatore dalla mappa di identità."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 >[!CONTEXTUALHELP]
 >id="connection_namespace_graph"
 >title="Grafo delle identità dello spazio dei nomi"
 >abstract="Seleziona lo spazio dei nomi da utilizzare per scegliere l’identificatore dal grafo di identità."
->additional-url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
+>additional-url="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" text="Panoramica sull’unione delle identità"
 
 
 ### Tipi di set di dati {#dataset-types}
@@ -532,7 +532,7 @@ Esistono diversi tipi di set di dati: dati [!UICONTROL Evento], dati [!UICONTROL
 |---|---|---|---|---|
 | **[!UICONTROL Evento]** | Dati che rappresentano eventi nel tempo. Ad esempio visite web, interazioni, transazioni, dati POS, dati dei sondaggi, dati ad impression, ecc. Questi dati possono essere ad esempio tipici dati di click-stream, con un ID cliente o un ID cookie e una marca temporale. Con i dati evento, hai la flessibilità di scegliere quale ID usare come ID persona. | L&#39;impostazione avviene automaticamente sulla marca temporale predefinita dagli schemi basati su evento in [!UICONTROL Experience Platform]. | Qualsiasi schema incorporato o personalizzato basato su una classe XDM con il comportamento *Serie temporali*. Alcuni esempi includono *XDM Experience Event* o *XDM Decision Event*. | Puoi scegliere quale ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} desideri includere. Ogni schema di set di dati definito in Experience Platform può avere un proprio set di una o più identità definite e associate a uno spazio dei nomi delle identità. Ognuna di queste identità può essere utilizzata come ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. Alcuni esempi includono ID cookie, ID di unione, ID utente, Codice di tracciamento, ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}, e così via. |
 | **[!UICONTROL Ricerca]** | Ora puoi aggiungere set di dati come ricerche di campi all’interno di tutti i tipi di set di dati: Profilo, Ricerca ed Evento (l’ultimo è sempre stato supportato). Questa funzionalità aggiuntiva estende la capacità di Customer Journey Analytics di supportare modelli di dati complessi, tra cui B2B. Questi dati vengono utilizzati per cercare i valori o le chiavi presenti nei dati Evento, Profilo o Ricerca. Puoi aggiungere fino a tre livelli di ricerca. Ad esempio, puoi caricare dati ricerca per mappare gli ID numerici presenti nei dati evento sui nomi dei prodotti. Per un esempio, consulta l’[esempio B2B](/help/use-cases/b2b/example.md). <br/><br/>**Nota**: <ul><li>[I campi derivati](/help/data-views/derived-fields/derived-fields.md) non possono essere utilizzati come chiavi corrispondenti per le ricerche nelle connessioni.</li><li>Le ricerche di grandi dimensioni non sono supportate per [Chiavi gestite dal cliente](/help/privacy/cmk.md) e [Set di dati ad hoc](#ad-hoc-dataset).</li></ul> | N/D | Qualsiasi schema incorporato o personalizzato basato su una classe XDM con comportamento *Record*, ad eccezione della classe *Profilo individuale XDM*. | N/D |
-| **[!UICONTROL Profilo]** | Dati applicati all’account, a persone, utenti, o clienti nei dati  [!UICONTROL Evento]. Ad esempio, consente di caricare dati di gestione delle relazioni con i clienti riguardanti i tuoi clienti. | N/D | Qualsiasi schema incorporato o personalizzato basato sulla classe *Profilo individuale XDM*. | Puoi scegliere quale ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} desideri includere. Per ogni set di dati (esclusi i set di dati di riepilogo) definito in [!DNL Experience Platform], viene definito anche un proprio set di uno o più ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. Per esempio ID cookie, ID di unione, ID utente, Codice di tracciamento, ID account, e così via.<br>![ID persona &#x200B;](assets/person-id.png)**Nota**: se crei una connessione che include set di dati con ID diversi, comparirà anche nei rapporti. Per unire i set di dati, devi utilizzare lo stesso ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
+| **[!UICONTROL Profilo]** | Dati applicati all’account, a persone, utenti, o clienti nei dati  [!UICONTROL Evento]. Ad esempio, consente di caricare dati di gestione delle relazioni con i clienti riguardanti i tuoi clienti. | N/D | Qualsiasi schema incorporato o personalizzato basato sulla classe *Profilo individuale XDM*. | Puoi scegliere quale ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} desideri includere. Per ogni set di dati (esclusi i set di dati di riepilogo) definito in [!DNL Experience Platform], viene definito anche un proprio set di uno o più ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. Per esempio ID cookie, ID di unione, ID utente, Codice di tracciamento, ID account, e così via.<br>![ID persona ](assets/person-id.png)**Nota**: se crei una connessione che include set di dati con ID diversi, comparirà anche nei rapporti. Per unire i set di dati, devi utilizzare lo stesso ID persona o ID account [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
 | **Riepilogo** | Dati di serie temporali che non sono associati a un singolo ID persona. I dati di riepilogo rappresentano i dati aggregati a un diverso livello di aggregazione, ad esempio le campagne. Puoi utilizzare questi dati in Customer Journey Analytics per supportare vari casi d’uso. Per ulteriori informazioni, consulta [Dati di riepilogo](/help/data-views/summary-data.md). | Viene impostato automaticamente sul campo marca temporale predefinito dagli schemi delle metriche di riepilogo basati sull’evento in Experience Platform. È supportata solo la granularità oraria o giornaliera. | Qualsiasi schema incorporato o personalizzato basato sulla classe *Metriche di riepilogo XDM*. | N/D |
 
 In alternativa, i tipi di set di dati elencati sopra possono essere basati su uno schema ad hoc o relazionale, anziché su uno schema generico basato su XDM.
@@ -560,7 +560,7 @@ Puoi aggiungere uno o più set di dati di Experience Platform quando crei o modi
 
    | Colonna | Descrizione |
    |---|---|
-   | **[!UICONTROL Set di dati]** | Nome del se di dati. Seleziona il nome per indirizzarti al set di dati in Experience Platform. Selezionare ![InfoOutline](/help/assets/icons/InfoOutline.svg) per visualizzare un popup con ulteriori dettagli per il set di dati. Puoi selezionare **[!UICONTROL Modifica in Platform]** per modificare il set di dati direttamente in Experience Platform. |
+   | **[!UICONTROL Set di dati]** | Nome del se di dati. Seleziona il nome per indirizzarti al set di dati in Experience Platform. Select ![InfoOutline](/help/assets/icons/InfoOutline.svg) per visualizzare un popup con ulteriori dettagli per il set di dati. Puoi selezionare **[!UICONTROL Modifica in Platform]** per modificare il set di dati direttamente in Experience Platform. |
    | **[!UICONTROL Tipo di set di dati]** | Il tipo di set di dati: [Evento](#event-dataset), [Profilo](#profile-dataset), [Ricerca](#lookup-dataset), [Riepilogo](#summary-dataset), [Ad hoc](#ad-hoc-dataset) o [Relazionale](#relational-dataset). |
    | **[!UICONTROL Numero di record]** | Totale dei record del mese precedente per il set di dati in Experience Platform. |
    | **[!UICONTROL Schema]** | Lo schema per il set di dati. Seleziona il nome per passare allo schema in Experience Platform. |
@@ -593,11 +593,11 @@ Puoi aggiungere uno o più set di dati di Experience Platform quando crei o modi
    * Per visualizzare gli spazi dei nomi per ciascuna colonna della tabella, abilitare **[!UICONTROL Mostra spazio dei nomi colonna]**.
    * Per eseguire ricerche nei dati di esempio, utilizzare ![Cerca](/help/assets/icons/Search.svg).
    * Per configurare le colonne da visualizzare, selezionare ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>Nella finestra di dialogo **[!UICONTROL Personalizza tabella]**:
-     1. Seleziona le colonne da mostrare nella tabella.
-     1. Selezionare **[!UICONTROL Applica]** per applicare la selezione oppure **[!UICONTROL Annulla]** per annullare la selezione.
+     1. Select le colonne da mostrare nella tabella.
+     1. Select **[!UICONTROL Applica]** per applicare la selezione o **[!UICONTROL Annulla]** per annullare la selezione.
    * Per visualizzare i dati per le colonne che contengono dati di matrice o oggetto, selezionare **[!UICONTROL Valori]**.
 
-   Nel riquadro **[!UICONTROL Informazioni sul set di dati]** sono visualizzati i dettagli relativi al set di dati. Seleziona il valore per **[!UICONTROL Schema]** o **[!UICONTROL Set di dati]** per aprire l&#39;interfaccia pertinente in Experience Platform in una nuova scheda del browser.
+   Nel riquadro **[!UICONTROL Informazioni sul set di dati]** sono visualizzati i dettagli relativi al set di dati. Select il valore per **[!UICONTROL Schema]** o **[!UICONTROL Set di dati]** per aprire l&#39;interfaccia pertinente in Experience Platform in una nuova scheda del browser.
 
    * Per rimuovere un set di dati dalla connessione, selezionare ![RimuoviCerchio](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Rimuovi]**.
    * Per fare un passo indietro, selezionare **[!UICONTROL Indietro]**.
@@ -656,8 +656,8 @@ Per modificare un set di dati già configurato per una connessione, in **[!UICON
 
 #### Per connessioni basate su persone
 
-1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica connessione]**.
-1. Seleziona ![Altro](/help/assets/icons/More.svg) per il set di dati elencato nella tabella del set di dati da modificare.
+1. Select ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica connessione]**.
+1. Select ![Altro](/help/assets/icons/More.svg) per il set di dati elencato nella tabella del set di dati da modificare.
 1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica set di dati]**.
 
 1. In ❶ **[!UICONTROL Impostazioni set di dati]**, configurare le [impostazioni set di dati](#dataset-settings) nella finestra di dialogo **[!UICONTROL Modifica set di dati: _Nome set di dati_]**.
@@ -685,11 +685,11 @@ Per modificare un set di dati già configurato per una connessione, in **[!UICON
    * Per visualizzare gli spazi dei nomi per ciascuna colonna della tabella, abilitare **[!UICONTROL Mostra spazio dei nomi colonna]**.
    * Per eseguire ricerche nei dati di esempio, utilizzare ![Cerca](/help/assets/icons/Search.svg).
    * Per configurare le colonne da visualizzare, selezionare ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>Nella finestra di dialogo **[!UICONTROL Personalizza tabella]**:
-     1. Seleziona le colonne da mostrare nella tabella.
-     1. Selezionare **[!UICONTROL Applica]** per applicare la selezione oppure **[!UICONTROL Annulla]** per annullare la selezione.
+     1. Select le colonne da mostrare nella tabella.
+     1. Select **[!UICONTROL Applica]** per applicare la selezione o **[!UICONTROL Annulla]** per annullare la selezione.
    * Per visualizzare i dati per le colonne che contengono dati di matrice o oggetto, selezionare **[!UICONTROL Valori]**.
 
-   Nel riquadro **[!UICONTROL Informazioni sul set di dati]** sono visualizzati i dettagli relativi al set di dati. Seleziona il valore per **[!UICONTROL Schema]** o **[!UICONTROL Set di dati]** per aprire l&#39;interfaccia pertinente in Experience Platform in una nuova scheda del browser.
+   Nel riquadro **[!UICONTROL Informazioni sul set di dati]** sono visualizzati i dettagli relativi al set di dati. Select il valore per **[!UICONTROL Schema]** o **[!UICONTROL Set di dati]** per aprire l&#39;interfaccia pertinente in Experience Platform in una nuova scheda del browser.
 
    * Per rimuovere un set di dati dalla connessione, selezionare ![RimuoviCerchio](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Rimuovi]**.
    * Per fare un passo indietro, selezionare **[!UICONTROL Indietro]**.
@@ -700,8 +700,8 @@ Per modificare un set di dati già configurato per una connessione, in **[!UICON
 
 #### Per connessioni basate su account
 
-1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica connessione]**.
-1. Seleziona ![Altro](/help/assets/icons/More.svg) per il set di dati elencato nella tabella del set di dati da modificare.
+1. Select ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica connessione]**.
+1. Select ![Altro](/help/assets/icons/More.svg) per il set di dati elencato nella tabella del set di dati da modificare.
 1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica set di dati]**.
 
 1. Configura le [impostazioni del set di dati](#dataset-settings) nella finestra di dialogo **[!UICONTROL Modifica set di dati: _Nome del set di dati_]**.
@@ -760,8 +760,8 @@ Per un set di dati evento in una connessione basata su persona, puoi specificare
 
 | Impostazione | Descrizione |
 | --- | --- |
-| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#use-identity-map-as-a-person-id) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che nello schema non sono definiti ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi.<p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati evento, il record viene ignorato. |
-| **[!UICONTROL Abilita unione identità]** | Selezionare per [abilitare l&#39;unione delle identità](/help/stitching/overview.md) per questo set di dati evento. |
+| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#use-identity-map-as-a-person-id) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che nello schema non sono definiti ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi.<p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati evento, il record viene ignorato. |
+| **[!UICONTROL Abilita unione identità]** | Select per [abilitare l&#39;unione delle identità](/help/stitching/overview.md) per questo set di dati evento. |
 | **[!UICONTROL Marca temporale]** | Questa impostazione viene impostata automaticamente sul campo marca temporale predefinito dagli schemi basati su eventi in Experience Platform. |
 | **[!UICONTROL Tipo di origine dati]** | Seleziona un tipo di origine dati. I tipi di origini dati includono: <ul><li>[!UICONTROL Dati web]</li><li>[!UICONTROL Dati da app mobili]</li><li>[!UICONTROL Dati POS]</li><li>[!UICONTROL Dati CRM]</li><li>[!UICONTROL Dati sondaggio]</li><li>[!UICONTROL Dati del call center]</li><li>[!UICONTROL Dati prodotto]</li><li> [!UICONTROL Dati degli account]</li><li> [!UICONTROL Dati transazione]</li><li>[!UICONTROL Dati di feedback cliente]</li><li> [!UICONTROL Altre]</li></ul>Questo campo viene utilizzato per esaminare i tipi di origini dati in uso. |
 | **[!UICONTROL Descrizione dell’origine dati]** | Descrizione dell’origine dati dopo aver selezionato Altre come tipo di origine dati. |
@@ -777,11 +777,11 @@ Per un set di dati evento in una connessione basata su account, puoi specificare
 
 | Impostazione | Descrizione |
 | --- | --- |
-| **[!UICONTROL ID account globale]** | Applicabile quando hai aggiunto l’account globale come contenitore alla connessione.<br/>Seleziona un ID account globale (l&#39;identificatore univoco di un account) dai campi di identità non di identità o non di persona disponibili definiti nello schema del set di dati in Experience Platform. I valori contenuti vengono utilizzati come identificatori di account univoci a livello di riga, ogni volta che le informazioni sull’ID account correlate non sono disponibili nel set di dati Da persona ad account.  <p>Se un record non contiene un valore per l’identità selezionata come ID account per il set di dati evento, il record viene ignorato. |
+| **[!UICONTROL ID account globale]** | Applicabile quando hai aggiunto l’account globale come contenitore alla connessione.<br/>Select un ID account globale (l&#39;identificatore univoco di un account) dai campi di identità non di identità o non di persona disponibili definiti nello schema del set di dati in Experience Platform. I valori contenuti vengono utilizzati come identificatori di account univoci a livello di riga, ogni volta che le informazioni sull’ID account correlate non sono disponibili nel set di dati Da persona ad account.  <p>Se un record non contiene un valore per l’identità selezionata come ID account per il set di dati evento, il record viene ignorato. |
 | **[!UICONTROL ID account]** | Seleziona un ID account (identificatore univoco per un account) dalle identità disponibili definite nello schema del set di dati in Experience Platform. Applicabile quando non hai aggiunto l’account globale come contenitore alla connessione. |
 | **[!UICONTROL ID opportunità]** | Seleziona un ID opportunità (identificatore univoco per un’opportunità) dalle identità disponibili definite nello schema del set di dati in Experience Platform. |
 | **[!UICONTROL ID gruppo acquisti]** | Seleziona un ID gruppo acquisti (identificatore univoco per un gruppo acquisti) dalle identità disponibili definite nello schema del set di dati in Experience Platform. |
-| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
+| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
 | **[!UICONTROL Marca temporale]** | Questa impostazione viene impostata automaticamente sul campo marca temporale predefinito dagli schemi basati su eventi in Experience Platform. |
 | **[!UICONTROL Tipo di origine dati]** | Seleziona un tipo di origine dati. I tipi di origini dati includono: <ul><li>[!UICONTROL Dati web]</li><li>[!UICONTROL Dati da app mobili]</li><li>[!UICONTROL Dati POS]</li><li>[!UICONTROL Dati CRM]</li><li>[!UICONTROL Dati sondaggio]</li><li>[!UICONTROL Dati del call center]</li><li>[!UICONTROL Dati prodotto]</li><li> [!UICONTROL Dati degli account]</li><li> [!UICONTROL Dati transazione]</li><li>[!UICONTROL Dati di feedback cliente]</li><li> [!UICONTROL Altre]</li></ul>Questo campo viene utilizzato per esaminare i tipi di origini dati in uso. |
 | **[!UICONTROL Descrizione dell’origine dati]** | Descrizione dell’origine dati dopo aver selezionato Altre come tipo di origine dati. |
@@ -798,7 +798,7 @@ Per un set di dati profilo in una connessione basata su persona, puoi specificar
 
 | Impostazione | Descrizione |
 | --- | --- |
-| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, nello schema non viene definito alcun ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. <p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati profilo, il record viene ignorato. |
+| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, nello schema non viene definito alcun ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. <p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati profilo, il record viene ignorato. |
 | **[!UICONTROL Tipo di origine dati]** | Seleziona un tipo di origine dati. I tipi di origini dati includono: <ul><li>[!UICONTROL Dati web]</li><li>[!UICONTROL Dati da app mobili]</li><li>[!UICONTROL Dati POS]</li><li>[!UICONTROL Dati CRM]</li><li>[!UICONTROL Dati sondaggio]</li><li>[!UICONTROL Dati del call center]</li><li>[!UICONTROL Dati prodotto]</li><li> [!UICONTROL Dati degli account]</li><li> [!UICONTROL Dati transazione]</li><li>[!UICONTROL Dati di feedback cliente]</li><li> [!UICONTROL Altre]</li></ul>Questo campo viene utilizzato per esaminare i tipi di origini dati in uso. |
 | **[!UICONTROL Descrizione dell’origine dati]** | Descrizione dell’origine dati dopo aver selezionato Altre come tipo di origine dati. |
 
@@ -810,7 +810,7 @@ Per un set di dati profilo in una connessione basata su account, puoi specificar
 
 | Impostazione | Descrizione |
 | --- | --- |
-| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, nello schema non viene definito alcun ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. <p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati profilo, il record viene ignorato. |
+| **[!UICONTROL ID persona]** | Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Consulta [Utilizzare Identity Map come ID persona](#id-map) per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, nello schema non viene definito alcun ID persona. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. <p>Se un record non contiene un valore per l’identità selezionata come ID persona per il set di dati profilo, il record viene ignorato. |
 | **[!UICONTROL Campo account globale]** | Seleziona un campo account globale per supportare la generazione di rapporti basati su account per il set di dati dal menu a discesa delle identità disponibili. Applicabile quando hai aggiunto l’account globale come contenitore alla connessione. |
 | **[!UICONTROL Campo account]** | Seleziona un campo account per supportare la generazione di rapporti basati su account per il set di dati dal menu a discesa delle identità disponibili. Applicabile quando non hai aggiunto l’account globale come contenitore alla connessione. |
 | **[!UICONTROL Tipo di origine dati]** | Seleziona un tipo di origine dati. I tipi di origini dati includono: <ul><li>[!UICONTROL Dati web]</li><li>[!UICONTROL Dati da app mobili]</li><li>[!UICONTROL Dati POS]</li><li>[!UICONTROL Dati CRM]</li><li>[!UICONTROL Dati sondaggio]</li><li>[!UICONTROL Dati del call center]</li><li>[!UICONTROL Dati prodotto]</li><li> [!UICONTROL Dati degli account]</li><li> [!UICONTROL Dati transazione]</li><li>[!UICONTROL Dati di feedback cliente]</li><li> [!UICONTROL Altre]</li></ul>Questo campo viene utilizzato per esaminare i tipi di origini dati in uso. |
@@ -936,7 +936,7 @@ Quando procedi all&#39;eliminazione di un set di dati, riceverai un avviso che n
 
 ### Retrocompilazioni precedenti
 
-Quando selezioni ![Cronologia](/help/assets/icons/History.svg) **[!UICONTROL Retrocompilazioni precedenti]** nell&#39;interfaccia, in una finestra di dialogo **[!UICONTROL Retrocompilazioni precedenti: _Nome del set di dati_]**&#x200B;vengono visualizzate le retrocompilazioni più recenti del set di dati.
+Quando selezioni ![Cronologia](/help/assets/icons/History.svg) **[!UICONTROL Retrocompilazioni precedenti]** nell&#39;interfaccia, in una finestra di dialogo **[!UICONTROL Retrocompilazioni precedenti: _Nome del set di dati_]**vengono visualizzate le retrocompilazioni più recenti del set di dati.
 
 
 ## Anteprima della connessione {#preview}
@@ -992,8 +992,8 @@ Questa tabella mostra le due opzioni di configurazione quando i casi edge sono p
 
 | Opzione | Non ci sono ID presenti in Identity Map | Più ID, nessuno contrassegnato come primario | Più ID contrassegnati come primari | Singolo ID, contrassegnato come primario o meno | Spazio dei nomi non valido con un ID contrassegnato come primario |
 |---|---|---|---|---|---|
-| **[!UICONTROL Usa spazio dei nomi dell&#39;identità primaria] selezionato**<br/>![&#x200B; Usa spazio dei nomi dell&#39;identità primaria](assets/use-primary-identity-namespace.png) | Customer Journey Analytics rilascia la riga. | Customer Journey Analytics rilascia la riga, poiché non è specificato alcun ID primario. | Tutti gli ID contrassegnati come primari, sotto tutti gli spazi dei nomi, vengono estratti in un elenco. Sono quindi ordinati alfabeticamente. Con il nuovo ordinamento, il primo spazio dei nomi con il primo ID viene utilizzato come ID persona. | Il singolo ID viene utilizzato come ID persona. | Anche se lo spazio dei nomi può non essere valido (non presente in Adobe Experience Platform), Customer Journey Analytics utilizza l’ID primario nello spazio dei nomi come ID persona. |
-| **[!UICONTROL Spazio dei nomi specifico di Identity Map] selezionato**<br/>![&#x200B; Non utilizzare lo spazio dei nomi dell&#39;identità primaria](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics rilascia la riga. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. (Al momento della creazione della connessione è possibile selezionare solo uno spazio dei nomi valido, pertanto non è possibile utilizzare uno spazio dei nomi/un ID non valido come ID persona). |
+| **[!UICONTROL Usa spazio dei nomi dell&#39;identità primaria] selezionato**<br/>![ Usa spazio dei nomi dell&#39;identità primaria](assets/use-primary-identity-namespace.png) | Customer Journey Analytics rilascia la riga. | Customer Journey Analytics rilascia la riga, poiché non è specificato alcun ID primario. | Tutti gli ID contrassegnati come primari, sotto tutti gli spazi dei nomi, vengono estratti in un elenco. Sono quindi ordinati alfabeticamente. Con il nuovo ordinamento, il primo spazio dei nomi con il primo ID viene utilizzato come ID persona. | Il singolo ID viene utilizzato come ID persona. | Anche se lo spazio dei nomi può non essere valido (non presente in Adobe Experience Platform), Customer Journey Analytics utilizza l’ID primario nello spazio dei nomi come ID persona. |
+| **[!UICONTROL Spazio dei nomi specifico di Identity Map] selezionato**<br/>![ Non utilizzare lo spazio dei nomi dell&#39;identità primaria](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics rilascia la riga. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. | Tutti gli ID nello spazio dei nomi selezionato vengono estratti in un elenco e il primo viene utilizzato come ID persona. (Al momento della creazione della connessione è possibile selezionare solo uno spazio dei nomi valido, pertanto non è possibile utilizzare uno spazio dei nomi/un ID non valido come ID persona). |
 
 {style="table-layout:auto"}
 
@@ -1017,5 +1017,5 @@ Questo calcolo viene eseguito per ogni set di dati della connessione.
 >[!MORELIKETHIS]
 >
 >* [Panoramica sull’acquisizione di dati](/help/data-ingestion/data-ingestion.md)
->* Blog: [Come sfruttare i set di dati di evento, ricerca e profilo in Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=it)
+>* Blog: [Come sfruttare i set di dati di evento, ricerca e profilo in Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 
