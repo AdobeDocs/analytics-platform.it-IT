@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ I seguenti aggiornamenti sono stati apportati alla documentazione di Customer Jo
 
 | Funzione | Descrizione |
 |---|---|
+| **Dicembre 2026** | |
+| Guardrail per righe per connessione all&#39;anno | È stato aggiornato il guardrail [&#x200B; per righe per connessione all&#39;anno](/help/technotes/guardrails.md#data-transfer-limits) con limiti più elevati per alcuni centri dati. |
 | **Novembre 2026** | |
 | Utilizzare Coworker per l’aggiornamento a Customer Journey Analytics | Aggiornamento di [Aggiornamento da Adobe Analytics a Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) con collegamenti alle nuove funzionalità di Adobe CX Enterprise Coworker, ad esempio la generazione di passaggi di aggiornamento e la convalida dei dati. |
 | Ambito di deduplicazione delle metriche | È stata rimossa l&#39;avvertenza applicata quando l&#39;ambito di deduplicazione di una metrica [&#x200B; è stato impostato su Persona](/help/data-views/component-settings/metric-deduplication.md), in base alla quale la metrica è stata valutata per mesi di calendario completi. Per una metrica con un ambito di deduplicazione impostato su Persona, la deduplicazione ora si applica solo all’interno dell’intervallo di reporting selezionato. |
