@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
 workflow-type: tm+mt
 source-wordcount: '1323'
-ht-degree: 4%
+ht-degree: 13%
 ---
 
 # Configurare una visualizzazione a matrice
@@ -75,14 +75,14 @@ Consulta [Panoramica matrice](/help/analysis-workspace/visualizations/matrix/mat
 
 1. Continua con la sezione seguente, [Visualizza conteggio di sovrapposizione o forza di correlazione](#view-overlap-count-or-correlation-strength).
 
-## Visualizza conteggio sovrapposizioni o forza correlazione
+## Visualizza il conteggio delle sovrapposizioni o il grado di correlazione
 
 <!-- markdownlint-disable MD034 -->
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
->title="Conteggio delle sovrapposizioni e forza di correlazione"
->abstract="<p>**Conteggio sovrapposizioni** è il valore della metrica selezionata in cui si sovrappongono un elemento dimensione riga e un elemento dimensione colonna.</p><p>**L&#39;intensità della correlazione** è una correlazione lineare, da -1 a +1, che indica la vicinanza con cui la metrica per i due elementi dimensionali si sposta insieme nel tempo. Il valore +1 indica che si alzano e cadono insieme, 0 indica che non esiste alcuna relazione e -1 indica che si muovono in direzioni opposte. La forza di correlazione viene calcolata separatamente dalla sovrapposizione, pertanto gli elementi dimensionali con poca sovrapposizione possono avere ancora una forte correlazione.</p>"
+>title="Conteggio delle sovrapposizioni rispetto al grado di correlazione"
+>abstract="<p>Il **conteggio delle sovrapposizioni** rappresenta il valore della metrica selezionata nel punto in cui un elemento dimensionale riga e un elemento dimensionale colonna si sovrappongono.</p><p>Il **grado di correlazione** è una correlazione lineare, da -1 a +1, che indica quanto strettamente la metrica per i due elementi della dimensione varia insieme nel tempo. Un valore pari a +1 indica che aumentano e diminuiscono insieme, 0 indica che non esiste alcuna relazione e -1 indica che si muovono in direzioni opposte. Il grado di correlazione viene calcolato separatamente rispetto alla sovrapposizione, quindi gli elementi dimensionali con una scarsa sovrapposizione possono avere comunque una forte correlazione.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -94,7 +94,7 @@ Puoi attivare o disattivare la visualizzazione della matrice per visualizzare il
 
    * [!UICONTROL **Conteggio sovrapposizioni**]: mostra il livello di sovrapposizione esistente per ogni elemento dimensione riga con ogni elemento dimensione colonna. Ogni cella mostra il valore della metrica selezionata per le persone, le sessioni o gli eventi (a seconda del contenitore) in cui si verificano entrambi gli elementi dimensionali.
 
-   * [!UICONTROL **Intensità di correlazione**]: mostra con quale precisione la metrica selezionata per ogni elemento dimensione riga e per ogni elemento dimensione colonna si sposta insieme nell&#39;intervallo di date del pannello, come correlazione lineare da -1 a +1. Un valore pari a +1 indica che i due elementi dimensionali si alzano e cadono sempre insieme, 0 significa che non c’è alcuna relazione e -1 significa che si muovono sempre in direzioni opposte. La forza di correlazione viene calcolata separatamente dalla sovrapposizione, pertanto gli elementi dimensionali con poca sovrapposizione possono avere ancora una forte correlazione. La correlazione viene calcolata con la granularità temporale mostrata nell&#39;impostazione [!UICONTROL **Granularità correlazione**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+   * [!UICONTROL **Intensità di correlazione**]: mostra con quale precisione la metrica selezionata per ogni elemento dimensione riga e per ogni elemento dimensione colonna si sposta insieme nell&#39;intervallo di date del pannello, come correlazione lineare da -1 a +1. Un valore pari a +1 indica che i due elementi dimensionali si alzano e cadono sempre insieme, 0 significa che non c’è alcuna relazione e -1 significa che si muovono sempre in direzioni opposte. Il grado di correlazione viene calcolato separatamente rispetto alla sovrapposizione, quindi gli elementi dimensionali con una scarsa sovrapposizione possono avere comunque una forte correlazione. La correlazione viene calcolata con la granularità temporale mostrata nell&#39;impostazione [!UICONTROL **Granularità correlazione**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
    Una legenda nell’angolo superiore destro della visualizzazione della matrice mostra la scala di colori per la visualizzazione corrente: da basso a alto per il conteggio di sovrapposizione oppure da negativo (-1) a positivo (+1) per la forza di correlazione.
 
@@ -154,7 +154,7 @@ Per visualizzare la sovrapposizione in una visualizzazione Venn:
 
 1. In una visualizzazione a matrice, fai clic con il pulsante destro del mouse sulla cella di cui desideri visualizzare la sovrapposizione.
 
-1. Seleziona [!UICONTROL **Mostra in Venn**].
+1. Select [!UICONTROL **Mostra a Venn**].
 
    Al pannello viene aggiunta una visualizzazione Venn. Un cerchio rappresenta l’elemento dimensione riga e l’altro cerchio rappresenta l’elemento dimensione colonna. La visualizzazione di Venn utilizza la stessa metrica della visualizzazione della matrice. <!-- SME CHECK: Where is the Venn visualization added? Are segments created for each dimension item, and do they use the Matrix container? Is the option available for diagonal cells and in the Correlation strength view? -->
 
