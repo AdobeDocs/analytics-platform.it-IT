@@ -15,7 +15,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
+source-git-commit: d4e5167bfcb453e16eb83e523f8fe8f704df5ce9
 workflow-type: tm+mt
 source-wordcount: '2154'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Confermare entrambe le parti del passaggio di consegne:
 1. Brand Visibility sta ricevendo e rilevando i registri per il sito pertinente. Il sito è quindi disponibile per la selezione nell’origine Adobe Brand Visibility in Experience Platform.
 
 L’inoltro del registro BYOCDN fornisce i dati della richiesta CDN lato server utilizzati per l’analisi del traffico automatizzato dell’agente. I dati non dipendono dai tag di JavaScript in esecuzione in un browser. Il valore richiesto
-Il feed di registro CDN garantisce che il set di dati di riepilogo a valle contenga i dati Visibilità dei brand previsti relativi al traffico agente. Per ulteriori informazioni, vedere [Riferimento inoltro registro BYOCDN](https://experienceleague.adobe.com/it/docs/brand-visibility/using/log-forwarding/log-forwarding-overview).
+Il feed di registro CDN garantisce che il set di dati di riepilogo a valle contenga i dati Visibilità dei brand previsti relativi al traffico agente. Per ulteriori informazioni, vedere [Riferimento inoltro registro BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview).
 
 ### Informazioni richieste
 
@@ -309,6 +309,7 @@ L’integrazione in entrata è pronta per la configurazione Customer Journey Ana
 
 >[!MORELIKETHIS]
 >
->* [Connettore di origine Adobe Brand Visibility](https://experienceleague.adobe.com/it/docs/experience-platform/sources/connectors/adobe-applications/bv)
->* [Connetti Adobe Brand Visibility ad Experience Platform](https://experienceleague.adobe.com/it/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>* [Connettore di origine Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Connetti Adobe Brand Visibility ad Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
 >
+
