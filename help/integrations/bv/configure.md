@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # Configurare e configurare l’integrazione in entrata
@@ -126,15 +126,15 @@ Per abilitare l&#39;origine:
 1. In Experience Platform, seleziona la sandbox in cui desideri il set di dati. È possibile allocare un sito una sola volta, quindi assicurati che questa sandbox sia quella desiderata.
 1. Vai a **[!UICONTROL Origini]**, quindi **[!UICONTROL Catalogo]** e infine alle applicazioni Adobe. Sulla scheda **[!UICONTROL Adobe Brand Visibility]**, seleziona **[!UICONTROL Configura]** la prima volta. Successivamente, nella scheda viene visualizzato **[!UICONTROL Aggiungi dati]**.
 
-   ![Seleziona Visibilità dei brand da origini](assets/aep-sources-select-bv.png)
+   ![Visibilità dei brand Select da origini](assets/aep-sources-select-bv.png)
 
-1. Seleziona **[!UICONTROL Aggiungi dati]**.
+1. Select **[!UICONTROL Aggiungi dati]**.
 
    ![Aggiungi dati all&#39;origine Visibilità dei brand](assets/aep-sources-bv-add-data.png)
 
-1. Nel passaggio ➊ **[!UICONTROL Seleziona dati]**:
+1. Nel passaggio ➊ **[!UICONTROL Dati Select]**:
 
-   1. Selezionare il sito dalla tabella **[!UICONTROL Nome sito]**. Una volta allocato un sito a un flusso di dati, non puoi selezionarlo nuovamente in quella o in altre sandbox.
+   1. Select il sito dalla tabella **[!UICONTROL Nome sito]**. Una volta allocato un sito a un flusso di dati, non puoi selezionarlo nuovamente in quella o in altre sandbox.
 
       ![Passaggio 1 della configurazione di origine di Brand Visibility](assets/bv-source-step-1.png)
 
@@ -182,7 +182,7 @@ Per verificare l’integrazione in entrata, utilizza la procedura seguente:
 
    Dopo aver creato il flusso di dati:
    1. Accedi a **[!UICONTROL Experience Platform]**.
-   1. Seleziona la sandbox in cui hai creato il flusso di dati.
+   1. Select la sandbox in cui hai creato il flusso di dati.
    1. Individua il set di dati per il sito di Visibilità dei brand in **[!UICONTROL Set di dati]**.
    1. Conferma che il set di dati sia associato al sito di Visibilità dei brand previsto.
    1. Registra **[!UICONTROL ID set di dati]** e **[!UICONTROL Schema]** collegato.
@@ -210,7 +210,7 @@ Per verificare l’integrazione in entrata, utilizza la procedura seguente:
    Dopo che il set di dati fa parte della connessione:
    1. Accedi a Customer Journey Analytics.
    1. [Crea una nuova visualizzazione dati o modifica la visualizzazione dati](/help/data-views/create-dataview.md) associata al caso d&#39;uso di reporting previsto.
-   1. Selezionare la connessione contenente il set di dati di Visibilità dei brand gestito.
+   1. Select la connessione che contiene il set di dati di Visibilità dei brand gestito.
    1. Aggiungi i campi dello schema richiesti come dimensioni o metriche.
    1. Includi i campi necessari per l’analisi pianificata, ad esempio:
       * **[!UICONTROL Tipo di bot CDN]**
@@ -307,3 +307,8 @@ L’integrazione in entrata è pronta per la configurazione Customer Journey Ana
 * Il set di dati è stato aggiunto alla connessione CJA prevista.
 * Sono stati configurati i relativi componenti Visualizzazione dati di CJA.
 
+>[!MORELIKETHIS]
+>
+>* [Connettore di origine Adobe Brand Visibility](https://experienceleague.adobe.com/it/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Connetti Adobe Brand Visibility ad Experience Platform](https://experienceleague.adobe.com/it/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
