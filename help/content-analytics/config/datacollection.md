@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 46%
-
+source-wordcount: '1297'
+ht-degree: 31%
 ---
-
 
 # Raccolta dati di Content Analytics
 
-Questo articolo spiega nei dettagli come Content Analytics raccoglie i dati
+Questo articolo spiega in dettaglio come Content Analytics raccoglie i dati.
+
+>[!IMPORTANT]
+>
+>Quando configuri e implementi Adobe Content Analytics e inizi a raccogliere in modo efficace i dati di analisi dei contenuti, assicurati che la configurazione non invii dati personali a Content Analytics.
+>È inoltre necessario assicurarsi che i dati personali sensibili non vengano raccolti, elaborati o memorizzati tramite Content Analytics.
+>Per garantire che le informazioni raccolte siano appropriate per Content Analytics e conformi ai requisiti di privacy della tua organizzazione, controlla la configurazione prima di abilitare la raccolta dei dati.
+>
+
 
 ## Definizioni
 
@@ -64,10 +70,27 @@ La libreria Content Analytics raccoglie dati quando:
 * L&#39;URL della pagina e l&#39;URL della risorsa sono configurati nell&#39;[estensione Web Content Analytics](https://experienceleague.adobe.com/it/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}, parte della libreria Tag inclusa.
 * L&#39;URL della risorsa, il percorso della risorsa o il percorso dell&#39;esperienza non sono esclusi nell&#39;estensione [Content Analytics mobile](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/).
 
+### Esperienze
+
+Content Analytics presenta la versione pubblica di una pagina, risultante dal suo URL.
+
+Se la personalizzazione o il contenuto dinamico viene implementato tramite parametri nelle impostazioni URL rilevanti (ad esempio, parametri di query), le diverse esperienze risultanti da tale personalizzazione o contenuto dinamico vengono tutte acquisite.
+
+Le esperienze che derivano da personalizzazione o contenuti dinamici basati su profili, cookie o modifiche DOM non vengono acquisite.
+
+
+### Risorse
+
+Le funzioni di Assets si basano sugli URL delle risorse che si trovano in HTML quando viene visualizzata una pagina.
+
+Assets il cui URL appare nel HTML di una pagina viene cercato e conteggiato per ogni visita. Pertanto, le immagini che appaiono in una versione di una pagina ma non in un’altra pagina a causa di personalizzazione o contenuto dinamico vengono ancora visualizzate, visualizzate e conteggiate.
+
+
+
 
 ## Evento di Content Analytics
 
-Questa sezione descrive le specifiche per gli eventi Web Content Analytics. Consulta [Tracciamento dell&#39;esperienza](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/) per informazioni dettagliate sugli eventi di Mobile Content Analytics.
+Questa sezione descrive le specifiche per gli eventi Web Content Analytics. Consulta [Tracciamento dell&#39;esperienza](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking) per informazioni dettagliate sugli eventi di Mobile Content Analytics.
 Un evento di Content Analytics è costituito da:
 
 * Campi standard
@@ -83,7 +106,7 @@ Gli eventi di Content Analytics vengono raccolti come sequenza di:
 1. [visualizzazione registrata o clic](#recorded-view-or-click).
 1. Un [trigger per inviare un evento Content Analytics](#trigger-to-send-a-content-analytics-event).
 
-Content Analytics raccoglie i dati in questo modo per riflettere tale sequenza, invece di raccogliere visualizzazioni o clic separatamente rispetto alla raccolta dell’evento immediatamente successivo alla visualizzazione o clic. Questo modo di raccogliere i dati di Content Analytics riduce anche la quantità di dati raccolti.
+Content Analytics raccoglie i dati in questa sequenza, anziché raccogliere una visualizzazione o fare clic separatamente dalla raccolta dell&#39;evento immediatamente successivo alla visualizzazione o fare clic su. Questo metodo di raccolta dei dati Content Analytics riduce anche la quantità di dati raccolti.
 
 ### Visualizzazione o clic registrato
 
@@ -97,7 +120,7 @@ Un clic sulla risorsa viene registrato quando:
 
 * La risorsa è stata visualizzata.
 * La risorsa non è stata esclusa in base alla configurazione dell’estensione Content Analytics.
-* Un clic diretto sulla risorsa, che è un collegamento, porta a un’altra pagina.
+* Fai clic sulla risorsa. Per registrare anche l’URL di destinazione della risorsa, è necessario un collegamento sulla risorsa e viene fatto clic su tale collegamento.
 
 Una visualizzazione dell’esperienza viene visualizzata quando:
 
@@ -124,7 +147,7 @@ Per ridurre il numero di richieste di rete inviate dalla pagina, Content Analyti
 
 >[!NOTE]
 >
->Gli eventi aggiuntivi di Content Analytics probabilmente influiscono su qualsiasi definizione di tasso di mancato recapito basata sul numero di eventi in una sessione o in una pagina.
+>Gli eventi Content Analytics aggiuntivi influiscono su qualsiasi definizione del tasso di mancato recapito basata sul numero di eventi in una sessione o in una pagina.
 >
 
 ## Identità
@@ -137,20 +160,20 @@ Content Analytics gestisce le identità per il canale web nel modo seguente:
 
 * ECID viene popolato automaticamente nella porzione `identityMap` dello schema Content Analytics.
 * Se sono necessari altri valori di identità in `identityMap`, è necessario impostare questi valori nel callback `onBeforeEventSend` all’interno dell’estensione Web SDK.
-* L’unione identità basata sui campi non è supportata perché lo schema è di proprietà del sistema. Pertanto, non è possibile aggiungere un altro campo allo schema per supportare l’unione identità basata sui campi
+* L’unione basata sui campi non è supportata perché lo schema è gestito dal sistema. Per supportare l’unione basata sui campi, non è possibile aggiungere un altro campo allo schema.
 
 
-Per garantire che i dati di identità di Content Analytics e i dati di identità di SDK Web siano uniti correttamente a livello di campo, modificare il callback [su Web SDK prima dell&#39;invio dell&#39;evento](https://experienceleague.adobe.com/it/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
+Per garantire che i dati di identità di Content Analytics e i dati di identità di Web SDK siano uniti correttamente a livello di campo, modificare il SDK Web [su prima dell&#39;invio dell&#39;evento](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
 
 1. Passa alla proprietà **[!UICONTROL Tags]** contenente l&#39;estensione Adobe Experience Platform Web SDK e l&#39;estensione Adobe Content Analytics.
-1. Seleziona ![Plug](/help/assets/icons/Plug.svg) **[!UICONTROL Estensioni]**.
-1. Selezionare l&#39;estensione **[!UICONTROL Adobe Experience Platform Web SDK]**.
+1. Select ![Plug](/help/assets/icons/Plug.svg) **[!UICONTROL Estensioni]**.
+1. Select l&#39;estensione **[!UICONTROL Adobe Experience Platform Web SDK]**.
 1. Seleziona **[!UICONTROL Configura]**.
 1. Nella sezione **[!UICONTROL Istanze di SDK]**, scorri verso il basso fino a **[!UICONTROL Raccolta dati]** - **[!UICONTROL Attiva prima del callback di invio dell&#39;evento]**.
 
    ![Callback prima dell’invio dell’evento](/help/content-analytics/assets/onbeforeeventsendcallback.png)
 
-1. Selezionare **[!UICONTROL &lt;/> Fornisci il prima del codice callback di invio evento]**.
+1. Select **[!UICONTROL &lt;/> Fornire il codice di callback di invio dell&#39;evento prima dell&#39;evento]**.
 1. Aggiungi il seguente codice:
 
    ```JavaScript
@@ -164,8 +187,8 @@ Per garantire che i dati di identità di Content Analytics e i dati di identità
 
    ![Callback prima dell’invio dell’evento](/help/content-analytics/assets/onbeforeeventsendcallbackcode.png)
 
-1. Seleziona **[!UICONTROL Salva]** per salvare il codice.
-1. Seleziona **[!UICONTROL Salva]** per salvare l&#39;estensione.
+1. Salvataggio di **[!UICONTROL Select]** per salvare il codice.
+1. Select **[!UICONTROL Salva]** per salvare l&#39;estensione.
 1. [Pubblica](https://experienceleague.adobe.com/it/docs/experience-platform/tags/publish/overview) gli aggiornamenti per la proprietà Tag.
 
 
