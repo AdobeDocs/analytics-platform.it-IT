@@ -163,7 +163,7 @@ Content Analytics gestisce le identità per il canale web nel modo seguente:
 * L’unione basata sui campi non è supportata perché lo schema è gestito dal sistema. Per supportare l’unione basata sui campi, non è possibile aggiungere un altro campo allo schema.
 
 
-Per garantire che i dati di identità di Content Analytics e i dati di identità di Web SDK siano uniti correttamente a livello di campo, modificare il SDK Web [su prima dell&#39;invio dell&#39;evento](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
+Per garantire che i dati di identità di Content Analytics e i dati di identità di Web SDK siano uniti correttamente a livello di campo, modificare il SDK Web [su prima dell&#39;invio dell&#39;evento](https://experienceleague.adobe.com/it/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
 
 1. Passa alla proprietà **[!UICONTROL Tags]** contenente l&#39;estensione Adobe Experience Platform Web SDK e l&#39;estensione Adobe Content Analytics.
 1. Select ![Plug](/help/assets/icons/Plug.svg) **[!UICONTROL Estensioni]**.
