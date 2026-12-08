@@ -47,31 +47,31 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # Rapporto sui dati Marketo Engage
 
-Puoi sfruttare i set di dati di Marketo Engage disponibili in Experience Platform per fornire preziose soluzioni di analisi e reporting agli esperti di marketing B2B. Quindi crea rapporti su questi set di dati in Customer Journey Analytics.
+Per fornire preziose soluzioni di analisi e reporting agli esperti di marketing B2B, sfrutta i set di dati Marketo Engage disponibili in Experience Platform. Quindi crea rapporti su questi set di dati in Customer Journey Analytics.
 
 Tieni presente che:
 
 * Il reporting di Marketo Engage è ideale per misurare e ottimizzare i programmi di marketing direttamente in Marketo ed è veloce, prescrittivo e di facile utilizzo per gli addetti al marketing.
-* Customer Percorsi Analytics fornisce una soluzione di analisi molto più ampia e personalizzabile per percorsi di clienti che si estendono su più canali, prodotti e business unit, inclusi, ma non solo, i dati di Marketo.
+* Customer Journey Analytics fornisce una soluzione di analisi molto più ampia e personalizzabile per percorsi di clienti che si estendono su più canali, prodotti e business unit, inclusi, ma non limitati a, i dati di Marketo.
 
 Vedi [confronto dei rapporti](#reporting-comparison) per ulteriori dettagli.
 
 >[!NOTE]
 >
->È possibile considerare [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md) per ottenere molto più valore dai dati di Marketo Engage. Puoi combinare i set di dati di Marketo Engage con i set di dati di account e di ricerca. E generare rapporti a livello di account e opportunità in Customer Journey Analytics B2B edition.
+>Considera [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md) per ottenere molto più valore dai dati di Marketo Engage. Puoi combinare i set di dati di Marketo Engage con i set di dati di account e di ricerca. E generare rapporti a livello di account e opportunità in Customer Journey Analytics B2B edition.
 >
 
 
 Per generare rapporti sui dati di Marketo Engage in Customer Journey Analytics, effettua le seguenti operazioni:
 
-+++Seleziona strategia ID
++++Strategia Select ID
 
 Se desideri acquisire in Customer Journey Analytics i dati delle attività di Marketo, devi selezionare una strategia ID appropriata per garantire che i dati di Marketo possano essere collegati ai dati di Customer Journey Analytics.
 
@@ -89,35 +89,37 @@ Per collegare i dati di Marketo e Customer Journey Analytics, utilizza [unione b
 
 L’unione basata su grafico consente di effettuare le seguenti operazioni:
 
-* Mantiene un ID persistente negli eventi web.
+* Mantiene un ID persistente sugli eventi web.
 * Utilizza il grafo delle identità per risolvere le identità note (come e-mail), quando possibile.
 * Se non esiste alcuna corrispondenza deterministica, l’unione basata su grafo viene riportata sull’ID persistente, invece di rilasciare l’evento.
 
 L’unione basata su grafico è una soluzione valida per collegare dati Marketo e Customer Journey Analytics perché:
 
 * I dati dell’evento web hanno un ID persistente su ogni riga (ad esempio, ECID).
-* I dati Marketo contengono ID affidabili nei dati con Munckin ID, ECID ed e-mail.
+* I dati Marketo dispongono di ID affidabili nei dati con Munchkin ID, ECID ed e-mail.
 * L’unione basata su grafico collega in modo deterministico ECID a Munchkin ID, e-mail o qualsiasi altro ID disponibile nei dati di Marketo.
 * L’unione basata su grafico utilizza le regole di collegamento e gli spazi dei nomi del grafico delle identità configurati in modo esplicito.
 
-Per verificare questa strategia ID, devi eseguire un progetto pilota di unione basata su grafico controllato.
+Per verificare questa strategia ID, esegui un progetto pilota di unione basata su grafico controllato.
 
-1. Aggiungi ECID come campo personalizzato in Marketo e aggiungi il campo personalizzato al codice JavaScript lato client munckin.js per la raccolta dati di Marketo Engage.
+1. Aggiungi ECID come campo personalizzato in Marketo e aggiungi il campo personalizzato al codice JavaScript lato client munchkin.js per la raccolta dati di Marketo Engage.
 1. Imposta una connessione temporanea del Percorso clienti che includa almeno un set di dati Marketo e un set di dati evento web.
-1. Definisci un intervallo di dati ristretto per inserire una quantità di dati limitata ma rappresentativa.
+1. Definisci un intervallo di dati ristretto per importare una quantità di dati limitata ma rappresentabile.
 1. Verifica l’unione tramite la configurazione di una visualizzazione dati e di rapporti in Workspace. Per ulteriori informazioni, consulta i passaggi seguenti.
+
+Per fornire un comportamento più stabile dell&#39;acquisizione dei dati e della gestione delle identità, consulta [Migrare la mappatura ECID dal set di dati Persona al set di dati Attività](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} nella documentazione di Experience Platform.
 
 +++
 
 +++Mappare i campi dati di origine di Marketo alle relative destinazioni XDM
 
-Mappa gli oggetti [Persons](https://experienceleague.adobe.com/it/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) (Persone) e [Activities](https://experienceleague.adobe.com/it/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) (Attività) ai rispettivi campi di destinazione dello schema XDM.
+Mappa gli oggetti [Persons](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) (Persone) e [Activities](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) (Attività) ai rispettivi campi di destinazione dello schema XDM.
 
 +++
 
 +++Inserire dati Marketo in Adobe Experience Platform
 
-Utilizza il [connettore Marketo Engage](https://experienceleague.adobe.com/it/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) per portare i dati da Marketo ad Experience Platform e tenerli aggiornati utilizzando le applicazioni Experience Platform.
+Utilizza il [connettore Marketo Engage](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) per portare i dati da Marketo ad Experience Platform e tenerli aggiornati utilizzando le applicazioni Experience Platform.
 
 +++
 
@@ -130,13 +132,13 @@ Per creare rapporti sui set di dati di Experience Platform devi prima stabilire 
 
 +++Creare una o più visualizzazioni dati
 
-Una [visualizzazione dati](/help/data-views/data-views.md) è un contenitore specifico di Customer Journey Analytics che consente di determinare come interpretare i dati di una connessione. Specifica tutte le dimensioni e le metriche disponibili in Analysis Workspace; in questo caso, si tratta delle metriche e dimensioni specifiche di Marketo. Inoltre, specifica le colonne dalle quali le dimensioni e le metriche ottengono i loro dati. Le visualizzazioni dati sono definite in preparazione alle attività di reporting in Analysis Workspace.
+Una [visualizzazione dati](/help/data-views/data-views.md) è un contenitore specifico di Customer Journey Analytics che consente di determinare come interpretare i dati di una connessione. Specifica tutte le dimensioni e le metriche disponibili in Analysis Workspace, comprese quelle specifiche di Marketo. Inoltre, specifica le colonne dalle quali le dimensioni e le metriche ottengono i loro dati. Le visualizzazioni dati sono definite per prepararsi al reporting in Analysis Workspace.
 
 +++ 
 
 +++Rapporto in Analysis Workspace
 
-Un caso d’uso che potresti esplorare è: quante visite alle pagine web da parte dei lead hai avuto nel periodo aprile-giugno 2020?
+Un caso d’uso da esplorare è: quante visite alle pagine web da parte dei lead hai avuto nel periodo aprile-giugno 2020?
 
 1. Apri [Analytics Workspace](/help/analysis-workspace/home.md) e crea un nuovo progetto.
 I clienti con CDP B2B/B2P possono eseguire analisi in stile B2C in Customer Journey Analytics. Gli oggetti B2B non sono ancora disponibili.
@@ -153,7 +155,7 @@ I clienti con CDP B2B/B2P possono eseguire analisi in stile B2C in Customer Jour
 
    ![Tabella a forma libera con eventi e workEmail.Address e visualizzazioni di pagine Web.](../assets/marketo-freeform2.png)
 
-I dati di Marketo Engage in Customer Journey Analytics possono differire da quelli visualizzati nei rapporti presenti in Marketo Engage.
+I dati di Marketo Engage in Customer Journey Analytics possono differire dai rapporti in Marketo Engage.
 
 +++
 
@@ -180,7 +182,7 @@ Customer Journey Analytics è uno strumento di analisi cross-channel avanzato ba
 * Mappatura avanzata del percorso di clienti su più canali e punti di contatto.
 * Segmentazione complessa e fusione di dati online e offline.
 * Dashboard KPI personalizzati per report operativi e a livello esecutivo.
-* Modellazione di attribuzione olistica (oltre al solo digitale o e-mail).
+* Modellazione di attribuzione (oltre a digitale o e-mail).
 
 
 ### Marketo Engage
@@ -190,7 +192,7 @@ Marketo Engage offre reporting in-app incentrato su KPI di automazione marketing
 #### Funzionalità chiave
 
 * **Analisi di marketing native**: rapporti standard per e-mail, pagine di destinazione, campagne, lead, opportunità, pipeline e attribuzione di ricavi (primo, ultimo, multi-touch).
-* **Analisi avanzata di BI (componente aggiuntivo)**: trascinamento della selezione, creazione report personalizzata point-and-click per l&#39;analisi dei dati di programma/account/lead (vedere la panoramica recente di Analytics avanzata di BI).
+* **Advanced BI Analytics (componente aggiuntivo)**: trascinamento della selezione, creazione report personalizzata point-and-click per l&#39;analisi dei dati di programma/account/lead (vedere la panoramica recente di Advanced BI Analytics).
 * **Dashboard predefiniti**: per le prestazioni della campagna, l&#39;efficacia del canale, il contributo pipeline/ricavi.
 * **Analisi del programma e del canale**: attribuzione e ROI specifici dei percorsi gestiti da Marketo.
 * **Incentrato sul marketing**: si concentra sugli utenti che necessitano di trasparenza nel funnel di marketing: statistiche e-mail, moduli, campagne intelligenti e impatto sui ricavi.
