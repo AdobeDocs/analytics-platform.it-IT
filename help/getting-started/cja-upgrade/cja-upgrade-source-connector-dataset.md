@@ -84,7 +84,7 @@ Per aggiungere il set di dati creato automaticamente alla stessa connessione cre
 
    ![Modifica connessione](assets/connection-add-dataset.png)
 
-1. Seleziona **[!UICONTROL Aggiungi set di dati]** in alto a destra.
+1. Select **[!UICONTROL Aggiungi set di dati]** in alto a destra.
 
    ![Modifica connessione](assets/connection-add-dateset2.png)
 
@@ -92,7 +92,7 @@ Per aggiungere il set di dati creato automaticamente alla stessa connessione cre
 
    Il nome di questo set di dati è il nome della suite di rapporti, seguito da `midValues`. Ad esempio: `My report suite midValues`
 
-1. Seleziona la casella di controllo accanto al nome del set di dati, quindi seleziona **[!UICONTROL Avanti]**.
+1. Select la casella di controllo accanto al nome del set di dati, quindi seleziona **[!UICONTROL Avanti]**.
 
    ![Modifica connessione](assets/connection-add-dataset3.png)
 
@@ -102,7 +102,7 @@ Per aggiungere il set di dati creato automaticamente alla stessa connessione cre
 
    | Impostazione | Descrizione |
    | --- | --- |
-   | **[!UICONTROL ID persona]** | Disponibile solo per i set di dati evento e profilo. Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Vedi di seguito per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
+   | **[!UICONTROL ID persona]** | Disponibile solo per i set di dati evento e profilo. Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Vedi di seguito per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
    | **[!UICONTROL Marca temporale]** | Solo per i set di dati evento e riepilogo, questa impostazione viene settata automaticamente sul campo marca temporale predefinito dagli schemi basati su eventi in Experience Platform. |
    | **[!UICONTROL Fuso orario]** | Disponibile solo per i dati di riepilogo. Seleziona il fuso orario appropriato per i dati di riepilogo delle serie temporali. |
    | **[!UICONTROL Tipo di origine dati]** | Seleziona un tipo di origine dati. <br/>I tipi di origini dati includono: <ul><li>[!UICONTROL Dati web]</li><li>[!UICONTROL Dati da app mobili]</li><li>[!UICONTROL Dati POS]</li><li>[!UICONTROL Dati CRM]</li><li>[!UICONTROL Dati sondaggio]</li><li>[!UICONTROL Dati del call center]</li><li>[!UICONTROL Dati prodotto]</li><li> [!UICONTROL Dati degli account]</li><li> [!UICONTROL Dati transazione]</li><li>[!UICONTROL Dati di feedback cliente]</li><li> [!UICONTROL Altre]</li></ul>Questo campo viene utilizzato per esaminare i tipi di origini dati in uso. |
@@ -129,9 +129,9 @@ Per aggiungere il set di dati creato automaticamente alla stessa connessione cre
 
    <!-- Include any of the following?  Make sure you're explicit as to the dates you request backfill to. You want to request it to the date that you start gathering data with your Web SDK implementation. Also possibly include segments for any overlapping date. So you could request everything and then use a segment to exclude data that you don't want. That way if you need to move up the date, then you could change the date in the segment. Downside would be that you might pay for double rows.  When they do that, they're going to see all schema fields from both their custom schema and their Analytics schema. So they'll need to be cognizant to select the right fields, and never select any Analytics fields, because they will be mapped as part of the source connector. Never select any Analytics field group fields because they'll be mapped.  -->
 
-1. Selezionare **[!UICONTROL Coda backfill]**.
+1. **[!UICONTROL Coda backfill]** di Select.
 
-1. Seleziona **[!UICONTROL Aggiungi set di dati]**, quindi seleziona **[!UICONTROL Salva]** per salvare la connessione.
+1. Select **[!UICONTROL Aggiungi set di dati]**, quindi seleziona **[!UICONTROL Salva]** per salvare la connessione.
 
 1. (Condizionale) Se utilizzi i set di dati di ricerca, devi creare il set di dati di ricerca e aggiungerlo alla connessione. Per ulteriori informazioni, consulta [Creare set di dati di ricerca per classificare i dati in Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-dataset-lookup.md).
 
