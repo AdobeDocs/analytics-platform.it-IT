@@ -398,7 +398,7 @@ Sono supportate le seguenti destinazioni di archiviazione cloud:
 
 Puoi esportare e pianificare l’esportazione dei set di dati di output tramite l’interfaccia utente di Experience Platform. Questa sezione descrive i passaggi necessari.
 
-#### Seleziona destinazione
+#### Destinazione Select
 
 Determina in quale destinazione di archiviazione cloud desideri esportare il set di dati di output. Quindi, [seleziona la destinazione](https://experienceleague.adobe.com/it/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination). Se non hai ancora configurato una destinazione per l&#39;archiviazione cloud preferita, devi [creare una nuova connessione di destinazione](https://experienceleague.adobe.com/it/docs/experience-platform/destinations/ui/connect-destination).
 
@@ -411,7 +411,7 @@ Come parte della configurazione di una destinazione, puoi
 
 #### Seleziona set di dati
 
-Dopo aver selezionato la destinazione, nel prossimo passaggio **[!UICONTROL Seleziona set di dati]** devi selezionare il set di dati di output dall&#39;elenco dei set di dati. Se hai creato più query pianificate e desideri che i set di dati di output vengano inviati alla stessa destinazione di archiviazione cloud, puoi selezionare i set di dati di output corrispondenti. Per ulteriori informazioni, consulta [Selezionare i set di dati](https://experienceleague.adobe.com/it/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets).
+Dopo aver selezionato la destinazione, nel prossimo passaggio **[!UICONTROL Set di dati Select]** devi selezionare il set di dati di output dall&#39;elenco dei set di dati. Se hai creato più query pianificate e desideri che i set di dati di output vengano inviati alla stessa destinazione di archiviazione cloud, puoi selezionare i set di dati di output corrispondenti. Per ulteriori informazioni, consulta [Select tuoi set di dati](https://experienceleague.adobe.com/it/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets).
 
 #### Pianificare l’esportazione di set di dati
 

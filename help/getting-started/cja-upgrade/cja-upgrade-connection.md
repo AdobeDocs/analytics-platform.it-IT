@@ -98,7 +98,7 @@ Puoi aggiungere un set di dati di Experience Platform quando crei una connession
 
 1. Nella finestra di dialogo delle impostazioni della connessione, seleziona **[!UICONTROL Aggiungi set di dati]**.
 
-1. Nel passaggio [!UICONTROL Seleziona set di dati] viene visualizzato un elenco dei set di dati di Experience Platform.
+1. Nel passaggio [!UICONTROL Set di dati di Select] viene visualizzato un elenco dei set di dati di Experience Platform.
 
    ![Selezionare un set di dati](assets/select-datasets.png)
 
@@ -130,7 +130,7 @@ Puoi aggiungere un set di dati di Experience Platform quando crei una connession
 
    | Impostazione | Descrizione |
    | --- | --- |
-   | **[!UICONTROL ID persona]** | Disponibile solo per i set di dati evento e profilo. Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Vedi di seguito per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato sensibile a maiuscole e minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
+   | **[!UICONTROL ID persona]** | Disponibile solo per i set di dati evento e profilo. Seleziona un ID persona dall’elenco a discesa delle identità disponibili. Queste identità sono state definite nello schema del set di dati in Experience Platform. Vedi di seguito per informazioni su come utilizzare Identity Map come ID persona.<p>Se non è presente alcun ID persona tra cui scegliere, significa che uno o più ID persona non sono stati definiti nello schema. Consulta [Definire i campi di identità nell’interfaccia utente](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/ui/fields/identity) per ulteriori informazioni. <p>Il valore per l’ID persona selezionato è considerato soggetto a distinzione maiuscole/minuscole. Ad esempio: `abc123` e `ABC123` sono due valori diversi. |
    | **[!UICONTROL Marca temporale]** | Solo per i set di dati evento e riepilogo, questa impostazione viene settata automaticamente sul campo marca temporale predefinito dagli schemi basati su eventi in Experience Platform. |
    | **[!UICONTROL Chiave]** | Disponibile solo per i set di dati di ricerca. Chiave da utilizzare per un set di dati di ricerca. |
    | **[!UICONTROL Chiave corrispondente]** | Disponibile solo per i set di dati di ricerca. Chiave corrispondente da unire a uno dei set di dati evento. Se questo elenco è vuoto, probabilmente non hai aggiunto o configurato un set di dati evento. |

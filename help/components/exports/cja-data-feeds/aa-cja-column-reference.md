@@ -443,7 +443,7 @@ Questa colonna è probabilmente associata a decine di metriche separate, a secon
 
 1. Utilizzare la ricerca `event.tsv` per mappare ogni valore numerico al relativo nome di metrica.
 1. Utilizza il documento di progettazione della soluzione per mappare ogni nome evento di Analytics al nome della metrica corrispondente in Customer Journey Analytics.
-1. Seleziona il componente mappato nell’interfaccia utente Visualizzazioni dati e annota il relativo ID componente. Se l’ID componente è troppo complesso, puoi popolare il campo ID alias del feed dati e utilizzarlo.
+1. Select il componente mappato nell’interfaccia utente delle Visualizzazioni dati e annota il relativo ID componente. Se l’ID componente è troppo complesso, puoi popolare il campo ID alias del feed dati e utilizzarlo.
 1. Ripeti l’operazione per ogni metrica utilizzata dalla tua organizzazione.
 
 {{cja-df-post}}
@@ -483,7 +483,7 @@ Customer Journey Analytics non rispetta gli &quot;hit esclusi&quot; predefiniti.
 1. Assicurati che il campo XDM che contrassegna gli hit esclusi sia incluso come componente (dimensione o metrica, a seconda di come hai impostato questo flag). La selezione di [Nascondi componente nel reporting](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-dataviews/component-settings/overview) è probabilmente utile per questo campo.
 1. In [Impostazioni visualizzazione dati](/help/data-views/session-settings.md), selezionare il menu a discesa **[!UICONTROL Aggiungi segmento]** e selezionare **[!UICONTROL Crea segmento]**.
 1. Crea un segmento che escluda tutti gli eventi in cui esiste il componente hit di esclusione o contiene valori che desideri escludere.
-1. Seleziona **[!UICONTROL Salva]** sia nel segmento che nella visualizzazione dati.
+1. Select **[!UICONTROL Salva]** sia nel segmento che nella visualizzazione dati.
 
 Gli hit esclusi ora non esistono nei rapporti di Customer Journey Analytics, ma sono ancora disponibili nelle esportazioni di feed di dati.
 
