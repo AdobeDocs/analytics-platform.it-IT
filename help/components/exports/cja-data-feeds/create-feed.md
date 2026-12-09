@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 6db3ace5744a4277477c2a712c12fdd9a5f57c82
+source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
 workflow-type: tm+mt
-source-wordcount: '4331'
-ht-degree: 13%
+source-wordcount: '4292'
+ht-degree: 12%
 ---
 # Creare un feed di dati
 
@@ -69,8 +69,8 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
 >[!CONTEXTUALHELP]
 >id="cja_datafeed_frequency_granularity"
->title="Frequenza e granularità"
->abstract="**Frequenza di consegna** (feed live): frequenza con cui viene consegnato il feed di dati. Le consegne orarie contengono i dati relativi a un’ora, mentre quelle giornaliere contengono i dati relativi a un giorno.<p>Ogni consegna inoltre considera un intervallo di elaborazione continuo di 30 giorni per qualificare i segmenti, calcolare le sessioni e mantenere i valori delle dimensioni. Sia la finestra di elaborazione che il ritardo di elaborazione possono influenzare gli eventi inclusi.</p><p>**Granularità** (feed di retrocompilazione): intervallo di tempo utilizzato per dividere i dati storici. Ogni blocco contiene i dati relativi a un giorno e viene consegnato il più rapidamente possibile, non una sola volta al giorno. Questo campo è sempre impostato su Giornaliero e non può essere modificato.</p>"
+>title="Frequenza"
+>abstract="**Frequenza di consegna** (feed live): frequenza con cui viene consegnato il feed di dati. Le consegne orarie contengono i dati relativi a un’ora, mentre quelle giornaliere contengono i dati relativi a un giorno.<p>Ogni consegna inoltre considera un intervallo di elaborazione continuo di 30 giorni per qualificare i segmenti, calcolare le sessioni e mantenere i valori delle dimensioni. Sia la finestra di elaborazione che il ritardo di elaborazione possono influenzare gli eventi inclusi."
 
 <!-- markdownlint-enable MD034 -->
 
@@ -80,9 +80,9 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
 1. Nella barra di navigazione superiore, vai a [!UICONTROL **Componenti**] > [!UICONTROL **Esportazioni**].
 
-1. Selezionare la scheda [!UICONTROL **Feed dati**].
+1. Select: scheda [!UICONTROL **Feed dati**].
 
-1. Seleziona [!UICONTROL **Crea**] nell&#39;angolo superiore destro dello schermo.
+1. Select [!UICONTROL **Create**] nell&#39;angolo superiore destro dello schermo.
 
    In alternativa, se in precedenza non è stato creato alcun feed di dati, selezionare [!UICONTROL **Crea feed di dati**] all&#39;interno della tabella vuota.
 
@@ -97,7 +97,7 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
    | [!UICONTROL **Nome**] | Nome del feed dati. I nomi devono essere univoci all’interno della visualizzazione dati selezionata e possono contenere fino a 255 caratteri. <!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
    | [!UICONTROL **Tag**] | Applica eventuali tag al feed dati per facilitarne la classificazione. <!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
    | [!UICONTROL **Descrizione**] | Specifica una descrizione per il feed di dati (fino a 500 caratteri). La descrizione aggiunta è visibile quando si modifica il feed dati. |
-   | [!UICONTROL **Visualizzazione dati**] | Selezionare la visualizzazione dati contenente i dati che si desidera esportare.<p>Quando selezioni una visualizzazione dati, tieni presente quanto segue:</p> <ul><li>Se vengono creati più feed di dati per la stessa visualizzazione dati, ogni feed di dati deve avere definizioni di colonne diverse.</li><li>L’elenco delle colonne disponibili dipende dalla società di accesso a cui appartiene la visualizzazione dati selezionata. Se modifichi la visualizzazione dati, l’elenco delle colonne disponibili può cambiare. </li></ul> |
+   | [!UICONTROL **Visualizzazione dati**] | Select la visualizzazione dati contenente i dati che si desidera esportare.<p>Quando selezioni una visualizzazione dati, tieni presente quanto segue:</p> <ul><li>Se vengono creati più feed di dati per la stessa visualizzazione dati, ogni feed di dati deve avere definizioni di colonne diverse.</li><li>L’elenco delle colonne disponibili dipende dalla società di accesso a cui appartiene la visualizzazione dati selezionata. Se modifichi la visualizzazione dati, l’elenco delle colonne disponibili può cambiare. </li></ul> |
 
 1. Seleziona [!UICONTROL **Avanti**].
 
@@ -122,8 +122,8 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 1. Aggiungi componenti alla configurazione del feed dati. La barra a sinistra mostra solo i componenti validi per i feed di dati.
 
    * **Trascina e rilascia**: trascina i componenti dalla barra a sinistra all&#39;area di lavoro. Tenere premuto **[!UICONTROL Maiusc]** oppure tenere premuto **[!UICONTROL Comando]** (macOS) o **[!UICONTROL Ctrl]** (Windows) per selezionare e trascinare più componenti contemporaneamente.
-   * **Pulsante Plus**: seleziona l&#39;icona Più ![Aggiungi](/help/assets/icons/Add.svg) accanto a qualsiasi componente nella barra a sinistra per aggiungerlo all&#39;area di lavoro.
-   * **[!UICONTROL Mostra tutto]**: seleziona **[!UICONTROL Mostra tutto]** nella parte inferiore dell&#39;elenco dei componenti per aprire una finestra di dialogo che mostra tutti i componenti disponibili. Selezionare la casella di controllo accanto a ogni componente che si desidera aggiungere, quindi selezionare **[!UICONTROL Aggiungi selezionati]**. Quando un termine di ricerca o un tag di filtro è attivo nella barra a sinistra, viene visualizzato anche un pulsante **[!UICONTROL Aggiungi tutto]** che consente di aggiungere tutti i risultati filtrati contemporaneamente.
+   * **Pulsante Plus**: Select l&#39;icona Più ![Aggiungi](/help/assets/icons/Add.svg) accanto a qualsiasi componente nella barra a sinistra per aggiungerlo all&#39;area di lavoro.
+   * **[!UICONTROL Mostra tutto]**: Select **[!UICONTROL Mostra tutto]** nella parte inferiore dell&#39;elenco dei componenti per aprire una finestra di dialogo che mostra tutti i componenti disponibili. Select la casella di controllo accanto a ogni componente che si desidera aggiungere, quindi selezionare **[!UICONTROL Aggiungi selezionati]**. Quando un termine di ricerca o un tag di filtro è attivo nella barra a sinistra, viene visualizzato anche un pulsante **[!UICONTROL Aggiungi tutto]** che consente di aggiungere tutti i risultati filtrati contemporaneamente.
 
    Quando aggiungi i campi, tieni presente quanto segue:
 
@@ -156,7 +156,7 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
    1. Passa il puntatore del mouse su un componente nell&#39;area di lavoro, quindi seleziona l&#39;icona delle informazioni ![Informazioni](/help/assets/icons/InfoOutline.svg).
 
-   1. Seleziona l&#39;icona di modifica ![Modifica](/help/assets/icons/Edit.svg) accanto all&#39;ID, quindi specifica un nuovo ID di output.
+   1. Select l&#39;icona di modifica ![Modifica](/help/assets/icons/Edit.svg) accanto all&#39;ID, quindi specifica un nuovo ID di output.
 
       <!--add screenshot-->
 
@@ -166,7 +166,7 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
    1. Sotto il pannello **[!UICONTROL Anteprima schema]**, seleziona **[!UICONTROL ID output di modifica in blocco]**.
 
-   1. Seleziona **[!UICONTROL Copia]**, quindi incolla il JSON in un editor di testo o in un altro strumento.
+   1. Select **[!UICONTROL Copia]**, quindi incolla il JSON in un editor di testo o in un altro strumento.
 
    1. Aggiorna i valori `id`, che sono gli ID di output. Impossibile modificare i nomi dei componenti (`name`) o i tipi (`type` e `dataType`).
 
@@ -174,7 +174,7 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
    1. Verifica il numero di ID modificati, gli ID invariati e gli errori. In caso di errori, selezionare **[!UICONTROL Indietro]** per correggerli.
 
-   1. Selezionare **[!UICONTROL Applica modifiche]**.
+   1. Select **[!UICONTROL Applica modifiche]**.
 
    <!--SME CHECK: How are JSON entries matched to components (order or name)? What happens if entries are reordered, removed, or added? Where are error details shown?-->
 
@@ -194,14 +194,13 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
 
    | Campo | Funzione |
    |---------|----------|
-   | [!UICONTROL **Tipo di feed**] | Seleziona il tipo di feed da creare:<ul><li>[!UICONTROL **Feed live**]: esporta dati correnti e futuri.</li><li>[!UICONTROL **Feed di backfill**]: esporta dati storici. </li></ul> |
+   | [!UICONTROL **Tipo di feed**] | Select il tipo di feed da creare:<ul><li>[!UICONTROL **Feed live**]: esporta i dati correnti e futuri ogni ora per il feed orario o ogni giorno per i feed giornalieri, a seconda della finestra di frequenza.</li><li>[!UICONTROL **Feed di backfill**]: esporta dati storici. Quando si utilizza un feed di retrocompilazione, i dati storici vengono divisi in blocchi, ciascuno dei quali contiene un intero giorno di dati, dalla mezzanotte alla mezzanotte nel fuso orario della visualizzazione dati. I dati sono raggruppati per giorno, non vengono consegnati una volta al giorno. I dati di backfill vengono consegnati il più rapidamente possibile.</p></li></ul> |
    | [!UICONTROL **Data di inizio**] | La data di inizio del feed di dati. Per i feed live, deve essere nella data odierna o in una data futura. Per i feed di backfill, deve essere una data passata all’interno della finestra di conservazione dei dati della visualizzazione dati. La data di inizio è basata sul fuso orario della visualizzazione dati. |
    | [!UICONTROL **Data di scadenza**] <br/>Disponibile solo per i feed attivi | La data in cui il feed dati scade e non viene più eseguito. La data è basata sul fuso orario della visualizzazione dati. |
    | [!UICONTROL **Data di fine**]<br/> Disponibile solo per i feed di backfill | La data in cui termina il feed di dati. La data di fine non può essere nel futuro. La data è basata sul fuso orario della visualizzazione dati. |
-   | [!UICONTROL **Frequenza**]<br/> Disponibile solo per feed live | Seleziona la frequenza con cui inviare il feed di dati. Gli eventi con marche temporali che rientrano nella finestra di frequenza sono inclusi nella consegna del feed di dati. <p>Selezionare questa opzione per includere dati relativi a un&#39;ora o a un giorno.</p><ul><li>**Giornaliero**: i feed contengono dati relativi a un intero giorno, dalla mezzanotte alla mezzanotte nel fuso orario della visualizzazione dati.</li><li>**Oraria**: i feed contengono dati relativi a una sola ora.</li></ul> <p>Ogni consegna utilizza anche una finestra continua di elaborazione di 30 giorni, che precede e include la finestra di frequenza, per qualificare i segmenti, calcolare le sessioni e mantenere i valori delle dimensioni. Sia la finestra di elaborazione che l&#39;impostazione [!UICONTROL **Ritardo elaborazione**] possono influire sugli eventi inclusi. Per ulteriori informazioni, vedere [Informazioni sulla finestra di elaborazione](#data-feed-processing-window) e [Informazioni sul ritardo di elaborazione](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Granularità**]<br/> Disponibile solo per i feed di backfill | Intervallo di tempo utilizzato per suddividere i dati storici in blocchi. Ogni blocco contiene dati relativi a un’intera giornata, dalla mezzanotte alla mezzanotte nel fuso orario della visualizzazione dati. <p>La granularità determina il modo in cui i dati vengono raggruppati, non la frequenza con cui vengono consegnati. I dati di backfill vengono consegnati il più rapidamente possibile, non una volta al giorno.</p><p>Questo campo è sempre impostato su [!UICONTROL **Giornaliero**] e non può essere modificato.</p> |
+   | [!UICONTROL **Frequenza**]<br/> Disponibile solo per feed live | Select la frequenza con cui inviare il feed dati. Gli eventi con marche temporali che rientrano nella finestra di frequenza sono inclusi nella consegna del feed di dati. <p>Select per includere dati della durata di un&#39;ora o di un giorno.</p><ul><li>**Giornaliero**: i feed contengono dati relativi a un intero giorno, dalla mezzanotte alla mezzanotte nel fuso orario della visualizzazione dati.</li><li>**Oraria**: i feed contengono dati relativi a una sola ora.</li></ul> <p>Ogni consegna utilizza anche una finestra continua di elaborazione di 30 giorni, che precede e include la finestra di frequenza, per qualificare i segmenti, calcolare le sessioni e mantenere i valori delle dimensioni. Sia la finestra di elaborazione che l&#39;impostazione [!UICONTROL **Ritardo elaborazione**] possono influire sugli eventi inclusi. Per ulteriori informazioni, vedere [Informazioni sulla finestra di elaborazione](#data-feed-processing-window) e [Informazioni sul ritardo di elaborazione](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Ritardo elaborazione**] | Il periodo di tempo che Customer Journey Analytics attende prima di elaborare un file del feed dati. Nel feed di dati sono inclusi eventuali eventi che arrivano durante il ritardo di elaborazione sono inclusi nel feed di dati. <p>Scegli un ritardo sufficientemente lungo per consentire il completamento dell’elaborazione dei dati più lenti nella connessione. Se il ritardo è troppo breve, i dati ancora in fase di elaborazione non verranno inclusi nel file del feed di dati.</p><p>Il ritardo di elaborazione minimo è di 2 ore. Il valore predefinito è basato sui set di dati presenti nella connessione. Ad esempio, se l’unione è abilitata, il valore predefinito è 6 ore. Alcuni tipi di dati richiedono un ritardo più lungo. Il ritardo scelto dipende dai tipi di dati presenti nella connessione, ad esempio dati di streaming, batch, uniti, ricerca o profilo.</p><p>Prima di configurare questa opzione, consulta i dettagli e gli esempi descritti nella sezione seguente, [Comprendere il ritardo di elaborazione](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Formato di compressione**] | Seleziona il formato di compressione per i file di output Parquet consegnati alla destinazione cloud. Scegli uno dei seguenti formati:<ul><li>[!UICONTROL **Snappy**]: compressione e decompressione veloci con dimensioni file moderate. Ampiamente supportato da piattaforme di dati moderne come BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: ampiamente compatibile, anche con strumenti che non supportano Snappy in modalità nativa. Consigliato se la pipeline a valle richiede uno standard di compressione ampiamente riconosciuto.</li><li>[!UICONTROL **Z Standard (Zstd)**]: elevata efficienza di compressione con decompressione rapida. Adatto se la riduzione delle dimensioni del file è una priorità e i tuoi strumenti supportano Zstd.</li></ul><p>Tutti i formati comprimono i dati all’interno di ciascun file Parquet, una colonna alla volta, in modo che il data warehouse possa ancora leggere solo le colonne necessarie per una query.</p><p>Per informazioni sui vantaggi di Parquet e su come eseguire query o caricare i file dopo averli consegnati, vedere [Operazioni con i file di Parquet nei feed di dati](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
+   | [!UICONTROL **Formato di compressione**] | Select il formato di compressione per i file di output Parquet consegnati alla destinazione cloud. Scegli uno dei seguenti formati:<ul><li>[!UICONTROL **Snappy**]: compressione e decompressione veloci con dimensioni file moderate. Ampiamente supportato da piattaforme di dati moderne come BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: ampiamente compatibile, anche con strumenti che non supportano Snappy in modalità nativa. Consigliato se la pipeline a valle richiede uno standard di compressione ampiamente riconosciuto.</li><li>[!UICONTROL **Z Standard (Zstd)**]: elevata efficienza di compressione con decompressione rapida. Adatto se la riduzione delle dimensioni del file è una priorità e i tuoi strumenti supportano Zstd.</li></ul><p>Tutti i formati comprimono i dati all’interno di ciascun file Parquet, una colonna alla volta, in modo che il data warehouse possa ancora leggere solo le colonne necessarie per una query.</p><p>Per informazioni sui vantaggi di Parquet e su come eseguire query o caricare i file dopo averli consegnati, vedere [Operazioni con i file di Parquet nei feed di dati](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. Nella scheda [!UICONTROL **Consegna**], nella sezione [!UICONTROL **Destinazione**], configura la destinazione in cui desideri inviare i dati.
 
@@ -221,8 +220,8 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
    | Campo | Funzione |
    |---------|----------|
    | [!UICONTROL **Visualizza destinazioni per tutti gli utenti**] | Se sei un amministratore di sistema, puoi abilitare questa opzione per visualizzare le destinazioni create da tutti gli utenti dell’organizzazione. Se questa opzione è disabilitata, vengono visualizzate solo le destinazioni create dall’utente. |
-   | [!UICONTROL **Account**] | Esegui una delle operazioni seguenti:<ul><li>**Utilizza un account esistente:** Seleziona il menu a discesa accanto al campo **[!UICONTROL Account]**. In alternativa, inizia a digitare il nome dell’account, quindi selezionalo dal menu a discesa. <p>Gli account sono disponibili solo se sono stati configurati o se sono condivisi con un&#39;organizzazione di cui fai parte.</p></li><li>**Crea un nuovo account:** Seleziona **[!UICONTROL Aggiungi account]** nel menu a discesa **[!UICONTROL Account]**. Per informazioni su come configurare l&#39;account, vedere [Configurare gli account di esportazione cloud](/help/components/exports/cloud-export-accounts.md).</li></ul> |
-   | [!UICONTROL **Posizione**] | Esegui una delle operazioni seguenti:<ul><li>**Usa una posizione esistente:** Seleziona il menu a discesa accanto al campo **[!UICONTROL Posizione]**. In alternativa, inizia a digitare il nome della posizione, quindi selezionalo dal menu a discesa.</li><li>**Crea un nuovo percorso:** Seleziona **[!UICONTROL Aggiungi percorso]** nel menu a discesa **[!UICONTROL Percorso]**. Per informazioni su come configurare il percorso, vedere [Configurare i percorsi di esportazione cloud](/help/components/exports/cloud-export-locations.md).</li></ul> |
+   | [!UICONTROL **Account**] | Esegui una delle operazioni seguenti:<ul><li>**Utilizza un account esistente:** Select il menu a discesa accanto al campo **[!UICONTROL Account]**. In alternativa, inizia a digitare il nome dell’account, quindi selezionalo dal menu a discesa. <p>Gli account sono disponibili solo se sono stati configurati o se sono condivisi con un&#39;organizzazione di cui fai parte.</p></li><li>**Crea un nuovo account:** Select **[!UICONTROL Aggiungi account]** nel menu a discesa **[!UICONTROL Account]**. Per informazioni su come configurare l&#39;account, vedere [Configurare gli account di esportazione cloud](/help/components/exports/cloud-export-accounts.md).</li></ul> |
+   | [!UICONTROL **Posizione**] | Esegui una delle operazioni seguenti:<ul><li>**Utilizza una posizione esistente:** Select il menu a discesa accanto al campo **[!UICONTROL Posizione]**. In alternativa, inizia a digitare il nome della posizione, quindi selezionalo dal menu a discesa.</li><li>**Crea una nuova posizione:** Select **[!UICONTROL Aggiungi posizione]** nel menu a discesa **[!UICONTROL Posizione]**. Per informazioni su come configurare il percorso, vedere [Configurare i percorsi di esportazione cloud](/help/components/exports/cloud-export-locations.md).</li></ul> |
    | [!UICONTROL **Ignora percorso predefinito o nome file**] | Abilita questa opzione per ignorare il percorso o il nome file predefinito impostato per la posizione selezionata. La sostituzione si applica solo a questo feed di dati e determina dove vengono inviati i file di feed dati.<p>Quando questa opzione è abilitata, viene visualizzato il campo [!UICONTROL **Percorso o nome file**].</p> |
    | [!UICONTROL **Percorso o nome file**]<br/> Disponibile solo quando [!UICONTROL **Ignora percorso predefinito o nome file**] è abilitato | Specifica un percorso o un nome di file (o entrambi) per determinare dove vengono inviati i file all’interno della posizione selezionata. Per salvare i file nella cartella di primo livello del percorso, specificare `/`.<p>Per i feed live, puoi utilizzare una qualsiasi delle seguenti variabili per rendere dinamico il percorso o il nome file:</p><ul><li>**{yyyy}**: anno di calendario a 4 cifre (distinzione maiuscole/minuscole)</li><li>**{yy}**: anno di calendario a 2 cifre (distinzione maiuscole/minuscole)</li><li>**{MM}**: mese di 2 cifre (distinzione maiuscole/minuscole)</li><li>**{dd}**: giorno di 2 cifre (distinzione maiuscole/minuscole)</li><li>**{HH}**: ore a 2 cifre (distinzione maiuscole/minuscole)</li><li>**{mm}**: minuti a 2 cifre (distinzione maiuscole/minuscole)</li><li>**{ss}**: secondi a 2 cifre (distinzione maiuscole/minuscole)</li><li>**{fff}**: nanosecondi di 3 cifre (distinzione maiuscole/minuscole)</li><li>**{instance_id}**: UUID richiesta (istanza)</li><li>**{export_id}**: UUID esportazione (pianificazione)</li><li>**{idx}**: indice con inizio da 0 (incrementato per ciascun file)</li><li>**{total}**: numero totale di file per l&#39;intero processo di trasferimento</li><li>**{completion_millis}**: tempo di trasferimento in millisecondi</li></ul><p>Ad esempio, se specifichi `${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`, un feed live consegnato il 15 gennaio 2027 avrà il percorso e il nome di file seguenti: `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **Notifica problemi, quando completato, e quando scade**] | Specifica uno o più indirizzi e-mail a cui inviare una notifica quando il feed di dati viene completato, è scaduto o riscontra problemi. Separa più indirizzi e-mail con una virgola. |
@@ -280,7 +279,7 @@ La finestra di elaborazione limita la persistenza per ogni impostazione di scade
 
 * [!UICONTROL **Sessione**]: i valori persistono fino alla fine della sessione. Se una sessione è iniziata prima della finestra di elaborazione, i valori impostati prima della finestra di elaborazione non vengono considerati.
 * [!UICONTROL **Finestra di reporting per persona**]: la finestra di elaborazione di 30 giorni viene utilizzata come scadenza. Solo i valori impostati nella finestra di elaborazione persistono.
-* [!UICONTROL **Ora personalizzata**]: i valori persistono per il tempo personalizzato impostato sulla dimensione. Se il tempo personalizzato è più lungo della finestra di elaborazione di 30 giorni, il feed di dati viene rivisto prima dell’inizio della finestra di elaborazione (fino a 90 giorni) in modo che i valori della dimensione impostati prima della finestra di elaborazione possano persistere negli eventi nella consegna.
+* [!UICONTROL **Ora personalizzata**]: i valori persistono per il tempo personalizzato impostato sulla dimensione. Se il tempo personalizzato è più lungo della finestra di elaborazione di 30 giorni, il feed di dati esegue una ricerca prima dell’inizio della finestra di elaborazione (fino a 90 giorni o fino a 13 mesi in B2B edition) in modo che i valori della dimensione impostati prima della finestra di elaborazione possano persistere negli eventi nella consegna.
 
   <!--FOLLOW-UP: Remove this note when the persistence back-end change (AN-495620) ships. Also remove the matching sentence in df-comparison-workspace.md (Dimension persistence bullet).-->
 

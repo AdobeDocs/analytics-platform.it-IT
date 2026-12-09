@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 41%
-
 ---
-
 
 # Panoramica di Content Analytics
 
@@ -105,7 +103,7 @@ I dati multimediali a pagamento vengono raccolti in set di dati ogni giorno dai 
 
 >[!NOTE]
 >
->Se hai concesso la licenza per il componente aggiuntivo Privacy and Security Shield, tieni presente che l’etichettatura DULE o le chiavi gestite dal cliente non coprono esperienze e risorse soggette a Content Analytics. Inoltre, Content Analytics non è un servizio compatibile con HIPAA.
+>Se hai concesso in licenza il componente aggiuntivo Privacy and Security Shield, tieni presente che le etichette di utilizzo dei dati o le chiavi gestite dal cliente non coprono esperienze e risorse soggette a Content Analytics. Inoltre, Content Analytics non è un servizio compatibile con HIPAA.
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ I dati multimediali a pagamento vengono raccolti in set di dati ogni giorno dai 
 >
 >[Generazione rapporti Content Analytics](report/report.md)
 >[Configurare Content Analytics](config/configuration.md)
->[Calcolo dei mancati recapiti e del tasso di mancato recapito in Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=it&lang=it)
+>[Calcolo dei mancati recapiti e del tasso di mancato recapito in Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722)
 >
 
