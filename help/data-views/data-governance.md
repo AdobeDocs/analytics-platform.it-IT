@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 47%
-
+source-wordcount: '780'
+ht-degree: 46%
 ---
-
 # Etichette, criteri e azioni di marketing
 
 Quando crei un set di dati in Experience Platform, puoi creare [etichette di utilizzo dei dati](https://experienceleague.adobe.com/it/docs/experience-platform/data-governance/labels/reference) per alcuni o tutti gli elementi del set di dati. Puoi visualizzare queste etichette e criteri in Customer Journey Analytics.
@@ -50,11 +48,11 @@ Le etichette e le azioni di marketing seguenti sono di particolare interesse per
 
 | Etichetta | Azione di marketing | Definizione |
 |---------|----------|---------|
-| `C2` | [!UICONTROL Esporta a terze parti] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere esportati a terzi, se è abilitato il criterio DULE corrispondente. |
-| `C3` | [!UICONTROL Combinazione con dati direttamente identificabili] | L’etichetta e la relativa azione di marketing indicano che i dati non possono essere combinati o altrimenti utilizzati con informazioni direttamente identificabili, se è abilitato il corrispondente criterio DULE. |
-| `C8` | [!UICONTROL Analytics] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere utilizzati per l’analisi sui siti web o sulle app della tua organizzazione, se è abilitato il criterio DULE corrispondente. |
-| `C9` | [!UICONTROL Data Science] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere utilizzati nei flussi di lavoro di data science, se è abilitato il corrispondente criterio DULE. |
-| `C12` | [!UICONTROL Esportazione dati] | L’etichetta e l’azione di marketing associata indicano che i campi dello schema etichettati in questo modo non possono essere esportati o scaricati da Customer Journey Analytics (tramite reporting, esportazione, API e così via), se è abilitato il corrispondente criterio DULE. |
+| `C2` | [!UICONTROL Esporta a terze parti] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere esportati a terze parti se è abilitato il criterio delle etichette di utilizzo dei dati corrispondente. |
+| `C3` | [!UICONTROL Combinazione con dati direttamente identificabili] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere combinati o altrimenti utilizzati con informazioni direttamente identificabili, se il corrispondente criterio delle etichette di utilizzo dei dati è abilitato. |
+| `C8` | [!UICONTROL Analytics] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere utilizzati per l’analisi sui siti web o sulle app dell’organizzazione, se è abilitato il criterio corrispondente delle etichette di utilizzo dei dati. |
+| `C9` | [!UICONTROL Data Science] | L’etichetta e l’azione di marketing associata indicano che i dati non possono essere utilizzati nei flussi di lavoro di data science se è abilitato il criterio delle etichette di utilizzo dei dati corrispondente. |
+| `C12` | [!UICONTROL Esportazione dati] | L’etichetta e l’azione di marketing associata indicano che i campi dello schema etichettati in questo modo non possono essere esportati o scaricati da Customer Journey Analytics (tramite reporting, esportazione, API e così via), se il corrispondente criterio delle etichette di utilizzo dei dati è abilitato. |
 
 >[!NOTE]
 >

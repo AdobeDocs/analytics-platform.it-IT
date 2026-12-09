@@ -1,6 +1,6 @@
 ---
 title: Segmentazione nei feed dati
-description: Scopri come applicare segmenti ai feed di dati di Customer Journey Analytics e come i segmenti di intervallo di date interagiscono con la finestra di reporting del feed.
+description: Scopri come applicare segmenti ai feed di dati di Customer Journey Analytics e come gli intervalli di date e la finestra di elaborazione di 30 giorni influiscono sulla qualificazione dei segmenti.
 keywords: clickstream;feed dati;feed dati;segmentazione;segmenti;intervallo date
 feature: Components
 hide: true
@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: c7fc5df2a0fd7393b48bfe6bdfa7dccdfffde46c
+source-git-commit: 3ac48685b2139425c9954b4edc4b911296ee7cb9
 workflow-type: tm+mt
-source-wordcount: 357
+source-wordcount: '364'
 ht-degree: 0%
-
 ---
-
 
 # Segmentazione nei feed dati
 
@@ -48,17 +46,19 @@ Quando entrambi sono configurati, Customer Journey Analytics li combina; nell’
 
 ## Segmenti che includono un intervallo di date
 
-Puoi utilizzare segmenti che includono intervalli di date all’interno di un feed di dati. Tuttavia, l’intervallo di reporting è sempre definito dalla consegna pianificata del feed (oraria o giornaliera). Se un segmento contiene un intervallo di date, filtra le righe all’interno della finestra del feed dati senza spostare o espandere la finestra stessa.
+Puoi utilizzare segmenti che includono intervalli di date all’interno di un feed di dati. Tuttavia, ogni consegna contiene sempre gli eventi nella finestra di frequenza del feed (una singola ora o giorno). Se un segmento contiene un intervallo di date, filtra le righe all’interno della finestra di frequenza senza spostare o espandere la finestra stessa.
 
 Questo è diverso da Analysis Workspace, dove l’applicazione di un segmento che include un intervallo di date modifica la finestra di reporting attiva in modo che corrisponda all’intervallo di date del segmento.
 
-## Qualificazione del segmento e intervallo di date di lookback
+## Qualificazione del segmento e finestra di elaborazione
 
-Per i segmenti che utilizzano un contenitore Persona o Sessione, la qualifica è determinata dall&#39;impostazione **Intervallo di date di lookback**, non solo dall&#39;intervallo di consegna. Se una persona è idonea all’interno dell’intervallo di date di lookback, vengono inclusi tutti gli eventi di tale persona nell’intervallo di consegna. L’impostazione del contenitore determina l’ambito:
+Per i segmenti che utilizzano un contenitore Persona o Sessione, la qualifica è determinata dagli eventi nella finestra di elaborazione, non solo dalla finestra di frequenza. La finestra di elaborazione è un periodo continuo di 30 giorni che precede e include la finestra di frequenza. Non può essere cambiata. Gli eventi precedenti alla finestra di elaborazione non vengono considerati.
 
-- **Contenitore eventi**: sono inclusi solo gli eventi che corrispondono ai criteri del segmento all&#39;interno della finestra di consegna.
-- **Contenitore sessione**: sono inclusi tutti gli eventi nelle sessioni qualificate all&#39;interno dell&#39;intervallo di consegna, in cui la qualifica della sessione viene valutata nell&#39;intervallo di date del lookback.
-- **Contenitore persona**: tutti gli eventi all&#39;interno dell&#39;intervallo di consegna sono inclusi per qualsiasi persona qualificata durante l&#39;intervallo di date di lookback.
+L’impostazione del contenitore determina l’ambito:
 
-Per ulteriori informazioni sull&#39;intervallo di date del lookback e su come questo influisce sulla qualificazione dei segmenti, vedi [Creare un feed di dati](/help/components/exports/cja-data-feeds/create-feed.md).
+- **Contenitore eventi**: sono inclusi solo gli eventi che corrispondono ai criteri del segmento all&#39;interno della finestra di frequenza.
+- **Contenitore sessione**: sono inclusi tutti gli eventi nelle sessioni qualificate all&#39;interno della finestra di frequenza, in cui la qualifica della sessione viene valutata nella finestra di elaborazione.
+- **Contenitore persona**: tutti gli eventi all&#39;interno della finestra di frequenza vengono inclusi per qualsiasi persona qualificata durante la finestra di elaborazione.
+
+Per ulteriori informazioni sulla finestra di elaborazione e su come questa influisce sulla qualificazione dei segmenti, vedere [Comprendere la finestra di elaborazione](/help/components/exports/cja-data-feeds/create-feed.md#data-feed-processing-window).
 
