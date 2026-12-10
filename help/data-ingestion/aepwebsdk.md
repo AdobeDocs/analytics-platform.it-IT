@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 58%
+source-wordcount: '3551'
+ht-degree: 57%
 ---
 # Acquisire dati tramite Web SDK
 
@@ -91,11 +91,11 @@ Per configurare lo schema:
 
 1. Nell&#39;interfaccia utente di Adobe Experience Platform, nella barra a sinistra, seleziona **[!UICONTROL Schemi]** in [!UICONTROL GESTIONE DATI].
 
-1. Seleziona **[!UICONTROL Crea schema]**.
+1. Select **[!UICONTROL Crea schema]**.
 
-1. Nel passaggio Selezionare una classe della procedura guidata Crea schema:
+1. In Select un passaggio di classe della procedura guidata Crea schema:
 
-   1. Seleziona **[!UICONTROL Evento esperienza]**.
+   1. Select **[!UICONTROL Evento esperienza]**.
 
       ![Creare uno schema che evidenzia l’evento esperienza](./assets/create-ee-schema-wizard-step-1.png)
 
@@ -116,7 +116,7 @@ Per configurare lo schema:
 
 1. Nella scheda Struttura dello schema di esempio:
 
-   1. Selezionare **[!UICONTROL + Aggiungi]** in [!UICONTROL Gruppi di campi].
+   1. Select **[!UICONTROL + Add]** in [!UICONTROL Gruppi di campi].
 
       ![Aggiungere un gruppo di campi](./assets/add-field-group-button.png)
 
@@ -130,11 +130,11 @@ Per configurare lo schema:
 
       ![Anteprima AEP Web SDK ExperienceEvent fieldgroup](./assets/aepwebsdk-experiencevent-preview.png)
 
-      Seleziona **[!UICONTROL Indietro]** per chiudere l&#39;anteprima.
+      Select **[!UICONTROL Indietro]** per chiudere l&#39;anteprima.
 
    1. Seleziona **[!UICONTROL Aggiungi gruppi di campi]**.
 
-1. Seleziona **[!UICONTROL +]** accanto al nome dello schema nel pannello [!UICONTROL Struttura].
+1. Select **[!UICONTROL +]** accanto al nome dello schema nel pannello [!UICONTROL Struttura].
 
    ![Pulsante per l’aggiunta di campi nello schema di esempio](./assets/example-schema-plus.png)
 
@@ -148,9 +148,9 @@ Per configurare lo schema:
 
    L’oggetto di identificazione aggiunge funzionalità di individuazione dello schema. Nel tuo caso, vuoi identificare i profili che visitano il tuo sito utilizzando l’ECID e l’indirizzo e-mail. Sono disponibili molti altri attributi per monitorare l’identificazione del visitatore (ad esempio, ID cliente, ID di fidelizzazione).
 
-   Seleziona **[!UICONTROL Applica]** per aggiungere questo oggetto allo schema.
+   Select **[!UICONTROL Applica]** per aggiungere questo oggetto allo schema.
 
-1. Seleziona il campo **[!UICONTROL ecid]** nell&#39;oggetto di identificazione appena aggiunto, quindi seleziona **[!UICONTROL Identità]** e **[!UICONTROL Identità primaria]** e **[!UICONTROL ECID]** dall&#39;elenco [!UICONTROL Spazio dei nomi identità] nel pannello di destra.
+1. Select il campo **[!UICONTROL ecid]** nell&#39;oggetto di identificazione appena aggiunto e selezionare **[!UICONTROL Identità]** e **[!UICONTROL Identità primaria]** e **[!UICONTROL ECID]** dall&#39;elenco [!UICONTROL Spazio dei nomi identità] nel pannello di destra.
 
    ![Specificare ECID come identità](./assets/specify-identity.png)
 
@@ -158,7 +158,7 @@ Per configurare lo schema:
 
    Seleziona **[!UICONTROL Applica]**. Nell’attributo ecid viene visualizzata l’icona di un’impronta digitale.
 
-1. Seleziona il campo **[!UICONTROL email]** nell&#39;oggetto di identificazione appena aggiunto, quindi seleziona **[!UICONTROL Identity]** e **[!UICONTROL Email]** dall&#39;elenco [!UICONTROL Identity namespace] nel pannello [!UICONTROL Field Properties].
+1. Select il campo **[!UICONTROL email]** nell&#39;oggetto di identificazione appena aggiunto e seleziona **[!UICONTROL Identity]** e **[!UICONTROL Email]** dall&#39;elenco [!UICONTROL Identity namespace] nel pannello [!UICONTROL Field Properties].
 
    ![Specificare l&#39;indirizzo e-mail come identità](./assets/specify-email-identity.png)
 
@@ -168,7 +168,7 @@ Per configurare lo schema:
 
    Seleziona **[!UICONTROL Salva]**.
 
-1. Seleziona l&#39;elemento principale dello schema con il nome dello schema, quindi seleziona l&#39;opzione **[!UICONTROL Profilo]**.
+1. Select l&#39;elemento radice dello schema che visualizza il nome dello schema, quindi selezionare l&#39;opzione **[!UICONTROL Profilo]**.
 
    Viene richiesto di abilitare lo schema per il profilo. Una volta abilitato, quando i dati vengono inseriti in set di dati basati su questo schema, tali dati vengono uniti su Real-Time Customer Profile.
 
@@ -180,7 +180,7 @@ Per configurare lo schema:
 
    ![Abilitare lo schema per il profilo](./assets/enable-for-profile.png)
 
-1. Seleziona **[!UICONTROL Salva]** per salvare lo schema.
+1. Salva **[!UICONTROL Salva]** in Select per salvare lo schema.
 
 Hai creato uno schema minimo che modella i dati che puoi acquisire dal tuo sito Web. Lo schema consente di identificare i profili utilizzando l’ECID e l’indirizzo e-mail. Abilitando lo schema per il profilo, garantisci che i dati acquisiti dal tuo sito web vengano aggiunti a Real-Time Customer Profile.
 
@@ -208,7 +208,7 @@ Per configurare il set di dati:
 
 1. Nell&#39;interfaccia utente di Adobe Experience Platform, nella barra a sinistra, seleziona **[!UICONTROL Set di dati]** in [!UICONTROL GESTIONE DATI].
 
-2. Seleziona **[!UICONTROL Crea set di dati]**.
+2. **[!UICONTROL Crea set di dati]** di Select.
 
    ![Creare un set di dati](./assets/create-dataset.png)
 
@@ -216,7 +216,7 @@ Per configurare il set di dati:
 
    ![Creare un set di dati da uno schema](./assets/create-dataset-from-schema.png)
 
-4. Seleziona lo schema creato in precedenza e seleziona **[!UICONTROL Successivo]**.
+4. Select lo schema creato in precedenza e seleziona **[!UICONTROL Avanti]**.
 
 5. Assegna un nome al set di dati e (facoltativamente) fornisci una descrizione.
 
@@ -224,7 +224,7 @@ Per configurare il set di dati:
 
 6. Seleziona **[!UICONTROL Fine]**.
 
-7. Selezionare l&#39;opzione **[!UICONTROL Profilo]**.
+7. Select l&#39;opzione **[!UICONTROL Profilo]**.
 
    Viene richiesto di abilitare il set di dati per il profilo. Una volta abilitato, il set di dati arricchisce i profili dei clienti in tempo reale con i relativi dati inseriti.
 
@@ -248,13 +248,13 @@ Per impostare il flusso di dati:
 
 2. Seleziona **[!UICONTROL Nuovo flusso di dati]**.
 
-3. Assegna un nome e una descrizione al tuo flusso di dati. Seleziona lo schema dall&#39;elenco [!UICONTROL Schema evento].
+3. Assegna un nome e una descrizione al tuo flusso di dati. Select lo schema dall&#39;elenco [!UICONTROL Schema evento].
 
    ![Nuovo flusso di dati](./assets/new-datastream.png)
 
 4. Seleziona **[!UICONTROL Salva]**.
 
-5. Selezionare **[!UICONTROL Aggiungi servizio]**.
+5. Select **[!UICONTROL Aggiungi servizio]**.
 
 6. Nella schermata [!UICONTROL Aggiungi servizio]:
 
@@ -262,7 +262,7 @@ Per impostare il flusso di dati:
 
    2. Assicurarsi che **[!UICONTROL Enabled]** sia selezionato.
 
-   3. Seleziona il set di dati dall&#39;elenco [!UICONTROL Set di dati evento].
+   3. Select il set di dati dall&#39;elenco [!UICONTROL Set di dati evento].
 
       ![Servizio AEP del flusso di dati](./assets/datastream-aep-service.png)
 
@@ -284,7 +284,7 @@ Per implementare il codice sul sito per raccogliere effettivamente i dati, utili
 
 2. Seleziona **[!UICONTROL Nuova proprietà]**.
 
-   Assegna un nome al tag, seleziona **[!UICONTROL Web]** e immetti un nome di dominio. Seleziona **[!UICONTROL Salva]** per continuare.
+   Assegna un nome al tag, seleziona **[!UICONTROL Web]** e immetti un nome di dominio. Select **[!UICONTROL Salva]** per continuare.
 
    ![Creare una proprietà](./assets/create-property.png)
 
@@ -292,7 +292,7 @@ Per implementare il codice sul sito per raccogliere effettivamente i dati, utili
 
 Dopo aver creato il tag, devi configurarlo con le estensioni corrette e configurare elementi dati e regole in base a come desideri tenere traccia del sito e inviare dati a Adobe Experience Platform.
 
-Seleziona il tag appena creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
+Select il nuovo tag creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
 
 
 #### **Estensioni**
@@ -301,21 +301,21 @@ Per garantire che sia possibile inviare dati a Adobe Experience Platform (tramit
 
 Per creare e configurare l’estensione Adobe Experience Platform Web SDK:
 
-1. Seleziona **[!UICONTROL Estensioni]** nella barra a sinistra.
+1. Select **[!UICONTROL Estensioni]** nella barra a sinistra.
 
-2. Seleziona **[!UICONTROL Catalogo]** nella barra superiore.
+2. Select **[!UICONTROL Catalogo]** nella barra superiore.
 
-3. Cerca o scorri fino all&#39;estensione Adobe Experience Platform Web SDK e seleziona **[!UICONTROL Installa]** per installarla.
+3. Cerca o scorri fino all&#39;estensione Adobe Experience Platform Web SDK e Select **[!UICONTROL Installa]** per installarla.
 
    <img src="./assets/aepwebsdk-extension.png" width="35%"/>
 
-4. Seleziona la sandbox e lo stream di dati creato in precedenza per il tuo [!UICONTROL ambiente di produzione] e (facoltativo) [!UICONTROL ambiente di staging] e [!UICONTROL ambiente di sviluppo].
+4. Select la sandbox e lo stream di dati creato in precedenza per il [!UICONTROL ambiente di produzione] e (facoltativo) [!UICONTROL ambiente di staging] e [!UICONTROL ambiente di sviluppo].
 
    ![Configurazione dell’estensione AEP Web SDK](./assets/aepwebsk-extension-datastreams.png)
 
    Seleziona **[!UICONTROL Salva]**.
 
-Per ulteriori informazioni, consulta la sezione [Configurare l’estensione Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html?lang=it).
+Per ulteriori informazioni, consulta la sezione [Configurare l’estensione Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html).
 
 Il Web SDK ottiene l&#39;ECID da Edge Network, quindi non è necessario aggiungere l&#39;estensione tag [!UICONTROL Experience Cloud ID Service] alla proprietà.
 
@@ -327,25 +327,23 @@ Esistono diversi tipi di elementi dati. Devi innanzitutto impostare un elemento 
 
 Per definire un elemento dati nome pagina:
 
-1. Seleziona **[!UICONTROL Elementi dati]** nella barra a sinistra.
+1. Select **[!UICONTROL Elementi dati]** nella barra a sinistra.
 
-2. Selezionare **[!UICONTROL Aggiungi elemento dati]**.
+2. Select **[!UICONTROL Aggiungi elemento dati]**.
 
 3. Nella finestra di dialogo [!UICONTROL Crea elemento dati]:
 
    - Assegna un nome all’elemento dati, ad esempio `Page Name` (Nome pagina).
 
-   - Seleziona **[!UICONTROL Core]** dall&#39;elenco [!UICONTROL Estensione].
+   - Select **[!UICONTROL Core]** dall&#39;elenco [!UICONTROL Estensione].
 
-   - Selezionare **[!UICONTROL Informazioni pagina]** dall&#39;elenco [!UICONTROL Tipo elemento dati].
+   - Select **[!UICONTROL Informazioni pagina]** dall&#39;elenco [!UICONTROL Tipo elemento dati].
 
-   - Selezionare **[!UICONTROL Titolo]** dall&#39;elenco [!UICONTROL Attributo].
+   - Select **[!UICONTROL Titolo]** dall&#39;elenco [!UICONTROL Attributo].
 
      ![Creare un elemento dati utilizzando le informazioni della pagina](./assets/create-dataelement-1.png)
 
-     In alternativa, è possibile utilizzare il valore di una variabile del livello dati, ad esempio `pageName` e il tipo di elemento dati [!UICONTROL Variabile JavaScript] per definire l&#39;elemento dati.
-
-     ![Creare un elemento dati utilizzando una variabile Javascript](./assets/create-dataelement-2.png)
+     In alternativa, se il tuo sito utilizza [Adobe Client Data Layer](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), avresti potuto utilizzare un valore del livello dati. Installa l&#39;estensione Adobe Client Data Layer, quindi utilizza il tipo di elemento dati [Data Layer calcolato](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con un percorso come `page.name`.
 
    - Seleziona **[!UICONTROL Salva]**.
 
@@ -353,21 +351,21 @@ Ora vuoi mappare uno qualsiasi degli elementi dati specifici allo schema definit
 
 Per definire un elemento dati oggetto XDM:
 
-1. Seleziona **[!UICONTROL Elementi dati]** nella barra a sinistra.
+1. Select **[!UICONTROL Elementi dati]** nella barra a sinistra.
 
-2. Selezionare **[!UICONTROL Aggiungi elemento dati]**.
+2. Select **[!UICONTROL Aggiungi elemento dati]**.
 
 3. Nella finestra di dialogo [!UICONTROL Crea elemento dati]:
 
    - Assegna un nome all’elemento dati, ad esempio `XDM - Page View` (Nome pagina).
 
-   - Selezionare **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco [!UICONTROL Estensione].
+   - Select **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco [!UICONTROL Estensione].
 
-   - Selezionare **[!UICONTROL Oggetto XDM]** dall&#39;elenco [!UICONTROL Tipo elemento dati].
+   - Oggetto Select **[!UICONTROL XDM]** dall&#39;elenco [!UICONTROL Data Element Type].
 
-   - Seleziona la sandbox dall&#39;elenco [!UICONTROL Sandbox].
+   - Select la sandbox dall&#39;elenco [!UICONTROL Sandbox].
 
-   - Seleziona lo schema dall&#39;elenco [!UICONTROL Schema].
+   - Select lo schema dall&#39;elenco [!UICONTROL Schema].
 
    - Mappa l’attributo `web > webPageDetails > name` all’elemento dati Page Name (Nome pagina), definito nello schema.
 
@@ -382,7 +380,7 @@ I tag in Adobe Experience Platform seguono un sistema basato su regole. Cercano 
 
 Per definire una regola:
 
-1. Seleziona **[!UICONTROL Regole]** nella barra a sinistra.
+1. **[!UICONTROL Regole]** di Select nella barra a sinistra.
 
 2. Seleziona **[!UICONTROL Crea nuova regola]**.
 
@@ -390,13 +388,13 @@ Per definire una regola:
 
    - Assegna un nome alla regola, ad esempio `Page View`.
 
-   - Seleziona **[!UICONTROL + Aggiungi]** sotto [!UICONTROL Eventi].
+   - Select **[!UICONTROL + Aggiungi]** sotto [!UICONTROL Eventi].
 
    - Nella finestra di dialogo [!UICONTROL Configurazione evento]:
 
-     - Seleziona **[!UICONTROL Core]** dall&#39;elenco [!UICONTROL Estensione].
+     - Select **[!UICONTROL Core]** dall&#39;elenco [!UICONTROL Estensione].
 
-     - Selezionare **[!UICONTROL Window Loaded]** dall&#39;elenco [!UICONTROL Event Type].
+     - Select **[!UICONTROL Window Loaded]** dall&#39;elenco [!UICONTROL Event Type].
 
        ![Regola - Configurazione evento](./assets/event-windowloaded-pageview.png)
 
@@ -404,17 +402,17 @@ Per definire una regola:
 
 
 
-   - Seleziona **[!UICONTROL + Aggiungi]** sotto [!UICONTROL Azioni].
+   - Select **[!UICONTROL + Add]** sotto [!UICONTROL Actions].
 
    - Nella finestra di dialogo [!UICONTROL Configurazione azione]:
 
-     - Selezionare **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco [!UICONTROL Estensione].
+     - Select **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco [!UICONTROL Estensione].
 
-     - Selezionare **[!UICONTROL Invia evento]** dall&#39;elenco [!UICONTROL Tipo azione].
+     - Select **[!UICONTROL Invia evento]** dall&#39;elenco [!UICONTROL Tipo azione].
 
-     - Selezionare **[!UICONTROL web.webpagedetails.pageViews]** dall&#39;elenco [!UICONTROL Type].
+     - Select **[!UICONTROL web.webpagedetails.pageViews]** dall&#39;elenco [!UICONTROL Type].
 
-     - Seleziona l&#39;icona del cilindro accanto a [!UICONTROL dati XDM] e seleziona **[!UICONTROL XDM - Visualizzazione pagina]** dall&#39;elenco degli elementi dati.
+     - Select l&#39;icona del cilindro accanto a [!UICONTROL dati XDM] e Select **[!UICONTROL XDM - Visualizzazione pagina]** dall&#39;elenco degli elementi dati.
 
      ![Regola - Configurazione azione](./assets/action-pageview-xdm.png)
 
@@ -438,21 +436,21 @@ Dopo aver definito elementi dati e regole, devi generare e pubblicare il tag. Qu
 
 Per generare e pubblicare il tag:
 
-1. Seleziona **[!UICONTROL Flusso di pubblicazione]** dalla barra a sinistra.
+1. Flusso di pubblicazione ]**di Select dalla barra a sinistra.**[!UICONTROL 
 
-2. Seleziona **[!UICONTROL Seleziona una libreria di lavoro]**, seguita da **[!UICONTROL Aggiungi libreria...]**.
+2. Select **[!UICONTROL Select è una libreria di lavoro]**, seguita da **[!UICONTROL Aggiungi libreria...]**.
 
 3. Nella finestra di dialogo [!UICONTROL Crea libreria]:
 
    - Assegna un nome alla libreria.
 
-   - Selezionare **[!UICONTROL Sviluppo (sviluppo)]** dall&#39;elenco [!UICONTROL Ambiente].
+   - Sviluppo (sviluppo)]**di Select**[!UICONTROL  dall&#39;elenco [!UICONTROL Ambiente].
 
-   - Selezionare **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
+   - Select **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
 
      ![Pubblica - Crea libreria](./assets/create-library-aep.png)
 
-   - Seleziona **[!UICONTROL Salva e genera in sviluppo]**.
+   - Salvataggio e compilazione di Select **[!UICONTROL in fase di sviluppo]**.
 
    Il tag viene salvato e quindi creato per il tuo ambiente di sviluppo. Un punto verde indica la corretta compilazione del tag nell’ambiente di sviluppo.
 
@@ -471,7 +469,7 @@ Infine, devi installare il tag sul sito web di cui desideri tenere traccia, il c
 
 Per ottenere il codice che fa riferimento al tag:
 
-1. Seleziona **[!UICONTROL Ambienti]** nella barra a sinistra.
+1. Select **[!UICONTROL Ambienti]** nella barra a sinistra.
 
 2. Dall’elenco degli ambienti, seleziona il pulsante di installazione (casella) corretto.
 
@@ -483,7 +481,7 @@ Per ottenere il codice che fa riferimento al tag:
 
    ![Ambiente](./assets/environment.png)
 
-3. Seleziona **[!UICONTROL Chiudi]**.
+3. Select **[!UICONTROL Chiudi]**.
 
 Invece del codice per l’ambiente di sviluppo, potresti aver selezionato un altro ambiente (gestione temporanea, produzione) in base al punto in cui stai distribuendo l’SDK Web di Adobe Experience Platform.
 
@@ -511,13 +509,13 @@ Per creare la connessione:
 
    Denomina e descrivi la connessione in [!UICONTROL Impostazioni connessione].
 
-   Selezionare la sandbox corretta dall&#39;elenco [!UICONTROL Sandbox] in [!UICONTROL Impostazioni dati] e selezionare il numero di eventi giornalieri dall&#39;elenco [!UICONTROL Numero medio di eventi giornalieri].
+   Select la sandbox corretta dall&#39;elenco [!UICONTROL Sandbox] in [!UICONTROL Impostazioni dati] e selezionare il numero di eventi giornalieri dall&#39;elenco [!UICONTROL Numero medio di eventi giornalieri].
 
    ![Impostazioni della connessione](./assets/cja-connections-1.png)
 
-   Seleziona **[!UICONTROL Aggiungi set di dati]**.
+   Select **[!UICONTROL Aggiungi set di dati]**.
 
-   Nel passaggio [!UICONTROL Seleziona set di dati] in [!UICONTROL Aggiungi set di dati]:
+   Nel passaggio [!UICONTROL Set di dati di Select] in [!UICONTROL Aggiungi set di dati]:
 
    - Seleziona il set di dati creato in precedenza (`Example dataset` (Set di dati di fidelizzazione di esempio)) e qualsiasi altro set di dati da includere nella connessione.
 
@@ -529,15 +527,15 @@ Per creare la connessione:
 
    - Per ogni set di dati:
 
-     - Seleziona un [!UICONTROL ID persona] dalle identità disponibili definite negli schemi di set di dati in Adobe Experience Platform.
+     - Select ha un [!UICONTROL ID persona] dalle identità disponibili definite negli schemi di set di dati in Adobe Experience Platform.
 
-     - Selezionare l&#39;origine dati corretta dall&#39;elenco [!UICONTROL Tipo origine dati]. Se si specifica **[!UICONTROL Altro]**, aggiungere una descrizione per l&#39;origine dati.
+     - Select: l&#39;origine dati corretta dall&#39;elenco [!UICONTROL Tipo origine dati]. Se si specifica **[!UICONTROL Altro]**, aggiungere una descrizione per l&#39;origine dati.
 
      - Imposta **[!UICONTROL Importa tutti i nuovi dati]** e **[!UICONTROL Recupera i dati esistenti del set di dati]** in base alle tue preferenze.
 
      ![Configurare i set di dati](./assets/cja-connections-3b.png)
 
-   - Seleziona **[!UICONTROL Aggiungi set di dati]**.
+   - Select **[!UICONTROL Aggiungi set di dati]**.
 
    Seleziona **[!UICONTROL Salva]**.
 
@@ -551,11 +549,11 @@ Per creare la visualizzazione dati:
 
 1. Nell&#39;interfaccia utente di Customer Journey Analytics, seleziona **[!UICONTROL Visualizzazioni dati]**, facoltativamente da **[!UICONTROL Gestione dati]**, nel menu principale.
 
-2. Selezionare **[!UICONTROL Crea nuova visualizzazione dati]**.
+2. Select **[!UICONTROL Crea nuova visualizzazione dati]**.
 
 3. Nel passaggio [!UICONTROL Configura]:
 
-   Selezionare la connessione dall&#39;elenco [!UICONTROL Connessione].
+   Select la tua connessione dall&#39;elenco [!UICONTROL Connessione].
 
    Assegna un nome e (facoltativamente) una descrizione alla connessione.
 
@@ -588,9 +586,9 @@ Per creare il progetto:
 
 1. Nell&#39;interfaccia utente di Customer Journey Analytics, seleziona **[!UICONTROL Progetti]** nel menu principale.
 
-2. Seleziona **[!UICONTROL Progetti]** nel menu di navigazione a sinistra.
+2. **[!UICONTROL Progetti]** Select nel menu di navigazione a sinistra.
 
-3. Seleziona **[!UICONTROL Crea progetto]**.
+3. **[!UICONTROL Crea progetto]** Select.
 
    ![Progetto Workspace](./assets/cja-projects-1.png)
 

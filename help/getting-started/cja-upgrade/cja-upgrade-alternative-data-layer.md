@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # Alternativa di aggiornamento: inviare il livello dati a Customer Journey Analytics {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ Di seguito sono riportati i vantaggi e gli svantaggi dell&#39;utilizzo di questa
 I passaggi di base per inviare l’intero livello dati a Customer Journey Analytics sono i seguenti:
 
 1. Configura l’implementazione per inviare i dati ad Adobe al momento desiderato e configura il payload JSON affinché corrisponda all’intero livello di dati.
+
+   Se il sito utilizza Adobe Client Data Layer, inviarne lo stato calcolato nell&#39;oggetto `data`. Vedi [Inviare il livello dati per la mappatura nello stream di dati](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Mappa ogni elemento del livello dati sul campo XDM desiderato.
 

@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 Utilizza questa pagina per confrontare gli strumenti di reporting ed esportazione di Customer Journey Analytics sugli attributi chiave, per aiutarti a scegliere lo strumento giusto per le tue esigenze di analisi o esportazione dei dati.
 
-| Nome del prodotto e collegamento all’Aiuto | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Esportazione tabella completa](/help/analysis-workspace/export/export-cloud.md) | [Feed dati](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | Estensione BI | Collaboratore |
+| Nome del prodotto e collegamento all’Aiuto | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Esportazione tabella completa](/help/analysis-workspace/export/export-cloud.md) | [Feed dati](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | Estensione BI | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **Metodo di accesso** | Browser | Microsoft Excel | Browser | Configurazione tramite browser | Strumenti API RESTful | Strumenti compatibili con MCP | Strumenti BI | Strumenti compatibili con MCP |
 | **Granularità dei dati** | Aggregata | Aggregata | Aggregata | Evento | Aggregata | Aggregata | Aggregata | Aggregata |
 | **ECID disponibile** | No | No | No | Sì | No | No | No | No |
 | **Timestamp disponibile** | No | No | No | Sì | No | No | No | No |
 | **Livello di elaborazione** | Elaborazione completa | Elaborazione completa, con rapporto in tempo reale separato | Elaborazione completa | Elaborazione completa | Elaborazione completa | Elaborazione completa | Elaborazione completa | Elaborazione completa |
-| **Dove viene applicato il filtro bot** | All&#39;interno di [Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) e/o entro [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | All&#39;interno di [Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) e/o entro [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | All&#39;interno di [Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) e/o entro [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | All&#39;interno di [Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) e/o entro [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) |  |  | All&#39;interno di [Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) e/o entro [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | |
+| **Dove è applicato il filtro bot** <br> [Ulteriori informazioni](/help/data-views/create-dataview.md#segment-settings) | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati | Visualizzazione dati |
 | **Limite righe visibili (prima dell’impaginazione)** | 400 | 50,000 | Limite di 3 milioni, 30 milioni, 150 milioni o 300 milioni, a seconda del livello | Dipende dal livello | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Visualizzazioni dati multiple** | Sì, un progetto può contenere dati provenienti da più visualizzazioni dati | Sì, un progetto può contenere dati provenienti da più visualizzazioni dati | No, un’esportazione può contenere dati provenienti da una sola visualizzazione dati | No, un’esportazione può contenere dati provenienti da una sola visualizzazione dati | No, ogni query può fare riferimento a una sola visualizzazione dati | No, ogni query può fare riferimento a una sola visualizzazione dati | No, ogni query può fare riferimento a una sola visualizzazione dati | Sì, se richiesto dall&#39;utente |
 | **Numero di colonne della dimensione** | Fino a 5 | ? | Fino a 10 | Senza limiti | Fino a 5 | ? | ? | ? |
