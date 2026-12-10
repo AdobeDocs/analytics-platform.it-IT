@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 6%
@@ -82,7 +82,7 @@ Per visualizzare le configurazioni esistenti di Informazioni sulla conversazione
 
 Per creare una nuova configurazione di Informazioni sulla conversazione:
 
-1. Selezionare **[!UICONTROL Crea configurazione]**.
+1. Select **[!UICONTROL Crea configurazione]**.
 1. Utilizza la finestra di dialogo [**[!UICONTROL Crea configurazione]**](./configure.md) per configurare gli approfondimenti sulla conversazione.
 
 ## Modificare una configurazione
@@ -91,9 +91,9 @@ Per modificare una configurazione esistente di Informazioni sulla conversazione:
 
 1. Esegui una delle operazioni seguenti:
 
-   * Seleziona il nome della configurazione da modificare.
-   * Seleziona la casella di controllo accanto alla configurazione da modificare, quindi seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica]** dalla barra delle azioni blu.
-   * Seleziona ![Altro](/help/assets/icons/More.svg) per la configurazione da modificare. Dal menu di scelta rapida selezionare ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica]**.
+   * Select il nome della configurazione da modificare.
+   * Select la casella di controllo accanto alla configurazione da modificare, quindi seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica]** dalla barra delle azioni blu.
+   * Select ![Altro](/help/assets/icons/More.svg) per la configurazione da modificare. Dal menu di scelta rapida selezionare ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica]**.
 
 1. Utilizza la finestra di dialogo [**[!UICONTROL Configurazione / _nome della configurazione_]**](./configure.md) per gestire gli approfondimenti sulla conversazione.
 
@@ -103,7 +103,7 @@ Per eliminare una configurazione esistente di Informazioni sulla conversazione:
 
 1. Esegui una delle operazioni seguenti:
 
-   * Seleziona la casella di controllo accanto alla configurazione da eliminare, quindi seleziona ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]** dalla barra blu delle azioni.
-   * Seleziona ![Altro](/help/assets/icons/More.svg) per la configurazione da modificare. Dal menu di scelta rapida selezionare ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]**.
+   * Select la casella di controllo accanto alla configurazione da eliminare, quindi seleziona ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]** dalla barra blu delle azioni.
+   * Select ![Altro](/help/assets/icons/More.svg) per la configurazione da modificare. Dal menu di scelta rapida selezionare ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]**.
 
 1. Nella finestra di dialogo **[!UICONTROL Elimina configurazione]**, seleziona **[!UICONTROL Elimina]** per eliminare la configurazione. Seleziona **[!UICONTROL Annulla]** per annullare.
