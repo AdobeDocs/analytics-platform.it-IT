@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Supporto delle funzioni di Customer Journey Analytics
 
@@ -130,7 +130,7 @@ Nella tabella seguente sono elencate le funzioni disponibili in Customer Journey
 | **Rilevazione delle anomalie** | Supporto completo |
 | **Trasferimento risorse** | Supporto completo |
 | **Funzioni di attribuzione** | Supporto completo |
-| **Rilevamento bot** | [Supporto completo](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) |
+| **Rilevamento bot** | Supporto completo. [Rilevamento bot Datastream](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) aggiunge un punteggio bot a ogni evento nel campo `botDetection.score`, che consente di creare segmenti per includere o escludere i dati bot. Puoi anche utilizzare il modello di campo derivato da [Rilevamento bot semplice](/help/data-views/derived-fields/derived-fields.md#botdetection). |
 | **Metriche calcolate** | Supporto completo. Eventuali metriche calcolate esistenti nella versione tradizionale di Analysis Workspace non vengono caricate in Customer Journey Analytics. |
 | **Eventi calendario** | Supporto completo. Gli eventi Calendario sono stati implementati come [Annotazioni](/help/components/annotations/overview.md) in Workspace. |
 | **Download di CSV** | Supporto completo |

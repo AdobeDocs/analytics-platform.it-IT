@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # Campi derivati {#derived-fields}
 
@@ -393,6 +393,8 @@ Per utilizzare il modello, è necessario specificare i parametri corretti per og
 
 Questo modello di funzione implementa l’identificazione di un bot leggero.
 
+Se raccogli dati tramite Edge Network con [rilevamento bot dello stream di dati](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) abilitato, i tuoi eventi includono già un punteggio bot su cui puoi segmentare direttamente. Vedi [Impostazioni (segmenti)](/help/data-views/create-dataview.md#segment-settings).
+
 +++ Dettagli
 
 {{select-package}}
@@ -724,7 +726,7 @@ Definisci un campo derivato `Trip Duration (bucketed)`. Nel generatore di regole
 
 ## Ulteriori informazioni {#casewhen-more-info}
 
-Customer Journey Analytics utilizza una struttura di contenitori nidificati, modellata su [XDM](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/home.html?lang=it) (Experience Data Model) di Adobe Experience Platform. Consulta [Contenitori](../create-dataview.md#containers) e [Contenitori di segmenti](/help/components/segments/seg-overview.md#containers) per ulteriori informazioni di base. Questo modello di contenitore, anche se per sua natura flessibile, impone alcuni vincoli quando si utilizza il generatore di regole.
+Customer Journey Analytics utilizza una struttura di contenitori nidificati, modellata su [XDM](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=it) (Experience Data Model) di Adobe Experience Platform. Consulta [Contenitori](../create-dataview.md#containers) e [Contenitori di segmenti](/help/components/segments/seg-overview.md#containers) per ulteriori informazioni di base. Questo modello di contenitore, anche se per sua natura flessibile, impone alcuni vincoli quando si utilizza il generatore di regole.
 
 Customer Journey Analytics utilizza il seguente modello di contenitore predefinito:
 

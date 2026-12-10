@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # Creare o modificare una visualizzazione di dati
 
@@ -130,7 +130,7 @@ Questa sezione è visibile solo per gli amministratori che dispongono del provis
 
 <!-- markdownlint-enable MD034 -->
 
-Selezionare **[!UICONTROL Abilita per Data Insights Agent]** per abilitare la visualizzazione dati per Data Insights Agent. Data Insights Agent è un agente generativo di conversazione basata su intelligenza artificiale che consente di analizzare rapidamente i dati tramite messaggi di testo. L’agente crea visualizzazioni rilevanti in Analysis Workspace utilizzando i componenti della visualizzazione dati e i dati effettivi.
+Select **[!UICONTROL Abilita per Data Insights Agent]** per abilitare la visualizzazione dati per Data Insights Agent. Data Insights Agent è un agente generativo di conversazione basata su intelligenza artificiale che consente di analizzare rapidamente i dati tramite messaggi di testo. L’agente crea visualizzazioni rilevanti in Analysis Workspace utilizzando i componenti della visualizzazione dati e i dati effettivi.
 
 
 ### Calendario
@@ -182,7 +182,7 @@ Definisce il nome dei contenitori per la visualizzazione dati. I nomi dei conten
 
 Per rinominare i contenitori di sistema:
 
-1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) per modificare **[!UICONTROL Nome visualizzato]** del contenitore.
+1. Select ![Modifica](/help/assets/icons/Edit.svg) per modificare il **[!UICONTROL Nome visualizzato]** del contenitore.
 1. Definisci un nuovo nome per il contenitore.
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -197,16 +197,16 @@ Aggiungi contenitori personalizzati alla visualizzazione dati in modo da poter u
 
 Per aggiungere un contenitore personalizzato:
 
-1. Seleziona **[!UICONTROL Aggiungi contenitore personalizzato]**.
+1. Select **[!UICONTROL Aggiungi contenitore personalizzato]**.
 1. Nella finestra di dialogo **[!UICONTROL Aggiungi contenitore]**:
-   1. Selezionare un contenitore dal menu a discesa **[!UICONTROL Contenitore]**. Ad esempio: **[!UICONTROL productListItems.productCategories]**. Al momento della selezione, vengono visualizzati i valori aggiornati per **[!UICONTROL Percorso schema]** e **[!UICONTROL Tipo schema]**.
+   1. Select un contenitore dal menu a discesa **[!UICONTROL Contenitore]**. Ad esempio: **[!UICONTROL productListItems.productCategories]**. Al momento della selezione, vengono visualizzati i valori aggiornati per **[!UICONTROL Percorso schema]** e **[!UICONTROL Tipo schema]**.
 
    1. Immetti un **[!UICONTROL Nome visualizzato]** per il contenitore. Ad esempio: `Product Categories`.
    1. Seleziona **[!UICONTROL Salva]**.
 
 Per modificare un contenitore personalizzato:
 
-1. Selezionare ![Altro](/help/assets/icons/More.svg) per il contenitore personalizzato nella colonna **[!UICONTROL Nome visualizzato]**.
+1. Select ![Altro](/help/assets/icons/More.svg) per il contenitore personalizzato nella colonna **[!UICONTROL Nome visualizzato]**.
 1. Seleziona ![Modifica](/help/assets/icons/Edit.svg) **[!UICONTROL Modifica]** dal menu di scelta rapida.
 1. Nella finestra di dialogo **[!UICONTROL Modifica contenitore]**:
    1. Modificare **[!UICONTROL Contenitore]** o **[!UICONTROL Nome visualizzato]** o entrambi.
@@ -214,8 +214,8 @@ Per modificare un contenitore personalizzato:
 
 Per eliminare un contenitore personalizzato:
 
-1. Selezionare ![Altro](/help/assets/icons/More.svg) per il contenitore personalizzato nella colonna Nome visualizzato.
-1. Selezionare ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]** dal menu di scelta rapida.
+1. Select ![Altro](/help/assets/icons/More.svg) per il contenitore personalizzato nella colonna Nome visualizzato.
+1. Select ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Elimina]** dal menu di scelta rapida.
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ Per eliminare un contenitore personalizzato:
 
 Per modificare l’elenco dei contenitori personalizzati:
 
-1. Selezionare ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
+1. ![ColumnSetting](/help/assets/icons/ColumnSetting.svg) di Select.
 1. In **[!UICONTROL Personalizza tabella]**:
-   1. Selezionare le colonne da visualizzare.
+   1. Select le colonne da mostrare.
    1. Seleziona **[!UICONTROL Salva]**.
 
 
@@ -269,7 +269,7 @@ Se trascini una cartella campo dello schema dalla barra a sinistra, i campi nell
 
 ### Duplicare metriche o dimensioni
 
-Duplicare metriche o dimensioni e quindi modificare impostazioni specifiche è un modo efficiente per creare più metriche o dimensioni da un singolo campo schema. Seleziona l&#39;impostazione [!UICONTROL Duplica] sotto il nome della metrica o della dimensione, in alto a destra. Modifica la nuova dimensione o metrica e salvala con un nome più descrittivo.
+Duplicare metriche o dimensioni e quindi modificare impostazioni specifiche è un modo efficiente per creare più metriche o dimensioni da un singolo campo schema. Select l&#39;impostazione [!UICONTROL Duplica] sotto il nome della metrica o della dimensione, in alto a destra. Modifica la nuova dimensione o metrica e salvala con un nome più descrittivo.
 
 ### Filtrare i campi o i set di dati dello schema
 
@@ -340,8 +340,8 @@ La sezione **[!UICONTROL Componenti inclusi]** contiene l&#39;elenco di **[!UICO
 
   * **[!UICONTROL Tipo di dati]**: puoi selezionare uno o più dei seguenti tipi di dati: [!UICONTROL Stringa], [!UICONTROL Numero intero], [!UICONTROL Breve], [!UICONTROL Booleano], [!UICONTROL Doppio], [!UICONTROL Byte], [!UICONTROL Lungo], [!UICONTROL Data] o [!UICONTROL Data e ora].
   * **[!UICONTROL Set di dati]**: seleziona uno o più set di dati.
-  * **[!UICONTROL Governance dei dati]**: selezionare una o più etichette dalle sottocategorie [!UICONTROL Etichette personalizzate], [!UICONTROL Etichette contratto], [!UICONTROL Etichette identità], [!UICONTROL Etichette sensibilità], [!UICONTROL Ecosistema partner] o [!UICONTROL Criteri].
-  * **[!UICONTROL Altro]** - Selezionare una o più delle seguenti opzioni:
+  * **[!UICONTROL Governance dei dati]**: Select una o più etichette dalle sottocategorie [!UICONTROL Etichette personalizzate], [!UICONTROL Etichette contratto], [!UICONTROL Etichette identità], [!UICONTROL Etichette sensibilità], [!UICONTROL Ecosistema partner] o [!UICONTROL Criteri].
+  * **[!UICONTROL Altro]** - Select una o più delle seguenti opzioni:
 
     * [!UICONTROL Contiene dati]
 
@@ -363,7 +363,7 @@ La sezione **[!UICONTROL Componenti inclusi]** contiene l&#39;elenco di **[!UICO
 
    ![Impostazioni della visualizzazione dati](assets/dataview-settings.png)
 
-1. Configura i segmenti da applicare all’intera visualizzazione dati. Consulta [Impostazioni (segmenti)](#settings-filters) di seguito.
+1. Configura i segmenti da applicare all’intera visualizzazione dati. Consulta [Impostazioni (segmenti)](#segment-settings) di seguito.
 1. Configura il timeout e le metriche della sessione. Consulta [Impostazioni sessione](#session-settings) di seguito.
 
 1. Seleziona **[!UICONTROL Salva e continua]** per continuare a configurare la visualizzazione dati nuova o esistente. Seleziona **[!UICONTROL Salva]** per salvare la configurazione per la visualizzazione dati esistente.
@@ -371,6 +371,8 @@ La sezione **[!UICONTROL Componenti inclusi]** contiene l&#39;elenco di **[!UICO
 ### Impostazioni (segmenti) {#segment-settings}
 
 Puoi aggiungere segmenti applicabili a un’intera visualizzazione dati. Il segmento viene applicato a qualsiasi rapporto eseguito in Workspace. Trascina un segmento dai componenti nella barra a sinistra al campo **[!UICONTROL Aggiungi segmenti]**.
+
+Se ad esempio si raccolgono dati tramite Edge Network con [rilevamento bot dello stream di dati](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) abilitato, ogni evento include un punteggio bot da `0` a `1` nel campo `botDetection.score`. Aggiungi questo campo alla visualizzazione dati come metrica, quindi crea un segmento che escluda gli eventi in cui la metrica è maggiore o uguale a una soglia scelta. Aggiungi questo segmento qui per escludere il traffico da bot da ogni rapporto che utilizza questa visualizzazione dati.
 
 ### Impostazioni di sessione
 

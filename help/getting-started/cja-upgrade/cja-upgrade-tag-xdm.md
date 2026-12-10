@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 65%
+source-wordcount: '1412'
+ht-degree: 63%
 ---
 # Aggiungere la logica di raccolta dati XDM al tag {#upgrade-tag-xdm}
 
@@ -78,7 +78,7 @@ Per creare un elemento dati Nome pagina:
 
 1. Nella pagina **[!UICONTROL Proprietà tag]**, seleziona il tag appena creato dall&#39;elenco delle proprietà per aprirlo.
 
-1. Seleziona **[!UICONTROL Elementi dati]** nella barra a sinistra.
+1. Select **[!UICONTROL Elementi dati]** nella barra a sinistra.
 
 1. Selezionare **[!UICONTROL Aggiungi elemento dati]**.
 
@@ -86,17 +86,15 @@ Per creare un elemento dati Nome pagina:
 
    * **[!UICONTROL Name]**: nome dell&#39;elemento dati. Ad esempio `Page Name`.
 
-   * **[!UICONTROL Estensione]**: selezionare **[!UICONTROL Core]** dall&#39;elenco.
+   * **[!UICONTROL Estensione]**: Select **[!UICONTROL Core]** dall&#39;elenco.
 
-   * **[!UICONTROL Tipo di elemento dati]**: selezionare **[!UICONTROL Informazioni pagina]** dall&#39;elenco.
+   * **[!UICONTROL Tipo di elemento dati]**: Select **[!UICONTROL Informazioni pagina]** dall&#39;elenco.
 
-   * **[!UICONTROL Attributo]**: selezionare **[!UICONTROL Titolo]** dall&#39;elenco.
+   * **[!UICONTROL Attributo]**: Select **[!UICONTROL Titolo]** dall&#39;elenco.
 
      ![Creare un elemento dati utilizzando le informazioni della pagina](assets/create-dataelement-1.png)
 
-     In alternativa, è possibile utilizzare il valore di una variabile del livello dati, ad esempio `pageName` e il tipo di elemento dati [!UICONTROL Variabile JavaScript] per definire l&#39;elemento dati.
-
-     ![Creare un elemento dati utilizzando una variabile Javascript](assets/create-dataelement-2.png)
+     In alternativa, se il tuo sito utilizza [Adobe Client Data Layer](https://experienceleague.adobe.com/it/docs/experience-platform/collection/acdl/overview), avresti potuto utilizzare un valore del livello dati. Installa l&#39;estensione Adobe Client Data Layer, quindi utilizza il tipo di elemento dati [Data Layer calcolato](https://experienceleague.adobe.com/it/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con un percorso come `page.name`.
 
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -146,9 +144,9 @@ Per definire un elemento dati oggetto XDM:
 
 1. In Adobe Experience Platform, vai a **[!UICONTROL Raccolta dati]** > **[!UICONTROL Tag]**.
 
-1. Seleziona il tag appena creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
+1. Select il nuovo tag creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
 
-1. Seleziona **[!UICONTROL Elementi dati]** nella barra a sinistra.
+1. Select **[!UICONTROL Elementi dati]** nella barra a sinistra.
 
 1. Selezionare **[!UICONTROL Aggiungi elemento dati]**.
 
@@ -156,13 +154,13 @@ Per definire un elemento dati oggetto XDM:
 
    * **[!UICONTROL Name]**: nome dell&#39;elemento dati. Ad esempio `XDM - Page View`.
 
-   * **[!UICONTROL Estensione]**: selezionare **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco.
+   * **[!UICONTROL Estensione]**: Select **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco.
 
-   * **[!UICONTROL Tipo di elemento dati]**: selezionare **[!UICONTROL Oggetto XDM]** dall&#39;elenco.
+   * **[!UICONTROL Tipo di elemento dati]**: Select **[!UICONTROL Oggetto XDM]** dall&#39;elenco.
 
-   * **[!UICONTROL Sandbox]**: seleziona la sandbox dall&#39;elenco.
+   * **[!UICONTROL Sandbox]**: esegui il Select della sandbox dall&#39;elenco.
 
-   * **[!UICONTROL Schema]**: seleziona lo schema dall&#39;elenco.
+   * **[!UICONTROL Schema]**: esegui il Select dello schema dall&#39;elenco.
 
 1. Mappa l’attributo `web > webPageDetails > name` all’elemento dati Page Name (Nome pagina), definito nello schema.
 
@@ -190,33 +188,33 @@ Per definire una regola:
 
 1. In Adobe Experience Platform, vai a **[!UICONTROL Raccolta dati]** > **[!UICONTROL Tag]**.
 
-1. Seleziona il tag appena creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
+1. Select il nuovo tag creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
 
-1. Seleziona **[!UICONTROL Regole]** nella barra a sinistra.
+1. **[!UICONTROL Regole]** di Select nella barra a sinistra.
 
-1. Seleziona **[!UICONTROL Aggiungi regola]**.
+1. Select **[!UICONTROL Aggiungi regola]**.
 
 1. Nella finestra di dialogo **[!UICONTROL Crea regola]**, specifica le seguenti informazioni:
 
    * **[!UICONTROL Nome]**: nome della regola. Ad esempio `Page View`.
 
-   * **[!UICONTROL Eventi]**: Selezionare **[!UICONTROL + Aggiungi]**. Quindi, nella finestra di dialogo **[!UICONTROL Configurazione evento]**, specifica le seguenti informazioni. Al termine, selezionare **[!UICONTROL Mantieni modifiche]**.
+   * **[!UICONTROL Eventi]**: Select **[!UICONTROL + Aggiungi]**. Quindi, nella finestra di dialogo **[!UICONTROL Configurazione evento]**, specifica le seguenti informazioni. Al termine, selezionare **[!UICONTROL Mantieni modifiche]**.
 
-     * **[!UICONTROL Estensione]**: selezionare **[!UICONTROL Core]** dall&#39;elenco.
+     * **[!UICONTROL Estensione]**: Select **[!UICONTROL Core]** dall&#39;elenco.
 
-     * **[!UICONTROL Tipo evento]**: selezionare **[!UICONTROL Finestra caricata]** dall&#39;elenco.
+     * **[!UICONTROL Tipo evento]**: Select **[!UICONTROL Finestra caricata]** dall&#39;elenco.
 
        ![Regola - Configurazione evento](assets/event-windowloaded-pageview.png)
 
-   * **[!UICONTROL Azioni]**: Selezionare **[!UICONTROL + Aggiungi]**. Quindi, nella finestra di dialogo [!UICONTROL Configurazione azione], specifica le seguenti informazioni. Al termine, selezionare **[!UICONTROL Mantieni modifiche]**.
+   * **[!UICONTROL Azioni]**: Select **[!UICONTROL + Aggiungi]**. Quindi, nella finestra di dialogo [!UICONTROL Configurazione azione], specifica le seguenti informazioni. Al termine, selezionare **[!UICONTROL Mantieni modifiche]**.
 
-     * **[!UICONTROL Estensione]**: selezionare **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco.
+     * **[!UICONTROL Estensione]**: Select **[!UICONTROL Adobe Experience Platform Web SDK]** dall&#39;elenco.
 
-     * **[!UICONTROL Tipo azione]**: selezionare **[!UICONTROL Invia evento]** dall&#39;elenco.
+     * **[!UICONTROL Tipo azione]**: Select **[!UICONTROL Invia evento]** dall&#39;elenco.
 
-     * **[!UICONTROL Tipo]**: selezionare **[!UICONTROL Visualizzazioni pagina Web Webpagedetails]** dall&#39;elenco.
+     * **[!UICONTROL Tipo]**: Select **[!UICONTROL Visualizzazioni pagina Web Webpagedetails]** dall&#39;elenco.
 
-     * **[!UICONTROL Dati XDM]**: seleziona l&#39;icona del cilindro, quindi seleziona **[!UICONTROL XDM - Visualizzazione pagina]** dall&#39;elenco degli elementi di dati.
+     * **[!UICONTROL Dati XDM]**: esegui il Select dell&#39;icona del cilindro, quindi seleziona **[!UICONTROL XDM - Visualizzazione pagina]** dall&#39;elenco degli elementi dati.
 
        ![Regola - Configurazione azione](assets/action-pageview-xdm.png)
 
@@ -244,23 +242,23 @@ Per generare e pubblicare il tag:
 
 1. In Adobe Experience Platform, vai a **[!UICONTROL Raccolta dati]** > **[!UICONTROL Tag]**.
 
-1. Seleziona il tag appena creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
+1. Select il nuovo tag creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
 
-1. Seleziona **[!UICONTROL Flusso di pubblicazione]** dalla barra a sinistra.
+1. Flusso di pubblicazione **di Select dalla barra a sinistra.**
 
-1. Seleziona **[!UICONTROL Aggiungi libreria]**.
+1. **[!UICONTROL Aggiungi libreria]** Select.
 
 1. Nella finestra di dialogo **[!UICONTROL Crea libreria]**, specifica le seguenti informazioni:
 
    * **[!UICONTROL Nome]**: nome della libreria.
 
-   * **[!UICONTROL Ambiente]**: selezionare **[!UICONTROL Sviluppo (sviluppo)]** dall&#39;elenco.
+   * **[!UICONTROL Ambiente]**: sviluppo (sviluppo)**Select dall&#39;elenco.**
 
-1. Selezionare **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
+1. Select **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
 
    ![Pubblica - Crea libreria](assets/create-library-aep.png)
 
-1. Seleziona **[!UICONTROL Salva e genera in sviluppo]**.
+1. Salvataggio e compilazione di Select **[!UICONTROL in fase di sviluppo]**.
 
    Il tag viene salvato e quindi creato per il tuo ambiente di sviluppo. Un punto verde indica la corretta compilazione del tag nell’ambiente di sviluppo.
 
