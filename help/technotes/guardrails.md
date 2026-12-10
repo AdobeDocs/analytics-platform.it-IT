@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
+source-wordcount: '2491'
 ht-degree: 9%
 ---
 # Guardrail Customer Journey Analytics
@@ -88,13 +88,9 @@ Alcune delle funzioni e il valore associato per il limite dipendono dal pacchett
 | Visualizzazioni per pannello | 25 | Guarddrail imposto dal sistema | Numero massimo di [visualizzazioni](../analysis-workspace/home.md#visualizations) per pannello. |
 | Campi derivati per tabella a forma libera | 5 | Guarddrail imposto dal sistema | Numero massimo di campi derivati diversi in una singola tabella a forma libera. |
 | Commenti per progetto | 1.000 | Guarddrail imposto dal sistema | Numero massimo di commenti per progetto. |
-| Commenti per progetto | 1.000 | Guarddrail imposto dal sistema | Numero massimo di commenti per progetto. |
 | Risposte per commento | 100 | Guarddrail imposto dal sistema | Numero massimo di risposte per commento. |
 | Immagini per commento | 5 | Guarddrail imposto dal sistema | Numero massimo di immagini per commento. |
 | Dimensioni immagine | 2 | Guarddrail imposto dal sistema | Dimensione massima del caricamento per immagine in MB. |
-| Risposte per commento | 100 | Guarddrail imposto dal sistema | Numero massimo di risposte per commento. |
-| Immagini per commento | 5 | Guarddrail imposto dal sistema | Numero massimo di immagini per commento. |
-| Dimensioni immagine | 2 | Guarddrail imposto dal sistema | Dimensioni massime caricamento per immagine in MB |
 
 {style="table-layout:auto"}
 
@@ -144,8 +140,8 @@ Consulta anche Experience Platform [Guardrail di Real-time Customer Data Platfor
 | Nome | Valore | Tipo limite | Descrizione |
 |---|--:|---|---|
 | Progetti | 50.000 | Guarddrail imposto dal sistema | Numero massimo di progetti per un’organizzazione. |
-| Visualizzazioni dati | 5.000 | Guarddrail imposto dal sistema | Numero massimo di [visualizzazioni dati](../data-views/data-views.md) per un&#39;organizzazione. |
-| Visualizzazioni dati | 500-1000 | Guarddrail imposto dal sistema | Numero massimo di visualizzazioni dati per una connessione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
+| Visualizzazioni dati per organizzazione | 5.000 | Guarddrail imposto dal sistema | Numero massimo di [visualizzazioni dati](../data-views/data-views.md) per un&#39;organizzazione. |
+| Visualizzazioni dati per connessione | 500-1000 | Guarddrail imposto dal sistema | Numero massimo di visualizzazioni dati per una connessione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
 | Set di dati | 100 | Guarddrail imposto dal sistema | Numero massimo di [set di dati](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=it) per connessione. |
 | Connessioni | 1000 | Guarddrail imposto dal sistema | Numero massimo di [connessioni](../connections/overview.md) per un&#39;organizzazione. |
 | Titolo connessione | 500 | Guarddrail imposto dal sistema | Numero massimo di caratteri per un titolo di connessione. |
@@ -204,7 +200,7 @@ Vedi anche guardrail di esportazione del set di dati di Experience Platform [&#1
 |---|--:|---|---|
 | Set di dati uniti | 5 - 50 | Guarddrail imposto dal sistema | Numero massimo di set di dati uniti per cliente. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
 | Lunghezza retrocompilazione | 6 - 25 | Guarddrail imposto dal sistema | Numero massimo di mesi di dati di backfill. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
-| Intervallo di lookback/Frequenza di ripetizione | 1/1 - 30/7 | Guarddrail imposto dal sistema | Intervallo di lookback massimo in giorni/Frequenza di ripetizione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
+| Finestra di riproduzione/Frequenza di riproduzione | 1/1 - 30/7 | Guarddrail imposto dal sistema | Intervallo di lookback massimo in giorni/Frequenza di ripetizione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ Vedi anche guardrail di esportazione del set di dati di Experience Platform [&#1
 |---|--:|---|---|
 | Set di dati uniti | 15 - 50 | Guarddrail imposto dal sistema | Numero massimo di set di dati uniti per cliente. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
 | Lunghezza retrocompilazione | 6 - 25 | Guarddrail imposto dal sistema | Numero massimo di mesi di dati di backfill. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
-| Intervallo di lookback/Frequenza di ripetizione | 1/1 - 30/7 | Guarddrail imposto dal sistema | Intervallo di lookback massimo in giorni/Frequenza di ripetizione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
+| Finestra di riproduzione/Frequenza di riproduzione | 1/1 - 30/7 | Guarddrail imposto dal sistema | Intervallo di lookback massimo in giorni/Frequenza di ripetizione. Il valore varia a seconda del pacchetto Customer Journey Analytics (vedi Descrizione del prodotto). |
+
+
+## Unione persona-account B2B
+
+| Nome | Valore | Tipo limite | Descrizione |
+|---|--:|---|---|
+| Finestra di ripetizione a breve termine/Frequenza di ripetizione | 7/7 | Guarddrail imposto dal sistema | Intervallo di lookback in giorni/frequenza di ripetizione in giorni. Ogni settimana, [persona B2B con unione account](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule) aggiorna i dati degli ultimi 7 giorni. |
+| Finestra di ripetizione a lungo termine/Frequenza di ripetizione | 3 - 6 mesi / mensile | Guarddrail imposto dal sistema | Ogni mese, la persona B2B che unisce l’account aggiorna i dati degli ultimi 3 mesi (Prime) o 6 mesi (Ultimate). |
+
+{style="table-layout:auto"}
 
 
 ## Segmenti e metriche calcolate
@@ -295,8 +301,7 @@ Vedi anche guardrail di esportazione del set di dati di Experience Platform [&#1
 | Nome | Valore | Tipo limite | Descrizione |
 |---|--:|---|---|
 | Righe dichiarabili del profilo aziendale (BPP) | 1 milione | Guardrail delle prestazioni | Numero medio di righe segnalabili per 1000 profili di persona aziendale segnalabile. |
-
-
+| Righe da segnalare per account | 1 milione - 3 milioni | Guardrail delle prestazioni | Numero massimo di righe da segnalare per account in un dato mese (limite non permanente). |
 
 
 ## Latenze

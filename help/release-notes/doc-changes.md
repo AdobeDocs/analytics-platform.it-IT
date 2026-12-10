@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - Aggiornamenti della documentazione
@@ -70,6 +70,7 @@ I seguenti aggiornamenti sono stati apportati alla documentazione di Customer Jo
 | Funzione | Descrizione |
 |---|---|
 | **Dicembre 2026** | |
+| Guardrail per unione persona-account B2B | Sono stati aggiunti [guardrail](/help/technotes/guardrails.md) per le righe da segnalare per ogni account e per la persona B2B per l’unione dell’intervallo di lookback e la frequenza di ripetizione dell’account. Sono state rimosse anche le righe duplicate e sono stati chiariti i nomi delle protezioni della visualizzazione dati. |
 | Guardrail per righe per connessione all&#39;anno | È stato aggiornato il guardrail [&#x200B; per righe per connessione all&#39;anno](/help/technotes/guardrails.md#data-transfer-limits) con limiti più elevati per alcuni centri dati. |
 | **Novembre 2026** | |
 | Utilizzare Coworker per l’aggiornamento a Customer Journey Analytics | Aggiornamento di [Aggiornamento da Adobe Analytics a Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) con collegamenti alle nuove funzionalità di Adobe CX Enterprise Coworker, ad esempio la generazione di passaggi di aggiornamento e la convalida dei dati. |
