@@ -315,7 +315,7 @@ Per creare e configurare l’estensione Adobe Experience Platform Web SDK:
 
    Seleziona **[!UICONTROL Salva]**.
 
-Per ulteriori informazioni, consulta la sezione [Configurare l’estensione Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html).
+Per ulteriori informazioni, consulta la sezione [Configurare l’estensione Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html?lang=it).
 
 Il Web SDK ottiene l&#39;ECID da Edge Network, quindi non è necessario aggiungere l&#39;estensione tag [!UICONTROL Experience Cloud ID Service] alla proprietà.
 
@@ -343,7 +343,7 @@ Per definire un elemento dati nome pagina:
 
      ![Creare un elemento dati utilizzando le informazioni della pagina](./assets/create-dataelement-1.png)
 
-     In alternativa, se il tuo sito utilizza [Adobe Client Data Layer](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), avresti potuto utilizzare un valore del livello dati. Installa l&#39;estensione Adobe Client Data Layer, quindi utilizza il tipo di elemento dati [Data Layer calcolato](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con un percorso come `page.name`.
+     In alternativa, se il tuo sito utilizza [Adobe Client Data Layer](https://experienceleague.adobe.com/it/docs/experience-platform/collection/acdl/overview), avresti potuto utilizzare un valore del livello dati. Installa l&#39;estensione Adobe Client Data Layer, quindi utilizza il tipo di elemento dati [Data Layer calcolato](https://experienceleague.adobe.com/it/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con un percorso come `page.name`.
 
    - Seleziona **[!UICONTROL Salva]**.
 

@@ -96,7 +96,7 @@ I passaggi di base per inviare l’intero livello dati a Customer Journey Analyt
 
 1. Configura l’implementazione per inviare i dati ad Adobe al momento desiderato e configura il payload JSON affinché corrisponda all’intero livello di dati.
 
-   Se il sito utilizza Adobe Client Data Layer, inviarne lo stato calcolato nell&#39;oggetto `data`. Vedi [Inviare il livello dati per la mappatura nello stream di dati](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
+   Se il sito utilizza Adobe Client Data Layer, inviarne lo stato calcolato nell&#39;oggetto `data`. Vedi [Inviare il livello dati per la mappatura nello stream di dati](https://experienceleague.adobe.com/it/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Mappa ogni elemento del livello dati sul campo XDM desiderato.
 
