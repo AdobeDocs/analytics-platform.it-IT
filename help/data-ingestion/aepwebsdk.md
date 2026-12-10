@@ -436,7 +436,7 @@ Dopo aver definito elementi dati e regole, devi generare e pubblicare il tag. Qu
 
 Per generare e pubblicare il tag:
 
-1. Flusso di pubblicazione ]**di Select dalla barra a sinistra.**[!UICONTROL 
+1. Flusso di pubblicazione **di Select dalla barra a sinistra.**
 
 2. Select **[!UICONTROL Select è una libreria di lavoro]**, seguita da **[!UICONTROL Aggiungi libreria...]**.
 
@@ -444,7 +444,7 @@ Per generare e pubblicare il tag:
 
    - Assegna un nome alla libreria.
 
-   - Sviluppo (sviluppo)]**di Select**[!UICONTROL  dall&#39;elenco [!UICONTROL Ambiente].
+   - Sviluppo (sviluppo)**di Select** dall&#39;elenco [!UICONTROL Ambiente].
 
    - Select **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
 

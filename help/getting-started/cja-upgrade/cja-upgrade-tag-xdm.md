@@ -244,7 +244,7 @@ Per generare e pubblicare il tag:
 
 1. Select il nuovo tag creato dall&#39;elenco di [!UICONTROL Proprietà tag] per aprirlo.
 
-1. Flusso di pubblicazione ]**di Select dalla barra a sinistra.**[!UICONTROL 
+1. Flusso di pubblicazione **di Select dalla barra a sinistra.**
 
 1. **[!UICONTROL Aggiungi libreria]** Select.
 
@@ -252,7 +252,7 @@ Per generare e pubblicare il tag:
 
    * **[!UICONTROL Nome]**: nome della libreria.
 
-   * **[!UICONTROL Ambiente]**: sviluppo (sviluppo)]**Select dall&#39;elenco.**[!UICONTROL 
+   * **[!UICONTROL Ambiente]**: sviluppo (sviluppo)**Select dall&#39;elenco.**
 
 1. Select **[!UICONTROL + Aggiungi tutte le risorse modificate]**.
 
