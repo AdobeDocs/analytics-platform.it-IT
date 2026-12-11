@@ -71,7 +71,7 @@ Puoi aggiungere più colonne di dimensione una alla volta o in blocco.
 
      ![Trascina singole dimensioni](assets/dimensions-add-individually.png)
 
-   * Selezionate fino a 5 dimensioni nel menu del componente e trascinatele nella tabella a forma libera. Le dimensioni vengono aggiunte alla tabella da sinistra a destra nell&#39;ordine in cui vengono selezionate.
+   * Select fino a 5 dimensioni nel menu dei componenti e trascinale nella tabella a forma libera. Le dimensioni vengono aggiunte alla tabella da sinistra a destra nell&#39;ordine in cui vengono selezionate.
 
      Per selezionare più dimensioni, tenere premuto il tasto ***Comando*** (in Mac) o il tasto ***Ctrl*** (in Windows).
 

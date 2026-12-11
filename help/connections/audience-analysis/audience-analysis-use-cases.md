@@ -33,11 +33,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 1517
-ht-degree: 0%
-
+source-wordcount: '1517'
+ht-degree: 1%
 ---
-
 # Casi di utilizzo dell’analisi del pubblico {#analyze-audiences-use-cases}
 
 Audience Analysis consente di generare rapporti sui dati di iscrizione del pubblico di Experience Platform in Customer Journey Analytics. Ciò si ottiene tramite configurazioni gestite tramite la procedura guidata Configurazioni analisi del pubblico, che consente di determinare quale set di dati di profilo stai acquisendo, insieme ad altri parametri e dettagli di configurazione. (Per informazioni di panoramica più dettagliate, vedi [Panoramica di Audience Analysis](/help/connections/audience-analysis/audience-analysis-overview.md). )
@@ -50,17 +48,17 @@ La versione iniziale di Audience Analysis stabilisce le basi essenziali necessar
 
 * **I dati di iscrizione al pubblico sono accurati solo per il giorno precedente (&quot;ieri&quot;)**: i dati di iscrizione al pubblico conterranno sempre il set di dati più recente dello snapshot del profilo generato da Unified Profile Service. Questo set di dati di profilo è un’istantanea giornaliera ed è accurato solo per il giorno precedente (&quot;ieri&quot;), con la rigenerazione automatica e la rielaborazione ogni notte. Le dimensioni del pubblico sono disponibili per i rapporti e i raggruppamenti, non per la ricostruzione degli stati storici del pubblico.
 
-   * Esempio: Indipendentemente dall’intervallo di tempo di reporting scelto, il pubblico CJA da segnalare rispetterà sempre lo stato di iscrizione al pubblico presente nell’ultima istantanea del profilo acquisita (&quot;ieri&quot;).
+  * Esempio: Indipendentemente dall’intervallo di tempo di reporting scelto, il pubblico CJA da segnalare rispetterà sempre lo stato di iscrizione al pubblico presente nell’ultima istantanea del profilo acquisita (&quot;ieri&quot;).
 
-      * L’allargamento dell’intervallo di tempo di reporting agli &quot;ultimi 30 giorni&quot;, ad esempio, includerà più eventi e darà l’impressione che la dimensione del pubblico stia cambiando. Tuttavia, la composizione del profilo del pubblico corrisponderà sempre all’istantanea di &quot;ieri&quot; indipendentemente dall’intervallo di tempo scelto.
+    * L’allargamento dell’intervallo di tempo di reporting agli &quot;ultimi 30 giorni&quot;, ad esempio, includerà più eventi e darà l’impressione che la dimensione del pubblico stia cambiando. Tuttavia, la composizione del profilo del pubblico corrisponderà sempre all’istantanea di &quot;ieri&quot; indipendentemente dall’intervallo di tempo scelto.
 
 * **Le dimensioni devono avere un evento corrispondente per essere incluse**: le dimensioni di Audience Analysis possono essere analizzate solo dove esistono eventi corrispondenti in CJA. Se un comportamento, un canale o un momento del ciclo di vita non è rappresentato come evento nella connessione CJA, non può essere analizzato.
 
-   * Esempio: un pubblico utilizzato per il targeting di persone con un annuncio includerebbe molte più persone nel pubblico di RTCDP che in quello di CJA. Questo perché il pubblico di CJA è limitato alle persone che hanno avuto un evento in CJA durante il periodo di reporting.
+  * Esempio: un pubblico utilizzato per il targeting di persone con un annuncio includerebbe molte più persone nel pubblico di RTCDP che in quello di CJA. Questo perché il pubblico di CJA è limitato alle persone che hanno avuto un evento in CJA durante il periodo di reporting.
 
 * **La risoluzione dell&#39;identità si basa esclusivamente su un singolo spazio dei nomi**: la risoluzione dell&#39;identità dipende interamente dallo spazio dei nomi dell&#39;identità selezionato come parte della configurazione di Audience Analysis. L’analisi sarà limitata a tale spazio dei nomi di identità, con gli eventi che non rientrano in esso che non saranno disponibili per i rapporti di analisi del pubblico.
 
-   * Esempio: per un set di dati evento unito che combina CRM ed ECID e la configurazione di Audience Analysis utilizza l’ID del sistema di gestione delle relazioni con i clienti, solo le righe contenenti un ID del sistema di gestione delle relazioni con i clienti verranno riconosciute come parte del pubblico da segnalare in CJA. Pertanto, la dimensione del pubblico risultante potrebbe essere inferiore al previsto.
+  * Esempio: per un set di dati evento unito che combina CRM ed ECID e la configurazione di Audience Analysis utilizza l’ID del sistema di gestione delle relazioni con i clienti, solo le righe contenenti un ID del sistema di gestione delle relazioni con i clienti verranno riconosciute come parte del pubblico da segnalare in CJA. Pertanto, la dimensione del pubblico risultante potrebbe essere inferiore al previsto.
 
 ## Casi d’uso di esempio
 
@@ -154,9 +152,9 @@ Scopri il comportamento dei clienti che hanno lasciato di recente un pubblico ch
 
    * Filtra i profili usciti ieri da Audience X e osserva:
 
-      * Il loro comportamento che porta all’uscita (ultime sessioni, errori, esposizione a prezzi/offerte, mix di canali).
+     * Il loro comportamento che porta all’uscita (ultime sessioni, errori, esposizione a prezzi/offerte, mix di canali).
 
-      * Il loro comportamento post-uscita (hanno cambiato i prodotti, effettuato il downgrade, sono rimasti inattivi).
+     * Il loro comportamento post-uscita (hanno cambiato i prodotti, effettuato il downgrade, sono rimasti inattivi).
 
    * Suddividi la coorte uscita per area geografica, dispositivo, struttura e livello di valore per trovare tasche ad alto impatto.
 
