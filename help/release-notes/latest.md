@@ -49,16 +49,16 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
+source-git-commit: ee41180fa5d78c0f18c0e8b5025c2cb5e9c83c6c
 workflow-type: tm+mt
-source-wordcount: '1353'
-ht-degree: 16%
+source-wordcount: '1535'
+ht-degree: 14%
 ---
 # Note sulla versione corrente di Customer Journey Analytics (ottobre - dicembre 2026)
 
-**Ultimo aggiornamento**: 7 dicembre 2026
+**Ultimo aggiornamento**: 11 dicembre 2026
 
-Queste note sulla versione coprono il periodo di rilascio di ottobre 2026. I rilasci di Adobe Customer Journey Analytics funzionano su un [modello di consegna continua](releases.md) che consente un approccio più scalabile e graduale alla distribuzione delle funzioni. Di conseguenza, queste note sulla versione vengono aggiornate diverse volte al mese. Consultale regolarmente.
+Queste note sulla versione coprono il periodo di rilascio da ottobre a dicembre 2026. I rilasci di Adobe Customer Journey Analytics funzionano su un [modello di consegna continua](releases.md) che consente un approccio più scalabile e graduale alla distribuzione delle funzioni. Di conseguenza, queste note sulla versione vengono aggiornate diverse volte al mese. Consultale regolarmente.
 
 ## Funzioni nuove o aggiornate
 
@@ -70,7 +70,7 @@ Queste note sulla versione coprono il periodo di rilascio di ottobre 2026. I ril
 | **Area di lavoro Percorsi: Confronta percentuali**<br/> Quando si confronta un percorso con un periodo precedente, è ora possibile abilitare la nuova opzione [!UICONTROL Confronta percentuali] per visualizzare la modifica in punti percentuali per ogni nodo, freccia e abbandono. Questo è utile quando si confrontano le percentuali, ad esempio la fidelizzazione tra nodi o l’abbandono, perché il confronto rimane accurato anche quando il numero di persone nel percorso differisce tra intervalli di date.<p>Per ulteriori informazioni, vedere &quot;Confrontare le percentuali&quot; in [Configurare una visualizzazione dell&#39;area di lavoro del Percorso](/help/analysis-workspace/visualizations/journey-canvas/configure-journey-canvas.md#configure-visualization-settings).</p> | | 19 ottobre 2026 |
 | **Etichette di legenda concise nelle visualizzazioni**<br/>&#x200B;È ora possibile abbreviare le etichette di legenda delle visualizzazioni, distinguendole immediatamente. L&#39;impostazione [!UICONTROL Etichette concise] si concentra in modo intelligente sulle informazioni che differenziano un&#39;etichetta dall&#39;altra rimuovendo i nomi di metrica, segmento, elemento dimensionale o intervallo di date condivisi da ogni etichetta.<p>Senza etichette concise, ogni etichetta di legenda ripete i nomi condivisi, il che può comportare etichette lunghe le cui differenze sono visibili solo al passaggio del mouse.</p><p>Le etichette concise sono disattivate per impostazione predefinita e sono disponibili per le visualizzazioni ad area, a barre, combinate, ad anello, istogramma, a barre orizzontali, a linee e a Venn, incluse le versioni sovrapposte.</p><p>Per ulteriori informazioni, vedere [Etichette concise](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels).</p> | | 29 ottobre 2026 |
 | **Genera automaticamente descrizioni per componenti e progetti** <br/>Ora puoi generare automaticamente descrizioni per dimensioni, metriche, metriche calcolate, segmenti e intervalli di date. Questo consente agli utenti di Workspace di capire quali componenti utilizzare, soprattutto nelle organizzazioni con librerie di componenti di grandi dimensioni. <p>È possibile generare una descrizione per un singolo componente o per più componenti contemporaneamente. Per ulteriori informazioni, vedere [Generare automaticamente le descrizioni](/help/components/add-component-descriptions.md#automatically-generate-descriptions).</p><p>Puoi anche generare descrizioni per i progetti Workspace quando [salvi un progetto](/help/analysis-workspace/build-workspace-project/save-projects.md) o da [Informazioni e impostazioni progetto](/help/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings).</p> | 29 ottobre 2026 | 18 novembre 2026 |
-| **CX Enterprise Coworker: fai domande sul tuo contenuto** <br/>Ora puoi utilizzare Chat con coworking per ottenere risposte accurate sul contenuto da Content Analytics. Ponete una domanda specifica, ad esempio &quot;Quali immagini hanno generato maggiori ricavi lo scorso trimestre?&quot;, o una domanda generale, ad esempio &quot;Quale tipo di contenuto devo dare la priorità?&quot;. Coworker è consapevole di come i dati di Content Analytics siano strutturati e applica le regole di reporting che farebbe un analista esperto, in modo che gli esperti di marketing e altri utenti aziendali ottengano risultati affidabili senza una profonda esperienza Content Analytics.<p></p>Per ulteriori informazioni, consulta [Poni domande sul tuo contenuto con Chat di Collaboratore](https://experienceleague.adobe.com/it/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions) | 14 ottobre 2026 | 3 novembre 2026 |
+| **CX Enterprise Coworker: fai domande sul tuo contenuto** <br/>Ora puoi utilizzare Chat con coworking per ottenere risposte accurate sul contenuto da Content Analytics. Ponete una domanda specifica, ad esempio &quot;Quali immagini hanno generato maggiori ricavi lo scorso trimestre?&quot;, o una domanda generale, ad esempio &quot;Quale tipo di contenuto devo dare la priorità?&quot;. Coworker è consapevole di come i dati di Content Analytics siano strutturati e applica le regole di reporting che farebbe un analista esperto, in modo che gli esperti di marketing e altri utenti aziendali ottengano risultati affidabili senza una profonda esperienza Content Analytics.<p>Per ulteriori informazioni, consulta [Poni domande sul tuo contenuto con Chat di Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions).</p> | 14 ottobre 2026 | 3 novembre 2026 |
 | **Esperienza interna al prodotto per Coworker**<br/> Coworker è ora disponibile in un pannello di chat in Analysis Workspace. Il progetto aperto viene utilizzato come contesto, pertanto puoi porre domande sull’analisi senza spiegare cosa contiene il progetto.<p>Utilizzando l’esperienza interna al prodotto per Collaboratore, puoi:</p><ul><li>Riepilogare il progetto aperto, trovare informazioni approfondite ed eseguire l&#39;analisi della causa principale.</li><li>Crea e modifica il progetto con prompt in linguaggio naturale. Ad esempio, puoi aggiungere pannelli e tabelle, suddividere i dati, modificare i tipi di visualizzazione e gli intervalli di date e creare segmenti.</li></ul><p>Per ulteriori informazioni, vedere [Utilizzare l&#39;esperienza interna al prodotto per Collaborator](/help/analysis-workspace/coworker.md).</p> | 29 ottobre 2026 | 7 dicembre 2026 |
 | **API Customer Journey Analytics: report con tendenze avanzate per le date**<br/> Una nuova guida descrive le funzioni avanzate dei report con tendenze per le date, inclusi i confronti tra intervalli di date e l&#39;aggiunta di segmenti.<p>Per ulteriori informazioni, consulta [Rapporti con tendenze avanzate sulle date](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced) nella documentazione dell&#39;API di Customer Journey Analytics.</p> | | 1 novembre 2026 |
 
@@ -78,22 +78,24 @@ Queste note sulla versione coprono il periodo di rilascio di ottobre 2026. I ril
 
 ### Correzioni in Customer Journey Analytics
 
-**Analysis Workspace**: AN-495340, AN-494789, AN-493307, AN-468900
-**Componenti**: AN-492523
-**Connessioni**: AN-492236
-**Content Analytics**:
-**Analisi guidata**: AN-495592
-**Esportazioni**: AN-495077, AN-494337, AN-486563, AN-469919, AN-462560, AN-462372
-**Visualizzazioni dati**: AN-492093, AN-467770, AN-455367, AN-444467
-**Acquisizione dei dati**: AN-496439, AN-495339, AN-493456, AN-491984, AN-490515, AN-490479, AN-470065
+<!--The following list is up to Dec 11 @3:25pm-->
+
+**Analysis Workspace**: AN-512027, AN-506723, AN-509075, AN-509084, AN-506166, AN-503554, AN-504059, AN-504714, AN-503131, AN-503120, AN-497754, AN-496202, AN-496176, AN-499785, AN-492837, AN-493675, AN-514215, AN-514246, AN-514354, AN-468343 454991 468242 467910 510057, AN-, AN-, AN-, AN-, AN-, AN-
+**Componenti**:
+**Connessioni**: AN-511812, AN-510612
+**Content Analytics**: 497715
+**Analisi guidata**: AN-504083, AN-504730
+**Esportazioni**: AN-508165, AN-505906, AN-501209, AN-509041, AN-502746, AN-495079, AN-493500, AN-498685, AN-513644, AN-497063
+**Visualizzazioni dati**: AN-511664, AN-506759, AN-505157, AN-501126, AN-503546, AN-504076, AN-504527, AN-497685, AN-497088, AN-496558, AN-460972, AN-442279, AN-517985
+**Acquisizione dei dati**: AN-506709, AN-504179, AN-503622, AN-504626, AN-504563, AN-502231, AN-500536, AN-498557, AN-496372, AN-499561, AN-499778, AN-490474, AN-494240, AN-492237, AN-494263, AN-498784, AN-512235, AN-512119, AN-499061, AN-491239 513388 509825, AN-, AN-, AN-
 **Implementazione**:
-**Report Builder**: AN-496602, AN-494224, AN-493737, AN-493508, AN-493505, AN-492806, AN-468981, AN-454376
-**Generazione rapporti**: AN-495661, AN-493562, AN-487058, AN-478768
-**Segmentazione**:
-**Rapporti pianificati**: AN-491103, AN-468049
-**Metriche e dimensioni condivise**: AN-493722
-**Analisi del pubblico**: AN-469101
-**Altro**: AN-493865
+**Report Builder**: AN-507040, AN-503623, AN-498671, AN-496203, AN-495591, AN-499565, AN-499494, AN-502100, AN-513348, AN-452887, AN-441864, AN-377504
+**Generazione rapporti**: AN-507802, AN-506816, AN-508473, AN-508011, AN-502941, AN-501642, AN-501548, AN-505577, AN-501963, AN-501894, AN-501767, AN-497724, AN-499212, AN-495639, AN-499369, AN-496254, AN-501809, AN-494375, AN-512476, AN-498854 496975 462471 463210 511755, AN-, AN-, AN-, AN-, AN-, AN-
+**Segmentazione**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078, AN-465305
+**Rapporti pianificati**: AN-512029, AN-509009, AN-498635, AN-494373, AN-493900
+**Metriche e dimensioni condivise**: AN-503177, AN-496649, AN-512578
+**Analisi del pubblico**: AN-503070, AN-502214, AN-498642, AN-430065
+**Altro**: AN-458463
 
 ## Funzioni posticipate
 
