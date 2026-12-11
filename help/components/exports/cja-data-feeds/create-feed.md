@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 12%
 ---
 # Creare un feed di dati
@@ -44,6 +44,8 @@ Durante la creazione di un feed di dati, fornisci ad Adobe:
 * Frequenza con cui vengono inviati i dati (incluso il ritardo di elaborazione per acquisire gli eventi in ritardo)
 
 Prima di creare un feed di dati, è importante avere una conoscenza di base dei feed di dati e assicurarsi di soddisfare tutti i prerequisiti. Per ulteriori informazioni, consulta [Panoramica sui feed di dati](data-feed-overview.md).
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## Creare e configurare un feed di dati {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ Prima di creare un feed di dati, è importante avere una conoscenza di base dei 
    | [!UICONTROL **Data di scadenza**] <br/>Disponibile solo per i feed attivi | La data in cui il feed dati scade e non viene più eseguito. La data è basata sul fuso orario della visualizzazione dati. |
    | [!UICONTROL **Data di fine**]<br/> Disponibile solo per i feed di backfill | La data in cui termina il feed di dati. La data di fine non può essere nel futuro. La data è basata sul fuso orario della visualizzazione dati. |
    | [!UICONTROL **Frequenza**]<br/> Disponibile solo per feed live | Select la frequenza con cui inviare il feed dati. Gli eventi con marche temporali che rientrano nella finestra di frequenza sono inclusi nella consegna del feed di dati. <p>Select per includere dati della durata di un&#39;ora o di un giorno.</p><ul><li>**Giornaliero**: i feed contengono dati relativi a un intero giorno, dalla mezzanotte alla mezzanotte nel fuso orario della visualizzazione dati.</li><li>**Oraria**: i feed contengono dati relativi a una sola ora.</li></ul> <p>Ogni consegna utilizza anche una finestra continua di elaborazione di 30 giorni, che precede e include la finestra di frequenza, per qualificare i segmenti, calcolare le sessioni e mantenere i valori delle dimensioni. Sia la finestra di elaborazione che l&#39;impostazione [!UICONTROL **Ritardo elaborazione**] possono influire sugli eventi inclusi. Per ulteriori informazioni, vedere [Informazioni sulla finestra di elaborazione](#data-feed-processing-window) e [Informazioni sul ritardo di elaborazione](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Ritardo elaborazione**] | Il periodo di tempo che Customer Journey Analytics attende prima di elaborare un file del feed dati. Nel feed di dati sono inclusi eventuali eventi che arrivano durante il ritardo di elaborazione sono inclusi nel feed di dati. <p>Scegli un ritardo sufficientemente lungo per consentire il completamento dell’elaborazione dei dati più lenti nella connessione. Se il ritardo è troppo breve, i dati ancora in fase di elaborazione non verranno inclusi nel file del feed di dati.</p><p>Il ritardo di elaborazione minimo è di 2 ore. Il valore predefinito è basato sui set di dati presenti nella connessione. Ad esempio, se l’unione è abilitata, il valore predefinito è 6 ore. Alcuni tipi di dati richiedono un ritardo più lungo. Il ritardo scelto dipende dai tipi di dati presenti nella connessione, ad esempio dati di streaming, batch, uniti, ricerca o profilo.</p><p>Prima di configurare questa opzione, consulta i dettagli e gli esempi descritti nella sezione seguente, [Comprendere il ritardo di elaborazione](#data-feed-processing-delay).</p> |
+   | [!UICONTROL **Ritardo elaborazione**] | Il periodo di tempo che Customer Journey Analytics attende prima di elaborare un file del feed dati. Nel feed di dati sono inclusi eventuali eventi che arrivano durante il ritardo di elaborazione sono inclusi nel feed di dati. <p>Scegli un ritardo sufficientemente lungo per consentire il completamento dell’elaborazione dei dati più lenti nella connessione. Se il ritardo è troppo breve, i dati ancora in fase di elaborazione non verranno inclusi nel file del feed di dati.</p><p>Il ritardo di elaborazione minimo è di 2 ore. L’impostazione predefinita dipende dal fatto che la connessione includa o meno i set di dati del connettore di origine di Analytics e che l’unione sia abilitata. Alcuni tipi di dati richiedono un ritardo più lungo. Il ritardo scelto dipende dai tipi di dati presenti nella connessione, ad esempio dati di streaming, batch, uniti, ricerca o profilo.</p><p>Prima di configurare questa opzione, consulta i dettagli e gli esempi descritti nella sezione seguente, [Comprendere il ritardo di elaborazione](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Formato di compressione**] | Select il formato di compressione per i file di output Parquet consegnati alla destinazione cloud. Scegli uno dei seguenti formati:<ul><li>[!UICONTROL **Snappy**]: compressione e decompressione veloci con dimensioni file moderate. Ampiamente supportato da piattaforme di dati moderne come BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: ampiamente compatibile, anche con strumenti che non supportano Snappy in modalità nativa. Consigliato se la pipeline a valle richiede uno standard di compressione ampiamente riconosciuto.</li><li>[!UICONTROL **Z Standard (Zstd)**]: elevata efficienza di compressione con decompressione rapida. Adatto se la riduzione delle dimensioni del file è una priorità e i tuoi strumenti supportano Zstd.</li></ul><p>Tutti i formati comprimono i dati all’interno di ciascun file Parquet, una colonna alla volta, in modo che il data warehouse possa ancora leggere solo le colonne necessarie per una query.</p><p>Per informazioni sui vantaggi di Parquet e su come eseguire query o caricare i file dopo averli consegnati, vedere [Operazioni con i file di Parquet nei feed di dati](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. Nella scheda [!UICONTROL **Consegna**], nella sezione [!UICONTROL **Destinazione**], configura la destinazione in cui desideri inviare i dati.
@@ -346,7 +348,16 @@ Diversi tipi di dati richiedono tempi diversi per essere disponibili in Customer
 
 Scegli un ritardo di elaborazione sufficientemente lungo da consentire ai dati più lenti della connessione di completare entrambe le fasi. Se il ritardo è troppo breve, i dati ancora in fase di elaborazione non verranno inclusi nel file del feed di dati.
 
-Quando crei un feed di dati, per impostazione predefinita il ritardo di elaborazione viene impostato su un valore consigliato in base ai set di dati della connessione. Ad esempio, se l’unione è abilitata per la connessione, il valore predefinito è 6 ore. Puoi scegliere un ritardo più breve, fino al minimo di 2 ore, ma viene visualizzato un avviso perché alcuni dati potrebbero non essere inclusi nel feed di dati.
+Quando crei un feed di dati, per impostazione predefinita il ritardo di elaborazione viene impostato su un valore consigliato in base ai set di dati della connessione. Il ritardo di base è di 2 ore. L’inclusione di un set di dati del connettore di origine di Analytics aggiunge 2 ore e l’abilitazione dell’unione per qualsiasi set di dati aggiunge 4 ore:
+
+| Set di dati nella connessione | Ritardo di elaborazione predefinito |
+|---|---|
+| Almeno un set di dati del connettore di origine di Analytics e almeno un set di dati uniti | 8 ore |
+| Almeno un set di dati del connettore di origine di Analytics e nessun set di dati uniti | 4 ore |
+| Almeno un set di dati uniti e nessun set di dati del connettore di origine di Analytics | 6 ore |
+| Nessun set di dati uniti e nessun set di dati del connettore di origine di Analytics | 2 ore |
+
+Puoi scegliere un ritardo più breve, fino al minimo di 2 ore, ma viene visualizzato un avviso perché alcuni dati potrebbero non essere inclusi nel feed di dati.
 
 #### Fase 1: arrivo dei dati nel data lake di Experience Platform
 
@@ -355,8 +366,6 @@ I tempi di arrivo variano in base al tipo di dati che stai raccogliendo. Scegli 
 * **Set di dati evento da Edge Network o acquisizione in streaming**: i dati in genere arrivano nel data lake entro 60 minuti (vedi [Latenze](/help/technotes/guardrails.md#latencies)).
 
 * **Set di dati del connettore di origine di Analytics**: i dati in genere arrivano nel data lake entro 2,25 ore (vedi [Latenze](/help/technotes/guardrails.md#latencies)).
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **Set di dati da altri connettori di origine**: la latenza varia in base al connettore di origine e al momento dell&#39;invio dei batch. L’elaborazione a monte in Experience Platform, come la preparazione dati, può aggiungere più tempo.
 
@@ -378,7 +387,7 @@ I tempi di acquisizione dei dati variano a seconda che l’unione sia abilitata 
 
 * **Set di dati non uniti**: l&#39;operazione può richiedere fino a 90 minuti (vedere [Latenze](/help/technotes/guardrails.md#latencies)).
 
-* **Set di dati uniti**: l&#39;unione può aggiungere fino a 4 ore oltre i 90 minuti necessari per i set di dati non uniti (vedi [Latenze](/help/technotes/guardrails.md#latencies)). Se per la connessione è abilitata l’unione, il ritardo predefinito è di 6 ore. I dati aggiornati da una ripetizione dell’unione non sono generalmente inclusi nei file di feed dati già elaborati.
+* **Set di dati uniti**: l&#39;unione può aggiungere fino a 4 ore oltre i 90 minuti necessari per i set di dati non uniti (vedi [Latenze](/help/technotes/guardrails.md#latencies)). I dati aggiornati da una ripetizione dell’unione non sono generalmente inclusi nei file di feed dati già elaborati.
 
 >[!BEGINSHADEBOX]
 
