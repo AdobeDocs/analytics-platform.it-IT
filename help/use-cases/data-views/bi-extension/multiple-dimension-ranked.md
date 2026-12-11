@@ -69,7 +69,7 @@ Un esempio di pannello **[!UICONTROL Più Dimension classificati]** per il caso 
    1. **[!UICONTROL somma acquisti]** Select
 
 1. Per modificare il grafico a barre verticale in un oggetto Table, verificare che la tabella sia selezionata e selezionare **[!UICONTROL Matrice]** dal riquadro **[!UICONTROL Visualizzazioni]**.
-   * Trascina **[!UICONTROL product_name]** da **[!UICONTROL Columns]** e rilascia il campo sotto **[!UICONTROL product_categor]**y in **[!UICONTROL Rows]** nel riquadro **[!UICONTROL Visualization]**.
+   * Trascina **[!UICONTROL product_name]** da **[!UICONTROL Columns]** e rilascia il campo sotto **[!UICONTROL product_categor]**&#x200B;y in **[!UICONTROL Rows]** nel riquadro **[!UICONTROL Visualization]**.
 
 1. Per limitare il numero di prodotti visualizzati all&#39;interno della tabella, selezionare **[!UICONTROL product_name is (All)]** nel riquadro **[!UICONTROL Filters]**.
 
@@ -200,7 +200,7 @@ Un esempio di pannello **[!UICONTROL Più Dimension classificati]** per il caso 
    1. Select **[!UICONTROL Categoria prodotto]**.
    1. Select **[!UICONTROL Nome prodotto]**.
 1. Dalla sezione **[!UICONTROL ‣ Campi personalizzati]** nella barra a sinistra:
-   1. Misura personalizzata ]**di Select dal menu a discesa**[!UICONTROL + Aggiungi ]**.**[!UICONTROL 
+   1. Misura personalizzata **di Select dal menu a discesa**&#x200B;[!UICONTROL + Aggiungi &#x200B;]&#x200B;**.**
    1. Nella finestra di dialogo **[!UICONTROL Crea misura personalizzata]**:
       1. Select **[!UICONTROL Ricavi da acquisto]** dal menu a discesa **[!UICONTROL Campo da misurare]**.
       1. Select **[!UICONTROL Sum]** dal menu a discesa **[!UICONTROL Measure type]**.
@@ -209,7 +209,7 @@ Un esempio di pannello **[!UICONTROL Più Dimension classificati]** per il caso 
       1. Select **[!UICONTROL Decimali]** dal menu a discesa **[!UICONTROL Formato]** e assicurarsi che `0` sia immesso in **[!UICONTROL Decimali]**.
          ![Campo di metrica personalizzato](../assets/uc5-looker-customfield.png)
       1. Seleziona **[!UICONTROL Salva]**.
-   1. Misura personalizzata ]**di Select ancora una volta dal menu a discesa**[!UICONTROL + Aggiungi ]**.**[!UICONTROL  Nella finestra di dialogo **[!UICONTROL Crea misura personalizzata]**:
+   1. Misura personalizzata **di Select ancora una volta dal menu a discesa**&#x200B;[!UICONTROL + Aggiungi &#x200B;]&#x200B;**.** Nella finestra di dialogo **[!UICONTROL Crea misura personalizzata]**:
       1. Select **[!UICONTROL Acquisti]** dal menu a discesa **[!UICONTROL Campo da misurare]**.
       1. Select **[!UICONTROL Sum]** dal menu a discesa **[!UICONTROL Measure type]**.
       1. Immettere un nome di campo personalizzato per **[!UICONTROL Nome]**. Ad esempio: `Sum of Purchases`.
