@@ -74,7 +74,7 @@ ht-degree: 7%
 
 >[!BEGINSHADEBOX]
 
-_Questo articolo documenta la visualizzazione Mappa in_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**._<br/>_Consulta la [Mappa](https://experienceleague.adobe.com/it/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) per la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** versione di questo articolo._
+_Questo articolo documenta la visualizzazione Mappa in_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**._<br/>_Consulta la [Mappa](https://experienceleague.adobe.com/it/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) per la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _**Adobe Analytics** versione di questo articolo._
 
 >[!ENDSHADEBOX]
 
@@ -127,7 +127,7 @@ Per aggiungere queste etichette di contesto:
 
    1. (Facoltativo) Per impostazione predefinita, queste dimensioni sono precise al livello della città o del codice postale nella visualizzazione delle mappe e mostrano 2 posizioni decimali nei rapporti di Workspace. Puoi regolarli per essere precisi all’interno di un singolo metro nella visualizzazione mappa e per visualizzare 5 posizioni decimali nei rapporti di Workspace. Per ulteriori informazioni su come regolare il livello di precisione, vedere [Configurare posizioni precise per le dimensioni](#configure-precise-locations-for-dimensions).
 
-1. Seleziona **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
+1. Select **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
 
 #### Etichette di contesto richieste per i modelli geografici
 
@@ -161,7 +161,7 @@ Per aggiungere queste etichette di contesto:
 
 1. (Condizionale) Se disponi di dimensioni personalizzate da utilizzare per i dati geografici, puoi configurare le etichette di contesto nei campi personalizzati:
 
-   1. Seleziona la dimensione che contiene i dati del paese.
+   1. Select la dimensione che contiene i dati del paese.
 
    1. Nella sezione **[!UICONTROL Impostazioni componente]** nella barra a destra, nel campo **[!UICONTROL Etichette di contesto]**, inizia a digitare `Geo Country`, quindi selezionalo dal menu a discesa.
 
@@ -169,7 +169,7 @@ Per aggiungere queste etichette di contesto:
 
    1. Ripeti questo processo per aggiungere l&#39;etichetta di contesto **[!UICONTROL Geo: Geo Region]**, **[!UICONTROL Geo: Geo City]**, **[!UICONTROL Geo: Geo State]** e **[!UICONTROL Geo: Dma]** a ogni dimensione che contiene i dati corrispondenti.
 
-1. Seleziona **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
+1. Select **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
 
 ### I driver di grafica devono supportare il rendering WebGL
 
@@ -199,7 +199,7 @@ La visualizzazione mappa in Customer Journey Analytics differisce dalla visualiz
 
 <!-- markdownlint-enable MD034 -->
 
-1. Seleziona l&#39;icona [!UICONTROL **Visualizzazioni**] nella barra a sinistra, quindi trascina la visualizzazione **[!UICONTROL Mappa]** ![Mappa](/help/assets/icons/Globe.svg) in un pannello che contiene una tabella a forma libera.
+1. Select l&#39;icona [!UICONTROL **Visualizzazioni**] nella barra a sinistra, quindi trascina la visualizzazione **[!UICONTROL Mappa]** ![Mappa](/help/assets/icons/Globe.svg) in un pannello che contiene una tabella a forma libera.
 
    Oppure
 
@@ -242,7 +242,7 @@ La visualizzazione mappa in Customer Journey Analytics differisce dalla visualiz
 
      * Usa la rotellina del mouse o un&#39;azione simile sul trackpad.
 
-     * Seleziona l&#39;icona più ![icona di zoom avanti](assets/map-zoomin-icon.png) nella visualizzazione mappa.
+     * Select l&#39;icona più ![icona zoom in](assets/map-zoomin-icon.png) nella visualizzazione mappa.
 
      La mappa si ingrandisce di conseguenza. La dimensione richiesta (paese > stato > città) viene aggiornata automaticamente in base al livello di zoom.
 
@@ -252,7 +252,7 @@ La visualizzazione mappa in Customer Journey Analytics differisce dalla visualiz
 
      * Usa la rotellina del mouse o un&#39;azione simile sul trackpad.
 
-     * Seleziona l&#39;icona meno ![icona zoom indietro](assets/map-zoomout-icon.png) nella visualizzazione mappa.
+     * Select l&#39;icona meno ![icona zoom indietro](assets/map-zoomout-icon.png) nella visualizzazione mappa.
 
      La mappa si ingrandisce di conseguenza. La dimensione richiesta (paese > stato > città) viene aggiornata automaticamente in base al livello di zoom.
 
@@ -276,7 +276,7 @@ La visualizzazione mappa in Customer Journey Analytics differisce dalla visualiz
 
      * Una combinazione di colori verde e rosso indica positivo e negativo.
 
-   * **Altre impostazioni di visualizzazione**: seleziona l&#39;icona Impostazioni ![Impostazioni](/help/assets/icons/Setting.svg) nell&#39;intestazione della visualizzazione per visualizzare le impostazioni aggiuntive per la visualizzazione mappa. Per ulteriori informazioni, consulta [Configurare le impostazioni di visualizzazione](#configure-visualization-settings).
+   * **Impostazioni aggiuntive per la visualizzazione**: Select visualizza l&#39;icona Impostazioni ![Impostazioni](/help/assets/icons/Setting.svg) nell&#39;intestazione della visualizzazione per visualizzare le impostazioni aggiuntive per la visualizzazione mappa. Per ulteriori informazioni, consulta [Configurare le impostazioni di visualizzazione](#configure-visualization-settings).
 
 1. **Salva** il progetto per salvare tutte le impostazioni della mappa (coordinate, zoom, rotazione).
 1. (Facoltativo) La tabella a forma libera sotto la visualizzazione può essere compilata trascinando dimensioni e metriche della posizione dalla barra a sinistra.
@@ -310,11 +310,11 @@ Se disponi di set di dati personalizzati con precisione profonda, puoi configura
 
 1. In Customer Journey Analytics, seleziona **[!UICONTROL Gestione dati]** > **[!UICONTROL Visualizzazioni dati]**.
 
-1. Seleziona la visualizzazione dati che contiene le dimensioni da configurare per utilizzare posizioni più precise.
+1. Select la visualizzazione dati che contiene le dimensioni da configurare per utilizzare posizioni più precise.
 
 1. Nella visualizzazione dati, selezionare la scheda **[!UICONTROL Componenti]**.
 
-1. Seleziona le dimensioni che utilizzi per la latitudine e la longitudine da configurare. Per ulteriori informazioni sulle dimensioni in uso, consulta [Etichette di contesto richieste per latitudine e longitudine nella visualizzazione mappa](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
+1. Select le dimensioni che utilizzi per la latitudine e la longitudine che desideri configurare. Per ulteriori informazioni sulle dimensioni in uso, consulta [Etichette di contesto richieste per latitudine e longitudine nella visualizzazione mappa](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
 
 1. Configura il livello di precisione per la dimensione:
 
@@ -338,7 +338,7 @@ Se disponi di set di dati personalizzati con precisione profonda, puoi configura
 
       * **5:** Precisione di un solo metro nella visualizzazione mappa. Mostra 5 posizioni decimali nei rapporti di Workspace.
 
-1. Seleziona **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
+1. Select **[!UICONTROL Salva e continua]** > **[!UICONTROL Salva e termina]**.
 
 ## Creare un segmento dalla visualizzazione mappa {#map-create-segment}
 

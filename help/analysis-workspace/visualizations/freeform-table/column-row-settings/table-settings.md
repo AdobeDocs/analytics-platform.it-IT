@@ -44,7 +44,7 @@ Le Impostazioni riga variano a seconda del componente che hai trascinato all’i
 
 >[!BEGINSHADEBOX]
 
-Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Impostazioni riga e colonna in una tabella a forma libera](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/analysis-workspace/building-freeform-tables/row-and-column-settings-in-freeform-tables){target="_blank"}.
+Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Impostazioni riga e colonna in una tabella a forma libera](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/building-freeform-tables/row-and-column-settings-in-freeform-tables){target="_blank"}.
 
 {{videoaa}}
 
@@ -91,13 +91,13 @@ Quando si selezionano uno o più elementi dimensionali (prima colonna) o una o p
 | **[!UICONTROL Scarica la selezione come CSV]** | Scarica immediatamente gli elementi dimensionali della visualizzazione sul dispositivo locale. |
 | **[!UICONTROL Elimina selezionati]** | Elimina le righe selezionate. |
 | **[!UICONTROL Crea avviso da selezione]** | Apri [Generatore di avvisi](/help/components/c-intelligent-alerts/alert-builder.md) per generare un avviso dalla selezione. |
-| **[!UICONTROL Raggruppamento]** | Suddividi l’elemento dimensione. Seleziona dall&#39;elenco di **[!UICONTROL Dimensioni]**, **[!UICONTROL Metriche]**, **[!UICONTROL Segmenti]** o **[!UICONTROL Intervalli di date]**. Ricerca alternativa per un componente, utilizzando *Ricerca*. |
+| **[!UICONTROL Raggruppamento]** | Suddividi l’elemento dimensione. Select dall&#39;elenco di **[!UICONTROL Dimensioni]**, **[!UICONTROL Metriche]**, **[!UICONTROL Segmenti]** o **[!UICONTROL Intervalli di date]**. Ricerca alternativa per un componente, utilizzando *Ricerca*. |
 | **[!UICONTROL Visualizza]** | Visualizza la selezione utilizzando una qualsiasi delle visualizzazioni disponibili. |
 | **[!UICONTROL Selezione tendenze]** | Crea una visualizzazione con grafico a linee di tendenza per la selezione. |
 | **[!UICONTROL Visualizza solo le righe selezionate]** | Visualizza solo le righe selezionate nella visualizzazione. |
 | **[!UICONTROL Visualizza tutte le righe]** | Visualizza tutte le righe della visualizzazione. |
-| **[!UICONTROL Rinomina la riga selezionata]** | Rinomina la riga selezionata. Immetti un **[!UICONTROL Nome]** nella **[!UICONTROL finestra di dialogo Rinomina riga selezionata]**. Seleziona **[!UICONTROL OK]** per confermare o **[!UICONTROL Annulla]** per annullare. Una volta rinominata una riga in una tabella a forma libera, al nome della dimensione nella colonna di intestazione vengono aggiunti **[!UICONTROL (modificato)]** e un&#39;icona ![Ingranaggio](/help/assets/icons/Gear.svg) è disponibile per reimpostare le righe modificate nella colonna di intestazione della dimensione. Vedi [Classificazioni in linea](#inline-classifications-example). |
-| **[!UICONTROL Combina righe selezionate]** | Combina le righe selezionate. Immetti un **[!UICONTROL Nome]** nella finestra di dialogo **[!UICONTROL Combina righe selezionate]**. Seleziona **[!UICONTROL OK]** per confermare o **[!UICONTROL Annulla]** per annullare. Una volta combinate le righe di una tabella a forma libera, al nome della dimensione nella colonna di intestazione vengono aggiunti **[!UICONTROL (modificato)]** e un&#39;icona ![Ingranaggio](/help/assets/icons/Gear.svg) è disponibile per reimpostare le righe modificate nella colonna di intestazione della dimensione. Vedi [Classificazioni in linea](#inline-classifications-example). |
+| **[!UICONTROL Rinomina la riga selezionata]** | Rinomina la riga selezionata. Immetti un **[!UICONTROL Nome]** nella **[!UICONTROL finestra di dialogo Rinomina riga selezionata]**. Select **[!UICONTROL OK]** per confermare o **[!UICONTROL Annulla]** per annullare. Una volta rinominata una riga in una tabella a forma libera, al nome della dimensione nella colonna di intestazione vengono aggiunti **[!UICONTROL (modificato)]** e un&#39;icona ![Ingranaggio](/help/assets/icons/Gear.svg) è disponibile per reimpostare le righe modificate nella colonna di intestazione della dimensione. Vedi [Classificazioni in linea](#inline-classifications-example). |
+| **[!UICONTROL Combina righe selezionate]** | Combina le righe selezionate. Immetti un **[!UICONTROL Nome]** nella finestra di dialogo **[!UICONTROL Combina righe selezionate]**. Select **[!UICONTROL OK]** per confermare o **[!UICONTROL Annulla]** per annullare. Una volta combinate le righe di una tabella a forma libera, al nome della dimensione nella colonna di intestazione vengono aggiunti **[!UICONTROL (modificato)]** e un&#39;icona ![Ingranaggio](/help/assets/icons/Gear.svg) è disponibile per reimpostare le righe modificate nella colonna di intestazione della dimensione. Vedi [Classificazioni in linea](#inline-classifications-example). |
 | **[!UICONTROL Crea righe modificate come campo derivato]** | *Per visualizzare questa opzione del menu di scelta rapida, è necessario essere un amministratore di prodotto Customer Journey Analytics.*<br/> Disponibile su qualsiasi riga selezionata di una tabella a forma libera modificata in seguito alla ridenominazione o alla combinazione di righe. Se questa opzione è selezionata, viene aperta l&#39;[Interfaccia campo derivato](/help/data-views/derived-fields/derived-fields.md#create-a-derived-field) con le modifiche apportate alla tabella a forma libera già precompilata. Vedi [Classificazioni in linea](#inline-classifications-example). |
 | **[!UICONTROL Crea annotazione da selezione]** | Apri [Generatore di annotazioni](/help/components/annotations/create-annotations.md#annotation-builder) per creare un&#39;annotazione per la selezione. |
 | **[!UICONTROL Crea segmento da selezione]** | Apri [Generatore di segmenti](/help/components/segments/seg-builder.md) per creare un segmento dalla selezione. |
@@ -120,7 +120,7 @@ Quando si seleziona un’intestazione di colonna di una metrica, sono disponibil
 
 ## Modificare l&#39;altezza delle righe
 
-È possibile impostare la [densità di visualizzazione](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/build-workspace-project/view-density) di un progetto su **[!UICONTROL Compatto]**, **[!UICONTROL Comoda]** e **[!UICONTROL Espansa]**.
+È possibile impostare la [densità di visualizzazione](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/build-workspace-project/view-density) di un progetto su **[!UICONTROL Compatto]**, **[!UICONTROL Comoda]** e **[!UICONTROL Espansa]**.
 
 
 ## Classificazioni in linea {#inline-classifications-example}
@@ -131,30 +131,30 @@ L&#39;esempio seguente illustra come utilizzare le opzioni del menu di scelta ra
 
 * Rinomina **[!UICONTROL Nessun valore]** riga in **[!UICONTROL Altro]**.
 
-  1. Selezionare **[!UICONTROL Rinomina riga selezionata]** dal menu di scelta rapida nella riga **[!UICONTROL Nessun valore]** selezionata.
+  1. Select **[!UICONTROL Rinomina la riga selezionata]** dal menu di scelta rapida nella riga **[!UICONTROL Nessun valore]** selezionata.
 
-     ![Selezionare l&#39;opzione di menu di scelta rapida Rinomina righe selezionate](assets/context-rename.png)
+     ![Opzione di menu di scelta rapida per la ridenominazione della riga selezionata](assets/context-rename.png) in Select
 
   1. Nella finestra di dialogo **[!UICONTROL Rinomina riga selezionata]**:
 
      ![Finestra di dialogo Rinomina riga selezionata](assets/dialog-rename.png)
 
      1. Immetti <code>Altro</code> per **[!UICONTROL Name]**.
-     1. Selezionare **[!UICONTROL OK]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Combina **[!UICONTROL righe da uomo]** a **[!UICONTROL da donna]** in una **[!UICONTROL da adulto]**.
 
-  1. Selezionare **[!UICONTROL righe di tipo Men]** e **[!UICONTROL Women]**.
-  1. Selezionare **[!UICONTROL Combina righe selezionate]** dal menu di scelta rapida da una delle righe selezionate.
+  1. Righe di Select **[!UICONTROL Men]** e **[!UICONTROL Women]**.
+  1. Select **[!UICONTROL Combina le righe selezionate]** dal menu di scelta rapida da una delle righe selezionate.
 
-     ![Selezionare l&#39;opzione di menu Combina righe selezionate](assets/context-combine.png)
+     ![Opzione di menu Combina righe selezionate di Select](assets/context-combine.png)
 
   1. Nella finestra di dialogo **[!UICONTROL Combina righe selezionate]**:
 
      ![Finestra di dialogo Combina righe selezionate](assets/dialog-combine.png)
 
      1. Immetti <code> adulti</code> per **[!UICONTROL Name]**.
-     1. Selezionare **[!UICONTROL OK]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Crea un campo derivato dalle modifiche nella tabella a forma libera.
 
@@ -163,9 +163,9 @@ L&#39;esempio seguente illustra come utilizzare le opzioni del menu di scelta ra
   >  Puoi creare un campo derivato dalle modifiche apportate alla tabella a forma libera solo se sei un amministratore di prodotto Customer Journey Analytics.
 
 
-  1. Selezionare **[!UICONTROL Crea righe modificate come campo derivato]** dal menu di scelta rapida per ogni riga selezionata nella tabella modificata.
+  1. Select **[!UICONTROL Crea righe modificate come campo derivato]** dal menu di scelta rapida per qualsiasi riga selezionata nella tabella modificata.
 
-     ![Selezionare l&#39;opzione di menu Crea righe modificate come campo derivato](assets/context-derived.png)
+     ![Opzione di menu Crea righe modificate come campo derivato di Select](assets/context-derived.png)
 
   1. Ispeziona, modifichi e salva la definizione del campo derivato in base a tutte le modifiche apportate nella tabella.
 
@@ -173,7 +173,7 @@ L&#39;esempio seguente illustra come utilizzare le opzioni del menu di scelta ra
 
 * Ripristina lo stato della tabella a forma libera prima delle modifiche.
 
-  1. Seleziona ![Ingranaggio](/help/assets/icons/Gear.svg) accanto a **[!UICONTROL _nome dimensione _(modificato)]**.
-  1. Selezionare **[!UICONTROL Reimposta righe modificate]** dal popup **[!UICONTROL Righe modificate]**.
+  1. Select ![Gear](/help/assets/icons/Gear.svg) accanto a **[!UICONTROL _nome dimensione _(modificato)]**.
+  1. Select **[!UICONTROL Reimposta righe modificate]** dal popup **[!UICONTROL Righe modificate]**.
 
      ![Ripristina tabella a forma libera](assets/popup-reset.png)

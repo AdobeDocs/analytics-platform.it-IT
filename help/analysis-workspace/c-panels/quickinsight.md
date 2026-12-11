@@ -47,7 +47,7 @@ ht-degree: 59%
 
 >[!BEGINSHADEBOX]
 
-_Questo articolo documenta il pannello Quick Insights in_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**&#x200B;_.<br/>_Consulta il [pannello Quick Insights](https://experienceleague.adobe.com/it/docs/analytics/analyze/analysis-workspace/panels/quickinsight) per la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** versione di questo articolo._
+_Questo articolo documenta il pannello Quick Insights in_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**_.<br/>_Consulta il [pannello Quick Insights](https://experienceleague.adobe.com/it/docs/analytics/analyze/analysis-workspace/panels/quickinsight) per la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _**Adobe Analytics** versione di questo articolo._
 
 >[!ENDSHADEBOX]
 
@@ -79,7 +79,7 @@ Di seguito sono riportati alcuni dei termini di base con cui è necessario che t
 
 | Blocco predefinito (componente) | Definizione |
 |---|---|
-| **[!UICONTROL Dimensione]** | Le dimensioni sono descrizioni o caratteristiche dei dati di metriche che possono essere visualizzate, raggruppate e confrontate in un progetto. Sono valori non numerici e date raggruppati in elementi dimensionali. Ad esempio, un *browser* o una *pagina* è una dimensione. |
+| **[!UICONTROL Dimensione]** | Le dimensioni sono descrizioni o caratteristiche dei dati di metriche che possono essere visualizzate, raggruppate e confrontate in un progetto. Sono valori non numerici e date raggruppati per elementi dimensionali. Ad esempio, un *browser* o una *pagina* è una dimensione. |
 | **[!UICONTROL Elemento Dimension]** | Gli elementi dimensionali sono valori singoli per una dimensione. Ad esempio, gli elementi dimensionali per la dimensione del browser sarebbero *Chrome*, *Firefox*, *Edge* oppure altri. |
 | [!UICONTROL Metrica] | Le metriche corrispondono a informazioni quantitative sull’attività della persona come visualizzazioni, click-through, ricaricamenti delle pagine, tempo medio trascorso, unità, ordini, entrate e così via. |
 | **[!UICONTROL Visualizzazione]** | Workspace offre [diverse visualizzazioni](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md) per creare rappresentazioni visive dei dati. Ad esempio grafici a barre, grafici ad anello, istogrammi, grafici a linee, mappe, grafici di dispersione e altri. |
@@ -92,7 +92,7 @@ Per utilizzare un pannello **[!UICONTROL Quick insights]**:
 
 1. Crea un pannello **[!UICONTROL Quick Insights]**. Per informazioni su come creare un pannello, consulta [Creare un pannello](panels.md#create-a-panel).
 
-1. Quando utilizzi per la prima volta un pannello **[!UICONTROL Quick Insights]**, potresti voler seguire la breve [!UICONTROL esercitazione introduttiva] che illustra alcune delle nozioni di base. Seleziona ![HelpOutline](/help/assets/icons/HelpOutline.svg) accanto al titolo del pannello Quick Insights e seleziona **[!UICONTROL Intro tutorial]** dal menu a comparsa.
+1. Quando utilizzi per la prima volta un pannello **[!UICONTROL Quick Insights]**, potresti voler seguire la breve [!UICONTROL esercitazione introduttiva] che illustra alcune delle nozioni di base. Select ![HelpOutline](/help/assets/icons/HelpOutline.svg) accanto al titolo del pannello Quick Insights e seleziona **[!UICONTROL Intro tutorial]** dal popup.
 
 1. Specifica l’[input](#panel-input) per il pannello.
 
@@ -118,7 +118,7 @@ Puoi specificare i blocchi in tre modi:
 * Inizia a digitare in uno dei campi del blocco. Quando viene trovato un input, il campo del blocco viene compilato automaticamente con i valori possibili.
 * Specifica un menu a discesa del blocco predefinito (ad esempio Paese in **[!UICONTROL Analizza]**) e **[!UICONTROL cerca]** l&#39;elenco dei possibili valori (utilizzando ![ChevronRight](/help/assets/icons/ChevronRight.svg)) per il valore che desideri utilizzare (ad esempio, **[!UICONTROL Codice paese]**).
 
-Seleziona **[!UICONTROL Cancella]** per cancellare tutti i campi di input.
+Select **[!UICONTROL Cancella]** per cancellare tutti i campi di input.
 
 
 ### Output del pannello
@@ -139,7 +139,7 @@ Seleziona **[!UICONTROL Cancella]** per cancellare tutti i campi di input.
 
 Altri utili suggerimenti vengono visualizzati in [!UICONTROL Quick Insights Builder], alcuni a seconda dell&#39;ultima azione.
 
-* Innanzitutto, completa l&#39;esercitazione **[!UICONTROL Ulteriori suggerimenti]**. Questo tutorial viene visualizzato 24 ore dopo la creazione di un progetto con almeno una dimensione e una metrica. Seleziona ![HelpOutline](/help/assets/icons/HelpOutline.svg) accanto al titolo del pannello Quick Insights e seleziona **[!UICONTROL Altri suggerimenti]** dal popup.
+* Innanzitutto, completa l&#39;esercitazione **[!UICONTROL Ulteriori suggerimenti]**. Questo tutorial viene visualizzato 24 ore dopo la creazione di un progetto con almeno una dimensione e una metrica. Select ![HelpOutline](/help/assets/icons/HelpOutline.svg) accanto al titolo del pannello Quick Insights e seleziona **[!UICONTROL Altri suggerimenti]** dal popup.
 
   ![Notifica nel pannello Quick Insights visualizzata dopo aver selezionato l’icona Aiuto.](assets/qibuilder4.png)
 
@@ -157,7 +157,7 @@ Altri utili suggerimenti vengono visualizzati in [!UICONTROL Quick Insights Buil
 
 ## Limitazioni note
 
-Se tenti di modificare direttamente all&#39;interno della tabella, il pannello [!UICONTROL Quick Insights] potrebbe non essere sincronizzato. Seleziona **[!UICONTROL Risincronizza generatore]** in alto a destra del pannello per ripristinarlo alle precedenti impostazioni di [!UICONTROL Quick Insights].
+Se tenti di modificare direttamente all&#39;interno della tabella, il pannello [!UICONTROL Quick Insights] potrebbe non essere sincronizzato. Select **[!UICONTROL Risincronizza Builder]** in alto a destra del pannello per ripristinarlo alle precedenti impostazioni di [!UICONTROL Quick Insights].
 
 Prima di aggiungere qualsiasi elemento direttamente alla tabella, viene visualizzato un avviso:
 

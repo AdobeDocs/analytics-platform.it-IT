@@ -54,7 +54,7 @@ In Analysis Workspace sono disponibili i seguenti tipi di pannello per [!UICONTR
 | [Sperimentazione](experimentation.md) | Confronta diverse varianti di esperienza utente, marketing o messaggistica per determinare quale sia meglio per determinare un risultato specifico. |
 | [A forma libera](freeform-panel.md) | Esegui confronti illimitati e raggruppamenti, quindi aggiungi visualizzazioni per raccontare una storia ricca di dati. |
 | [Pubblico medio per minuto del file multimediale](average-minute-audience-panel.md) | Analizza il pubblico medio per minuto di una parte del contenuto specifico o in un periodo di tempo personalizzato. |
-| [Visualizzatori simultanei di contenuti multimediali](media-concurrent-viewers.md) | Analizza i visualizzatori simultanei nel tempo, con dettagli sui picchi di concorrenza e con la possibilità di suddividerli e confrontarli. |
+| [Visualizzatori simultanei di contenuti multimediali](media-concurrent-viewers.md) | Analizza i visualizzatori simultanei nel tempo, con dettagli sui picchi di concorrenza e con la possibilità di raggrupparli e confrontarli. |
 | [Tempo trascorso su contenuti multimediali](/help/analysis-workspace/c-panels/media-playback-time-spent.md) | Analizza il tempo di riproduzione per capire dove si verifica il picco di concorrenza o dove si verifica il calo. |
 | [Elemento successivo o precedente](next-previous.md) | Mostra le pagine successive o precedenti a cui si accede. |
 | [Quick Insights](quickinsight.md) | Crea rapidamente una tabella a forma libera e una relativa visualizzazione per analizzare e individuare più rapidamente le informazioni. |
@@ -117,7 +117,7 @@ Puoi gestire un pannello nei modi seguenti:
 
 ## Visualizzazione dati
 
-Ogni pannello è associato a una [visualizzazione dati](/help/data-views/data-views.md). Puoi identificare il ![Dati](/help/assets/icons/Data.svg) **[!UICONTROL *nome della visualizzazione dati *]**&#x200B;nel menu a discesa in alto a destra del pannello.
+Ogni pannello è associato a una [visualizzazione dati](/help/data-views/data-views.md). Puoi identificare il ![Dati](/help/assets/icons/Data.svg) **[!UICONTROL *nome della visualizzazione dati *]**nel menu a discesa in alto a destra del pannello.
 
 Quando crei un progetto Workspace vuoto, la visualizzazione dati predefinita per il pannello iniziale è l’ultima visualizzazione dati su cui hai lavorato in Customer Journey Analytics.
 
@@ -147,7 +147,7 @@ Il calendario del pannello controlla l’intervallo della date di reporting per 
 ![Finestra del calendario che mostra l’intervallo di date selezionato.](assets/panel-calendar.png)
 
 1. Seleziona un intervallo di date selezionando prima la data di inizio e quindi la data di fine.
-In alternativa, è possibile selezionare un **[!UICONTROL predefinito]** dal menu a discesa [!UICONTROL *Seleziona un predefinito*].
+In alternativa, è possibile selezionare un **[!UICONTROL predefinito]** dal menu a discesa [!UICONTROL *Select un predefinito*].
 
 1. Facoltativamente, selezionare **[!UICONTROL Mostra impostazioni avanzate]** per:
 
@@ -159,17 +159,17 @@ In alternativa, è possibile selezionare un **[!UICONTROL predefinito]** dal men
 
      Puoi selezionare il testo tra parentesi (ad esempio **[!UICONTROL inizio fisso - giorno continuo]**) per estendere il pannello e specificare i dettagli per **[!UICONTROL Inizio]** e **[!UICONTROL Fine]**.
 
-     1. Seleziona **[!UICONTROL Inizio di]**, **[!UICONTROL Fine di]** o **[!UICONTROL Giorno fisso]**.
+     1. Select **[!UICONTROL Inizio]**, **[!UICONTROL Fine]** o **[!UICONTROL Giorno fisso]**.
      1. Dopo aver selezionato **[!UICONTROL Inizio di]** o **[!UICONTROL Fine di]**, puoi creare un&#39;espressione completa. Ad esempio: **[!UICONTROL Fine di]** **[!UICONTROL anno corrente]** **[!UICONTROL più]** `1` **[!UICONTROL giorno]**. Seleziona il valore appropriato per ogni singola parte dell’espressione.
         * Seleziona un valore corrente. Ad esempio, **[!UICONTROL anno corrente]**.
         * Seleziona un valore per il calcolo aggiuntivo. Ad esempio, **[!UICONTROL più]**.
         * Dopo aver specificato un calcolo aggiuntivo, specifica un valore. Ad esempio: `1`.
         * Dopo aver specificato un calcolo aggiuntivo, seleziona il periodo di tempo da utilizzare per il calcolo. Ad esempio, **[!UICONTROL giorno]**.
 
-     Selezionare **[!UICONTROL Nascondi dettagli]** per nascondere i dettagli per il calcolo delle date continue.
+     Select **[!UICONTROL Nascondi dettagli]** per nascondere i dettagli per il calcolo delle date continue.
 
-1. Seleziona **[!UICONTROL Applica]** per applicare l&#39;intervallo di date al pannello da cui hai richiamato il calendario.
-Seleziona **[!UICONTROL Applica a tutti i pannelli]** per applicare l&#39;intervallo di date a tutti i pannelli nel progetto Workspace.
+1. Select **[!UICONTROL Applica]** per applicare l&#39;intervallo di date al pannello da cui è stato richiamato il calendario.
+Select **[!UICONTROL Applica a tutti i pannelli]** per applicare l&#39;intervallo di date a tutti i pannelli nel progetto Workspace.
 
 
 ## Zona di rilascio {#dropzone}
@@ -188,7 +188,7 @@ L’illustrazione seguente mostra le diverse varianti di segmenti o raggruppamen
 
 Per aggiungere o sostituire segmenti o raggruppamenti (rapidi):
 
-1. Seleziona uno o più componenti nella barra Componenti. Utilizza ⇧+![Seleziona](/help/assets/icons/Select.svg) o ^+![Seleziona](/help/assets/icons/Select.svg) per selezionare più di un componente.
+1. Select uno o più componenti dalla barra Componenti. Utilizza ⇧+![Select](/help/assets/icons/Select.svg) o ^+![Select](/help/assets/icons/Select.svg) per selezionare più di un componente.
 1. Trascina la selezione nella zona di rilascio, con l&#39;etichetta **[!UICONTROL _Rilascia un componente per filtrare o suddividere i dati_]** ❶, oppure su un componente esistente già posizionato nelle vicinanze della zona di rilascio.
 1. Sono disponibili due opzioni quando si visualizza ![Aggiungi](/help/assets/icons/Add.svg) **[!UICONTROL Aggiungi (premere &quot;Maiusc&quot; per creare un elenco a discesa)]** o ![Scambia](/help/assets/icons/Switch.svg) **[!UICONTROL Sostituisci (premere &quot;Maiusc&quot; per aggiungere al menu a discesa)]**:
 
@@ -198,9 +198,9 @@ Per aggiungere o sostituire segmenti o raggruppamenti (rapidi):
      * [Segmento](#segment) per qualsiasi componente del segmento di cui si rilascia ❷.
      * [Segmento rapido](#quick-segment) per qualsiasi componente non relativo al segmento (intervalli di date, metriche, dimensioni, elementi dimensionali) eliminato ❸.
    * Rilascia la selezione **mentre tieni premuto** ⇧ (MAIUSC) per creare i seguenti componenti:
-     * Menu a discesa del segmento statico [&#128279;](#drop-down-menu) con elementi da filtrare per i segmenti selezionati da eliminare ❹.
-     * Menu a discesa del segmento statico [&#128279;](#drop-down-menu) con elementi da filtrare per gli intervalli di date selezionati per i quali si rilascia ❺.
-     * Menu a discesa del segmento statico [&#128279;](#drop-down-menu) con elementi da filtrare per le metriche selezionate su cui si rilascia ❻.
+     * Menu a discesa del segmento statico [](#drop-down-menu) con elementi da filtrare per i segmenti selezionati da eliminare ❹.
+     * Menu a discesa del segmento statico [](#drop-down-menu) con elementi da filtrare per gli intervalli di date selezionati per i quali si rilascia ❺.
+     * Menu a discesa del segmento statico [](#drop-down-menu) con elementi da filtrare per le metriche selezionate su cui si rilascia ❻.
      * Menu a discesa [statico](#drop-down-menu) o menu a discesa [con raggruppamenti](#drop-down-menu) con elementi su cui filtrare o raggruppare la dimensione selezionata *elementi* per la quale si eliminano ❼.
      * Menu a discesa [segmento dinamico](#drop-down-menu) o menu a discesa [raggruppamento](#drop-down-menu) con elementi su cui filtrare o raggruppare le dimensioni selezionate su cui rilasciare ❽.
 
@@ -249,14 +249,14 @@ Per qualsiasi componente di metrica, segmento o intervallo di date che rilasci *
 
 Per qualsiasi componente *dimension* a cui viene rilasciato **mentre tieni premuto il ⇧**, viene creato il menu a discesa dei segmenti. Questo menu a discesa ti consente di filtrare il pannello in base agli elementi disponibili per gli elementi dimensione eliminati (menu a discesa [static](#static) segmento) o per il componente dimensione (menu a discesa [dynamic](#dynamic) segmento). Per configurare esplicitamente il menu a discesa per filtrare un pannello utilizzando i segmenti:
 
-* Seleziona ![Raggruppamento](/help/assets/icons/Breakdown.svg) e seleziona ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segmento]** | **[!UICONTROL Filtra i dati nel pannello]** dal menu di scelta rapida per il componente ❾.
+* Select ![Raggruppamento](/help/assets/icons/Breakdown.svg) e selezionare ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segmento]** | **[!UICONTROL Filtra i dati nel pannello]** dal menu di scelta rapida per il componente ❾.
 
 
-#### Raggruppamento di un pannello
+#### Raggruppamento dei dati di un pannello
 
 Per qualsiasi componente *dimension* a cui viene rilasciato **mentre si tiene** ⇧, viene creato un menu a discesa dei segmenti. Puoi configurare il menu a discesa per suddividere il pannello in base agli elementi disponibili per gli elementi dimensionali eliminati (menu a discesa con raggruppamento [statico](#static)) o per il componente dimensione (menu a discesa con raggruppamento [dinamico](#dynamic)). Per configurare esplicitamente il menu a discesa in modo da suddividere un pannello utilizzando le suddivisioni:
 
-* Seleziona ![Filtro](/help/assets/icons/Filter.svg) e ![Raggruppamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Raggruppamento]** | **[!UICONTROL Suddivide i dati nel pannello]** dal menu di scelta rapida per il componente ❾.
+* Filtro ![Filtro](/help/assets/icons/Filter.svg) di Select e selezione ![Raggruppamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Raggruppamento]** | **[!UICONTROL Suddivide i dati nel pannello]** dal menu di scelta rapida per il componente ❾.
 
 >[!IMPORTANT]
 >
@@ -287,24 +287,24 @@ Puoi gestire i componenti nella zona di rilascio come segue:
 
 | Operazioni da eseguire nella zona di rilascio del pannello... | Come fare... |
 |---|---|
-| Per rimuovere un segmento o un segmento rapido. | Selezionare ![CrossSize300](/help/assets/icons/CrossSize300.svg) all&#39;interno del componente. |
-| Per rimuovere un elemento selezionato da un menu a discesa. | Selezionare ![CrossSize100](/help/assets/icons/CrossSize100.svg) nell&#39;elemento. |
-| Per rimuovere tutti gli elementi selezionati da un menu a discesa. | Selezionare ![CrossSize200](/help/assets/icons/CrossSize200.svg) nel menu a discesa. |
+| Per rimuovere un segmento o un segmento rapido. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) nel componente. |
+| Per rimuovere un elemento selezionato da un menu a discesa. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) nell&#39;elemento. |
+| Per rimuovere tutti gli elementi selezionati da un menu a discesa. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) nel menu a discesa. |
 | Per modificare l&#39;etichetta di qualsiasi componente. | Passa il puntatore sull&#39;etichetta del componente e seleziona ![Modifica](/help/assets/icons/Edit.svg). |
 | Per eliminare l&#39;etichetta di qualsiasi componente. | Passa il puntatore del mouse sull&#39;etichetta del componente, quindi seleziona **[!UICONTROL Elimina etichetta]** dal menu di scelta rapida del componente. |
-| Per eliminare il componente dalla zona di rilascio. | Selezionare **[!UICONTROL Elimina elenco a discesa]** dal menu di scelta rapida del componente. |
+| Per eliminare il componente dalla zona di rilascio. | Elenco a discesa **[!UICONTROL Elimina]** di Select dal menu di scelta rapida del componente. |
 | Per ottenere informazioni su un segmento o un segmento rapido. | Passa il puntatore del mouse all&#39;interno del componente e seleziona ![Informazioni](/help/assets/icons/Info.svg) per aprire il dizionario dati con le informazioni sul componente. |
 | Per ottenere informazioni sul componente che definisce un menu a discesa. | Passa il puntatore del mouse all&#39;interno del menu a discesa e seleziona ![InfoOutline](/help/assets/icons/InfoOutline.svg) per aprire il dizionario dati con le informazioni sul componente. |
 | Per modificare un segmento rapido. | Passa il mouse all&#39;interno del segmento rapido e seleziona ![Modifica](/help/assets/icons/Edit.svg). Vedi [Segmenti rapidi](/help/components/segments/seg-quick.md) per ulteriori dettagli. |
-| Per richiedere una selezione per un menu a discesa. | Selezionare **[!UICONTROL Richiedi selezione]** dal menu di scelta rapida del componente. |
-| Per non consentire filtri per un menu a discesa. | Selezionare **[!UICONTROL Non consentire filtri]** dal menu di scelta rapida del componente. |
-| Per ripristinare tutti i componenti e cancellare tutte le selezioni dei menu a discesa. | Selezionare **[!UICONTROL Reimposta tutto]**. |
+| Per richiedere una selezione per un menu a discesa. | Select **[!UICONTROL È necessario selezionare]** dal menu di scelta rapida del componente. |
+| Per non consentire filtri per un menu a discesa. | Select **[!UICONTROL Non consentire alcun filtro]** dal menu di scelta rapida del componente. |
+| Per ripristinare tutti i componenti e cancellare tutte le selezioni dei menu a discesa. | Select **[!UICONTROL Reimposta tutto]**. |
 
 
 
 >[!BEGINSHADEBOX]
 
-Vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilizzo di filtri in Analysis Workspace](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} per un video demo.
+Vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilizzo di filtri in Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} per un video demo.
 
 {{videoaa}}
 
@@ -312,7 +312,7 @@ Vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilizzo di fil
 
 >[!BEGINSHADEBOX]
 
-Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtri dinamici a discesa](https://experienceleague.adobe.com/it/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}.
+Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtri dinamici a discesa](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}.
 
 >[!ENDSHADEBOX]
 
