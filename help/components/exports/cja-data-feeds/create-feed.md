@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 12%
@@ -353,8 +353,8 @@ Quando crei un feed di dati, per impostazione predefinita il ritardo di elaboraz
 | Set di dati nella connessione | Ritardo di elaborazione predefinito |
 |---|---|
 | Almeno un set di dati del connettore di origine di Analytics e almeno un set di dati uniti | 8 ore |
-| Almeno un set di dati del connettore di origine di Analytics e nessun set di dati uniti | 4 ore |
 | Almeno un set di dati uniti e nessun set di dati del connettore di origine di Analytics | 6 ore |
+| Almeno un set di dati del connettore di origine di Analytics e nessun set di dati uniti | 4 ore |
 | Nessun set di dati uniti e nessun set di dati del connettore di origine di Analytics | 2 ore |
 
 Puoi scegliere un ritardo più breve, fino al minimo di 2 ore, ma viene visualizzato un avviso perché alcuni dati potrebbero non essere inclusi nel feed di dati.
