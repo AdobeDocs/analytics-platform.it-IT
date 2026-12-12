@@ -45,7 +45,7 @@ Durante la creazione di un feed di dati, fornisci ad Adobe:
 
 Prima di creare un feed di dati, è importante avere una conoscenza di base dei feed di dati e assicurarsi di soddisfare tutti i prerequisiti. Per ulteriori informazioni, consulta [Panoramica sui feed di dati](data-feed-overview.md).
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510458/?captions=ita&quality=12&learn=on)
 
 ## Creare e configurare un feed di dati {#create-and-configure-data-feed}
 
