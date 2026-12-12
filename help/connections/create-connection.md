@@ -810,7 +810,7 @@ I dati storici acquisiti esistenti non vengono rielaborati automaticamente. Se Ã
 ![Abilita filtro righe](./assets/enable-row-filtering.png)
 Per aggiungere una condizione:
 
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
+1. Seleziona ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
 1. Fornisci i dettagli della condizione.
    1. Per selezionare un campo dai dati dell&#39;evento, utilizzare il menu a discesa **[!UICONTROL Campo]**. Tutti i campi definiti nello schema associato al set di dati dellâ€™evento sono disponibili per la selezione.
    1. Per selezionare un operatore, utilizzare il menu a discesa **[!UICONTROL Operatore]**. Puoi scegliere tra:
