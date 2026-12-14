@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Una volta definita una sessione attiva, il tasso di coinvolgimento è la percent
 
 ### Percentuale mancati recapiti
 
-In GA4, un mancato recapito è l&#39;inverso di una sessione attiva, quindi la frequenza di mancato recapito di GA4 è uguale a `1 - Engagement Rate`. Generalo in Customer Journey Analytics come seconda metrica calcolata utilizzando tale formula.
-
-Customer Journey Analytics fornisce anche una metrica incorporata **[!UICONTROL Bounce Rate]**, ma la sua definizione predefinita è diversa: conta le sessioni in cui è stato registrato un solo evento, che è direzionalmente opposto alla definizione di GA4 per molti siti. Confrontando la percentuale di mancato recapito di GA4 con la metrica predefinita [!UICONTROL Percentuale di mancato recapito], anziché con il calcolo di `1 - Engagement Rate`, si ottengono numeri sostanzialmente diversi.
+In GA4, un mancato recapito è l&#39;inverso di una sessione attiva, quindi la frequenza di mancato recapito di GA4 è uguale a `1 - Engagement Rate`. Customer Journey Analytics non fornisce una metrica predefinita **[!UICONTROL Bounce Rate]**. Puoi configurare una definizione di metrica del tasso di mancato recapito per visualizzazione dati simile alla definizione di GA4.
 
 >[!TIP]
 >

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -63,7 +63,7 @@ In Analysis Workspace, applica un modello di attribuzione **[!UICONTROL Primo co
 
 1. Trascina la dimensione **[!UICONTROL Canale di marketing]** in una [[!UICONTROL tabella a forma libera]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md).
 2. Fare clic con il pulsante destro del mouse sull&#39;intestazione di una colonna di metriche e selezionare **[!UICONTROL Usa modello di attribuzione non predefinito]**.
-3. Seleziona **[!UICONTROL Primo contatto]** con un intervallo di lookback appropriato per l&#39;analisi.
+3. Select **[!UICONTROL Primo contatto]** con un intervallo di lookback appropriato per l&#39;analisi.
 
 In alternativa, utilizza il pannello [[!UICONTROL Attribuzione]](/help/analysis-workspace/c-panels/attribution.md) per un confronto affiancato delle prestazioni del canale di primo e ultimo contatto.
 
@@ -92,12 +92,12 @@ I rapporti di attribuzione di GA4 (in Advertising) mostrano come diversi canali 
 
 In Analysis Workspace, utilizza il pannello [[!UICONTROL Attribuzione]](/help/analysis-workspace/c-panels/attribution.md):
 
-1. Seleziona l&#39;icona Pannelli e trascina un pannello **[!UICONTROL Attribuzione]** nell&#39;area di lavoro.
+1. Select l&#39;icona Pannelli e trascinare un pannello **[!UICONTROL Attribuzione]** nell&#39;area di lavoro.
 2. Trascina la dimensione **[!UICONTROL Canale di marketing]** nella casella **[!UICONTROL Aggiungi Dimension]**.
 3. Trascina la metrica di conversione (ad esempio, un evento di acquisto) nella casella **[!UICONTROL Aggiungi metrica]**.
 4. Seleziona **[!UICONTROL Genera]**.
 
-Il [!UICONTROL pannello Attribuzione] genera una tabella di confronto dei modelli e una visualizzazione [!UICONTROL Flusso di canale] che mostra i percorsi principali seguiti dai visitatori prima della conversione. Seleziona **[!UICONTROL Aggiungi modello]** per confrontare più modelli di attribuzione contemporaneamente.
+Il [!UICONTROL pannello Attribuzione] genera una tabella di confronto dei modelli e una visualizzazione [!UICONTROL Flusso di canale] che mostra i percorsi principali seguiti dai visitatori prima della conversione. Select **[!UICONTROL Aggiungi modello]** per confrontare più modelli di attribuzione contemporaneamente.
 
 +++
 
@@ -168,7 +168,7 @@ Il rapporto percorso acquisti di GA4 mostra come gli utenti passano attraverso i
 
 In Analysis Workspace, utilizza la visualizzazione [**[!UICONTROL Abbandono]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una visualizzazione **[!UICONTROL Abbandono]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una visualizzazione **[!UICONTROL Abbandono]** nell&#39;area di lavoro.
 2. Individua la dimensione **[!UICONTROL Pagina]** ed espandila per visualizzare i singoli valori di pagina.
 3. Trascina il primo passaggio di funnel (ad esempio, una pagina di prodotto) nel primo slot **[!UICONTROL Aggiungi punto di contatto]**.
 4. Continua ad aggiungere punti di contatto per ogni passaggio.
@@ -207,7 +207,7 @@ Il rapporto Panoramica sul mantenimento di GA4 combina diverse visualizzazioni d
 
 **Mantenimento nel tempo**: utilizza la visualizzazione [**[!UICONTROL Tabella coorte]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una **[!UICONTROL Tabella coorte]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una **[!UICONTROL Tabella coorte]** nell&#39;area di lavoro.
 2. Trascina la metrica **[!UICONTROL Persone]** nei campi Criteri di inclusione e Criteri di ritorno, quindi seleziona **[!UICONTROL Genera]**.
 
 La [!UICONTROL Tabella coorte] raggruppa le persone in base al periodo iniziale e tiene traccia del comportamento di ritorno nei periodi successivi. I criteri di inclusione, ritorno e granularità sono tutti configurabili.
@@ -266,7 +266,7 @@ L’esplorazione Funnel di GA4 definisce una sequenza di passaggi e misura il co
 
 In Analysis Workspace, utilizza la visualizzazione [**[!UICONTROL Abbandono]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una visualizzazione **[!UICONTROL Abbandono]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una visualizzazione **[!UICONTROL Abbandono]** nell&#39;area di lavoro.
 2. Trascina la dimensione, la metrica o il segmento che rappresenta il primo passaggio nel primo slot **[!UICONTROL Aggiungi punto di contatto]**.
 3. Continua ad aggiungere un punto di contatto per ogni passaggio successivo della sequenza.
 
@@ -280,7 +280,7 @@ L’esplorazione del percorso di GA4 (Universal Analytics denominato Flusso uten
 
 In Analysis Workspace, utilizza la visualizzazione [**[!UICONTROL Flusso]**](/help/analysis-workspace/visualizations/c-flow/flow.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una visualizzazione **[!UICONTROL Flusso]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una visualizzazione **[!UICONTROL Flusso]** nell&#39;area di lavoro.
 2. Trascina un valore dalla dimensione su cui desideri tracciare il percorso (ad esempio, un valore di **[!UICONTROL Pagina]** o **[!UICONTROL Tipo evento]**) al centro del flusso.
 3. La visualizzazione mostra cosa hanno fatto gli utenti prima e dopo quel punto.
 
@@ -294,7 +294,7 @@ L’esplorazione della sovrapposizione dei segmenti di GA4 mostra come si inters
 
 In Analysis Workspace, utilizza la visualizzazione [**[!UICONTROL Venn]**](/help/analysis-workspace/visualizations/venn.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una visualizzazione **[!UICONTROL Venn]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una visualizzazione **[!UICONTROL Venn]** nell&#39;area di lavoro.
 2. Trascina fino a tre segmenti dal pannello Componenti nella visualizzazione.
 
 Il diagramma di Venn mostra le dimensioni delle intersezioni e la [[!UICONTROL tabella a forma libera]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md) sottostante mostra i dati sottostanti.
@@ -307,7 +307,7 @@ La funzione di esplorazione coorte di GA4 raggruppa gli utenti in base a una car
 
 In Analysis Workspace, utilizza la visualizzazione [**[!UICONTROL Tabella coorte]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md):
 
-1. Seleziona l&#39;icona Visualizzazioni e trascina una **[!UICONTROL Tabella coorte]** nell&#39;area di lavoro.
+1. Select l&#39;icona Visualizzazioni e trascinare una **[!UICONTROL Tabella coorte]** nell&#39;area di lavoro.
 2. Trascina la metrica **[!UICONTROL Persone]** nei campi Inclusion (Criteri di inclusione) e Return Criteria (Criteri di ritorno).
 3. Seleziona **[!UICONTROL Genera]**.
 
@@ -404,7 +404,7 @@ In Analysis Workspace:
 
 **Percentuale di mancato recapito** di GA4 indica la percentuale di sessioni non utilizzate (meno di 10 secondi, nessun evento chiave, meno di 2 visualizzazioni di pagina). È l&#39;inverso di Livello di Coinvolgimento.
 
-Per impostazione predefinita, la metrica **[!UICONTROL Percentuale non recapitate]** di Customer Journey Analytics utilizza una definizione diversa ed è configurabile in base alla visualizzazione dati. Queste differenze producono numeri materialmente diversi che misurano comportamenti diversi.
+Customer Journey Analytics non fornisce una metrica predefinita **[!UICONTROL Bounce Rate]**. Puoi configurare una definizione di metrica del tasso di mancato recapito per visualizzazione dati.
 
 Per approssimare il tasso di mancato recapito di GA4 in Customer Journey Analytics, generare una metrica di tasso di coinvolgimento e invertirla con una seconda metrica calcolata definita come `1 - Engagement Rate`. Consulta [Sessioni impegnate](compare-data.md#engagement-rate) per la compilazione dettagliata.
 
