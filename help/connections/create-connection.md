@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # Creare o modificare una connessione {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ Tutti i set di dati e i tipi di set di dati hanno [dettagli e impostazioni gener
 
 #### Set di dati evento {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="Abilita filtro di riga"
->abstract="I filtri di riga determinano quali eventi vengono acquisiti in Customer Journey Analytics. Vengono acquisiti solo gli eventi che corrispondono alle regole di inclusione. Tutti gli altri eventi sono esclusi definitivamente e non sono disponibili per il reporting, la segmentazione o l’analisi in Customer Journey Analytics.<ul><li>Puoi creare fino a 10 filtri.</li><li> Le modifiche ai filtri si applicano solo ai nuovi dati acquisiti dopo la modifica e non hanno effetto retroattivo sui dati precedentemente acquisiti, né attivano una retrocompilazione storica.</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="Campo"
->abstract="Select un campo del set di dati da utilizzare per la condizione. Puoi utilizzare qualsiasi campo di qualsiasi tipo."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="Condizione"
->abstract="Seleziona un operatore. L’operatore viene utilizzato per convalidare il campo selezionato rispetto ai valori."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="Valori"
->abstract="Inserisci uno o più valori. Viene utilizzato il valore esatto della stringa. Utilizza una virgola per separare i valori. Ciascun valore separato da virgola viene considerato distinto ed è incluso nella condizione."
 
 Le impostazioni specifiche per un set di dati evento dipendono dal tipo di connessione.
 
@@ -791,43 +770,67 @@ Per un set di dati evento in una connessione basata su account, puoi specificare
 
 ##### Abilita filtro di riga
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="Abilita filtro di riga"
+>abstract="I filtri di riga determinano quali eventi vengono acquisiti in Customer Journey Analytics. Vengono acquisiti solo gli eventi corrispondenti; tutti gli altri sono esclusi in modo permanente e non sono disponibili per il reporting, la segmentazione o l’analisi.<ul><li>Puoi creare fino a 10 filtri.</li><li> Le modifiche alle condizioni si applicano solo ai nuovi dati e non influiscono retroattivamente sui dati precedentemente acquisiti o attivano una retrocompilazione cronologica.</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="Campo"
+>abstract="Select un campo del set di dati da utilizzare per la condizione. Puoi utilizzare qualsiasi campo di qualsiasi tipo."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="Condizione"
+>abstract="Seleziona un operatore. L’operatore viene utilizzato per convalidare il campo selezionato rispetto ai valori."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="Valori"
+>abstract="Inserisci uno o più valori. Viene utilizzato il valore esatto della stringa. Utilizza una virgola per separare i valori. Ciascun valore separato da virgola viene considerato distinto ed è incluso nella condizione."
+
+Il filtro righe limita la quantità di dati acquisiti da un set di dati evento, il che limita i dati disponibili nel contenitore di eventi di Customer Journey Analytics per il reporting e l’analisi. Considera il filtro delle righe quando non desideri che dati specifici provenienti da un set di dati evento siano disponibili in Customer Journey Analytics.
+
 {{release-limited-testing-section}}
 
 Per determinare quali eventi vengono acquisiti in Customer Journey Analytics, abilita il filtro delle righe. Vengono acquisiti solo gli eventi che corrispondono alle tue condizioni. Tutti gli altri eventi sono esclusi definitivamente e non sono disponibili per il reporting, la segmentazione o l’analisi in Customer Journey Analytics.
 
 * Puoi creare fino a 10 condizioni.
-* Le modifiche alle condizioni nel filtro delle righe si applicano solo ai nuovi dati acquisiti dopo la modifica e non influiscono retroattivamente sui dati precedentemente acquisiti o attivano una retrocompilazione cronologica.
+* Le modifiche alle condizioni nel filtro delle righe si applicano solo ai nuovi dati acquisiti dopo la modifica e non influiscono sui dati precedenti né attivano una retrocompilazione cronologica.
 
 >[!CAUTION]
 >
 >Utilizza con attenzione il filtro delle righe. Le righe escluse durante l’acquisizione non possono essere recuperate rimuovendo il filtro. Il recupero dei dati storici esclusi richiede una retrocompilazione completa.
 >
 
+Per abilitare il filtro righe, selezionare **[!UICONTROL Abilita filtro righe]**. È quindi possibile aggiungere, modificare, combinare ed eliminare le condizioni.
+
+![Abilita filtro righe](./assets/enable-row-filtering.png)
+
+* Per aggiungere una condizione:
+
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
+  1. Fornisci i dettagli della condizione.
+     1. Per selezionare un campo dai dati dell&#39;evento, utilizzare il menu a discesa **[!UICONTROL Campo]**. Tutti i campi definiti nello schema associato al set di dati dell’evento sono disponibili per la selezione.
+     1. Per selezionare un operatore, utilizzare il menu a discesa **[!UICONTROL Operatore]**. Puoi scegliere tra:
+        * **[!UICONTROL È uguale a]**. Includi righe in cui il campo selezionato è uguale al valore specificato.
+        * **[!UICONTROL È uguale a qualsiasi di]**. Includi righe in cui il campo selezionato è uguale a uno qualsiasi dei valori specificati.
+        * **[!UICONTROL Non è uguale a]**. Includi righe in cui il campo selezionato non è uguale al valore specificato.
+        * **[!UICONTROL Non è uguale a nessuno di]**. Includi righe in cui il campo selezionato non è uguale a nessuno dei valori specificati.
+     1. Inserisci uno o più valori. Vengono utilizzati i valori stringa esatti. Utilizzare una virgola (`,`) per separare i valori. Ciascun valore separato da virgola viene considerato distinto ed è incluso nella condizione. Un ![segno di spunta](/help/assets/icons/Checkmark.svg) verde indica un input valido.
+
+* Per eliminare una condizione:
+
+  * Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) nella condizione.
+
+* Per combinare le condizioni:
+
+  * Ogni condizione aggiuntiva è unita alla condizione precedente con un operatore: **[!UICONTROL AND]** o **[!UICONTROL OR]**. Select l’operatore per attivare o disattivare i valori.
+
 Dopo aver salvato la connessione, il filtro righe abilitato per qualsiasi set di dati evento viene applicato alle nuove righe acquisite da quel momento in poi. Le righe attualmente acquisite già in Customer Journey Analytics non vengono aggiornate.
 
 I dati storici acquisiti esistenti non vengono rielaborati automaticamente. Se è necessario applicare le condizioni di filtro delle righe ai dati storici, è necessaria una retrocompilazione del set di dati. Per il momento, i backfill storici richiedono l’assistenza del team Engineering e i clienti non possono avviare direttamente i backfill storici.
-
-
-![Abilita filtro righe](./assets/enable-row-filtering.png)
-Per aggiungere una condizione:
-
-1. Seleziona ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
-1. Fornisci i dettagli della condizione.
-   1. Per selezionare un campo dai dati dell&#39;evento, utilizzare il menu a discesa **[!UICONTROL Campo]**. Tutti i campi definiti nello schema associato al set di dati dell’evento sono disponibili per la selezione.
-   1. Per selezionare un operatore, utilizzare il menu a discesa **[!UICONTROL Operatore]**. Puoi scegliere tra:
-      * **[!UICONTROL È uguale a]**. Includi righe in cui il campo selezionato è uguale al valore specificato.
-      * **[!UICONTROL È uguale a qualsiasi di]**. Includi righe in cui il campo selezionato è uguale a uno qualsiasi dei valori specificati.
-      * **[!UICONTROL Non è uguale a]**. Includi righe in cui il campo selezionato non è uguale al valore specificato.
-      * **[!UICONTROL Non è uguale a nessuno di]**. Includi righe in cui il campo selezionato non è uguale a nessuno dei valori specificati.
-   1. Inserisci uno o più valori. Vengono utilizzati i valori stringa esatti. Utilizzare una virgola (`,`) per separare i valori. Ciascun valore separato da virgola viene considerato distinto ed è incluso nella condizione. Un ![segno di spunta](/help/assets/icons/Checkmark.svg) verde indica un input valido.
-
-Per eliminare una condizione:
-
-* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) nella condizione.
-
-Per combinare le condizioni:
-
-* Ogni condizione aggiuntiva è unita alla condizione precedente con un operatore: **[!UICONTROL AND]** o **[!UICONTROL OR]**. Select l’operatore per attivare o disattivare i valori.
 
 #### Set di dati di profilo
 
@@ -998,7 +1001,7 @@ Per visualizzare una mappa delle relazioni tra i set di dati inclusi nella conne
 
 ![Mappa connessione](assets/connectionmap.png)
 
-Questa mappa consente di comprendere meglio come è stata definita la connessione. E come hai impostato la relazione tra i set di dati evento, profilo, ricerca e riepilogo, utilizzando contenitori e identificatori.
+Questa mappa ti aiuta a capire come hai definito la connessione. E come hai impostato la relazione tra i set di dati evento, profilo, ricerca e riepilogo, utilizzando contenitori e identificatori.
 
 
 ## Utilizzo di campi numerici come chiavi e valori di ricerca {#numeric}
