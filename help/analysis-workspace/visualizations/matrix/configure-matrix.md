@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '2073'
-ht-degree: 9%
+source-wordcount: '2077'
+ht-degree: 8%
 ---
 
 # Configurare una visualizzazione a matrice
 
-La visualizzazione della matrice è una griglia di valori che mostra in che modo gli elementi dimensionali di due dimensioni si sovrappongono o si correlano tra loro. Ogni cella mostra l’intersezione dell’elemento dimensione della riga con quello dell’elemento dimensione della colonna.
+La visualizzazione della matrice è una griglia di valori che mostra in che modo gli elementi dimensionali di due dimensioni si sovrappongono o si correlano tra loro. Ogni cella mostra l’intersezione di un elemento dimensione riga con un elemento dimensione colonna.
 
 ![Visualizzazione matrice](assets/matrix-overview.png)
 
@@ -54,7 +54,7 @@ Consulta [Panoramica matrice](/help/analysis-workspace/visualizations/matrix/mat
 
    | Campo | Funzione |
    |---------|----------|
-   | [!UICONTROL **Tipo di matrice**] | Se la visualizzazione della matrice mostra il conteggio di sovrapposizione o la forza di correlazione. Alcune impostazioni sono disponibili solo per un tipo.<ul><li>[!UICONTROL **Conteggio sovrapposizioni**]: ogni cella mostra la sovrapposizione tra l&#39;elemento dimensione riga e l&#39;elemento dimensione colonna, come valore della metrica selezionata.</li><li>[!UICONTROL **Forza di correlazione**]: in ogni cella viene mostrata la correlazione nel tempo tra la metrica selezionata per l&#39;elemento dimensione riga e l&#39;elemento dimensione colonna.</li></ul><p>Per ulteriori informazioni, vedere [Comprendere il conteggio delle sovrapposizioni e la forza di correlazione](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
+   | [!UICONTROL **Tipo di matrice**] | Se la visualizzazione della matrice mostra il conteggio di sovrapposizione o la forza di correlazione. Alcune impostazioni sono disponibili solo per un tipo.<ul><li>[!UICONTROL **Conteggio sovrapposizioni**]: ogni cella mostra la sovrapposizione tra l&#39;elemento dimensione riga e l&#39;elemento dimensione colonna, come valore della metrica selezionata.</li><li>[!UICONTROL **Forza di correlazione**]: ogni cella mostra la tendenza nel tempo dell&#39;elemento dimensione riga e dell&#39;elemento dimensione colonna per la metrica selezionata.</li></ul><p>Per ulteriori informazioni, vedere [Comprendere il conteggio delle sovrapposizioni e la forza di correlazione](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **Dimensione riga**] | Dimensione i cui elementi vengono visualizzati come righe nella matrice. |
    | [!UICONTROL **Dimensione colonna**] | Dimensione i cui elementi vengono visualizzati come colonne nella matrice. <p>Se selezioni la stessa dimensione sia per la dimensione riga che per la dimensione colonna, la visualizzazione Matrice confronta gli elementi dimensionali tra loro. Ad esempio, se entrambe le dimensioni sono _Tipo dispositivo_, ogni cella mostra la sovrapposizione o la correlazione tra due tipi di dispositivi, ad esempio _Telefono cellulare_ e _Tablet_. I valori sopra e sotto la diagonale si riflettono a vicenda.</p> |
    | [!UICONTROL **Metrica**] | La metrica visualizzata da ogni cella per la combinazione del relativo elemento dimensione riga e elemento dimensione colonna.<ul><li>**Conteggio sovrapposizioni:** La metrica viene calcolata per le persone, le sessioni o gli eventi (a seconda del contenitore) che avevano sia l&#39;elemento dimensione riga che l&#39;elemento dimensione colonna. Con il contenitore Persona o Sessione, sono inclusi tutti gli eventi di tali persone o sessioni, inclusi gli eventi con altri elementi dimensionali. Per contare le persone o le sessioni, scegliere _Persone_ o _Sessioni_.</li><li>**Forza di correlazione:** La metrica presenta tendenze nel tempo per ogni elemento dimensione.</li></ul><p>Per ulteriori informazioni, vedere [Comprendere il conteggio delle sovrapposizioni e la forza di correlazione](#understand-overlap-count-and-correlation-strength).</p> |
@@ -62,7 +62,7 @@ Consulta [Panoramica matrice](/help/analysis-workspace/visualizations/matrix/mat
 
 1. (Facoltativo) Scegli gli elementi dimensionali da visualizzare come righe o colonne. Per impostazione predefinita, la visualizzazione della matrice mostra gli elementi dimensionali con i valori più alti per la metrica selezionata. Per visualizzare invece elementi dimensionali specifici o solo elementi dimensionali che corrispondono a una ricerca:
 
-   1. Select l&#39;icona **Filtro** ![Filtro](/help/assets/icons/Filter.svg) accanto ai campi [!UICONTROL **Dimensione riga**] o [!UICONTROL **Dimensione colonna**]. L&#39;icona viene visualizzata dopo aver selezionato una quota. Non è disponibile per le dimensioni temporali, ad esempio _Giorno_ o _Settimana_.
+   1. Select l&#39;icona **Filtro** ![Filtro](/help/assets/icons/Filter.svg) accanto al campo [!UICONTROL **Dimensione riga**] o al campo [!UICONTROL **Dimensione colonna**]. L&#39;icona viene visualizzata dopo aver selezionato una quota. Non è disponibile per le dimensioni temporali, ad esempio _Giorno_ o _Settimana_.
 
    1. Nella finestra di dialogo [!UICONTROL **Ricerca**] immettere una parola o una frase in [!UICONTROL **Parola o frase di ricerca**].
 
@@ -99,7 +99,7 @@ Consulta [Panoramica matrice](/help/analysis-workspace/visualizations/matrix/mat
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Conteggio delle sovrapposizioni rispetto al grado di correlazione"
->abstract="<p>**Conteggio sovrapposizioni** è il valore della metrica selezionata per persone, sessioni o eventi (a seconda del contenitore) che avevano sia l&#39;elemento dimensione riga che l&#39;elemento dimensione colonna. Per persone e sessioni, questo include tutti i loro eventi, non solo gli eventi con quei due elementi dimensionali.</p><p>Il **grado di correlazione** è una correlazione lineare, da -1 a +1, che indica quanto strettamente la metrica per i due elementi della dimensione varia insieme nel tempo. Un valore pari a +1 indica che aumentano e diminuiscono insieme, 0 indica che non esiste alcuna relazione e -1 indica che si muovono in direzioni opposte. Il grado di correlazione viene calcolato separatamente rispetto alla sovrapposizione, quindi gli elementi dimensionali con una scarsa sovrapposizione possono avere comunque una forte correlazione.</p>"
+>abstract="<p>**Conteggio sovrapposizioni** è il valore della metrica selezionata per persone, sessioni o eventi (a seconda del contenitore) che avevano sia l&#39;elemento dimensione riga che l&#39;elemento dimensione colonna. Per persone e sessioni, questo include tutti i loro eventi, non solo gli eventi con quei due elementi dimensionali.</p><p>**La forza di correlazione** è una correlazione lineare, da -1 a +1, che indica la vicinanza nel tempo tra i due elementi dimensionali per la metrica. Un valore pari a +1 indica che aumentano e diminuiscono insieme, 0 indica che non esiste alcuna relazione e -1 indica che si muovono in direzioni opposte. Il grado di correlazione viene calcolato separatamente rispetto alla sovrapposizione, quindi gli elementi dimensionali con una scarsa sovrapposizione possono avere comunque una forte correlazione.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -107,7 +107,7 @@ Quando [crei una visualizzazione della matrice](#build-a-matrix-visualization), 
 
 * [!UICONTROL **Conteggio sovrapposizioni**]: mostra il livello di sovrapposizione esistente per ogni elemento dimensione riga con ogni elemento dimensione colonna all&#39;interno del contenitore selezionato. Ogni cella mostra il valore della metrica selezionata per le persone, le sessioni o gli eventi (a seconda del contenitore) che avevano sia l’elemento dimensione riga che l’elemento dimensione colonna. Con il contenitore Persona o Sessione, sono inclusi tutti gli eventi di tali persone o sessioni, inclusi gli eventi con altri elementi dimensionali. Per modificare le persone, le sessioni o gli eventi da considerare come sovrapposizioni, modificare l&#39;impostazione [!UICONTROL **Contenitore**]. Per ulteriori informazioni, vedere [Creare una visualizzazione della matrice](#build-a-matrix-visualization).
 
-* [!UICONTROL **Intensità di correlazione**]: mostra con quale precisione la metrica selezionata per ogni elemento dimensione riga e per ogni elemento dimensione colonna si sposta insieme nell&#39;intervallo di date del pannello, come correlazione lineare da -1 a +1. Un valore pari a +1 indica che i due elementi dimensionali si alzano e cadono sempre insieme, 0 significa che non c’è alcuna relazione e -1 significa che si muovono sempre in direzioni opposte. La forza di correlazione viene calcolata separatamente dalla sovrapposizione, pertanto gli elementi dimensionali con poca sovrapposizione possono avere ancora una forte correlazione. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+* [!UICONTROL **Intensità di correlazione**]: mostra con quale precisione ogni elemento dimensione riga e ogni elemento dimensione colonna si spostano insieme nell&#39;intervallo di date del pannello per la metrica selezionata, come correlazione lineare da -1 a +1. Un valore pari a +1 indica che i due elementi dimensionali si alzano e cadono sempre insieme, 0 significa che non c’è alcuna relazione e -1 significa che si muovono sempre in direzioni opposte. La forza di correlazione viene calcolata separatamente dalla sovrapposizione, pertanto gli elementi dimensionali con poca sovrapposizione possono avere ancora una forte correlazione. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
   La correlazione viene calcolata utilizzando la granularità temporale selezionata nell&#39;impostazione [!UICONTROL **Granularità correlazione**], che può influenzare il risultato. Ad esempio, i dati giornalieri in genere fluttuano più dei dati mensili, pertanto gli stessi due elementi dimensionali potrebbero mostrare una correlazione più debole con la granularità del giorno e una correlazione più forte con la granularità del mese. Per impostazione predefinita, la granularità si basa sull’intervallo di date del pannello, pertanto la modifica dell’intervallo di date può anche modificare l’intensità della correlazione. Per visualizzare la correlazione con una granularità diversa, modifica l&#39;impostazione [!UICONTROL **Granularità correlazione**]. Per ulteriori informazioni, vedere [Modifica impostazioni matrice](#edit-the-matrix-settings).
 
@@ -135,7 +135,7 @@ Dopo aver generato una visualizzazione Matrice, puoi modificarne le impostazioni
 
 Per modificare le impostazioni della matrice:
 
-1. In una visualizzazione a matrice, seleziona ![Modifica](/help/assets/icons/Edit.svg) accanto al sottotitolo nella parte superiore della visualizzazione. Il sottotitolo riepiloga le impostazioni correnti, ad esempio la metrica e le dimensioni.
+1. In una visualizzazione a matrice, seleziona l&#39;icona **Modifica** ![Modifica](/help/assets/icons/Edit.svg) accanto al sottotitolo nella parte superiore della visualizzazione. Il sottotitolo riepiloga le impostazioni correnti, ad esempio la metrica e le dimensioni.
 
 1. Modificare le impostazioni descritte in [Creare una visualizzazione della matrice](#build-a-matrix-visualization).
 
@@ -201,7 +201,7 @@ Per creare un segmento:
 
 1. Select [!UICONTROL **Crea segmento**].
 
-   Viene visualizzato il Generatore di segmenti. Nella sezione [!UICONTROL **Definition**], la definizione del segmento viene creata in base all&#39;elemento dimensione riga e all&#39;elemento dimensione colonna per la cella selezionata.
+   Viene aperto il Generatore di segmenti. Nella sezione [!UICONTROL **Definition**], la definizione del segmento viene creata in base all&#39;elemento dimensione riga e all&#39;elemento dimensione colonna per la cella selezionata.
 
 1. Specifica un titolo per il segmento e apporta eventuali altre modifiche. Per ulteriori informazioni sulla creazione di un segmento, consulta [Generatore di segmenti](/help/components/segments/seg-builder.md).
 

@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '1727'
+source-wordcount: '1816'
 ht-degree: 1%
 ---
 
@@ -37,7 +37,7 @@ ht-degree: 1%
 
 La visualizzazione della matrice in Analysis Workspace consente di visualizzare in che modo gli elementi dimensionali di due dimensioni si sovrappongono o si correlano tra loro.
 
-Gli elementi Dimension per una dimensione vengono visualizzati come righe (lungo l’asse Y), mentre gli elementi dimensione per l’altra dimensione vengono visualizzati come colonne (lungo l’asse X). Ogni cella che si interseca mostra i dati di sovrapposizione o di correlazione, basati sulla metrica scelta.
+Gli elementi Dimension per una dimensione vengono visualizzati come righe (lungo l’asse Y), mentre gli elementi dimensione per l’altra dimensione vengono visualizzati come colonne (lungo l’asse X). Ogni cella che si interseca mostra dati di sovrapposizione o dati di correlazione, in base alla metrica scelta.
 
 Ad esempio, la seguente visualizzazione della matrice mostra il conteggio di sovrapposizione degli eventi per i nomi dei dispositivi in base al codice del paese.
 
@@ -51,11 +51,11 @@ Ad esempio, la seguente visualizzazione della matrice mostra il conteggio di sov
 
 ## Funzioni chiave
 
-* **Confronta due dimensioni diverse**: scopri in che modo gli elementi dimensionali di una dimensione si relazionano con gli elementi di un&#39;altra dimensione.
+* **Confronta due dimensioni diverse**: scopri in che modo gli elementi dimensionali di una dimensione si relazionano con gli elementi dimensionali di un&#39;altra dimensione.
 
 * **Confrontare una dimensione con se stessa**: vedere le relazioni tra gli elementi dimensionali nella stessa dimensione.
 
-* **Scegli gli elementi dimensionali da confrontare**: per impostazione predefinita, gli elementi dimensionali con i valori metrici più alti sono inclusi nella matrice. In alternativa, puoi cercare gli elementi dimensionali specifici che desideri confrontare. Per ulteriori informazioni, vedere [Creare una visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization).
+* **Scegliere gli elementi dimensionali da confrontare**: per impostazione predefinita, gli elementi dimensionali con i valori metrici più elevati sono inclusi nella matrice. In alternativa, puoi cercare gli elementi dimensionali specifici che desideri confrontare. Per ulteriori informazioni, vedere [Creare una visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization).
 
 * **Sovrapposizione**: visualizza il valore della metrica scelta per le persone, le sessioni o gli eventi che includono sia un elemento dimensione riga che un elemento dimensione colonna. Per ulteriori informazioni, vedere [Comprendere il conteggio delle sovrapposizioni e la forza di correlazione](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength).
 
@@ -67,19 +67,19 @@ Ad esempio, la seguente visualizzazione della matrice mostra il conteggio di sov
 
 ### Sovrapposizione
 
-Scegli [!UICONTROL **Conteggio sovrapposizioni**] quando generi la visualizzazione della matrice per trovare dove si trovano insieme gli elementi dimensionali.
+Scegliere [!UICONTROL **Conteggio sovrapposizioni**] quando si crea la visualizzazione della matrice per individuare la posizione in cui si trovano gli elementi dimensionali all&#39;interno del contenitore selezionato.
 
 | Insight | Esempi | Configurazione matrice |
 |---------|----------|---------|
-| Trovate le serie e gli spazi vuoti tra due dimensioni. | <ul><li>Quali campagne ottengono buoni risultati in alcune aree geografiche ma non in altre?</li><li>Quali tipi di contenuto hanno prestazioni migliori su ciascun tipo di dispositivo?</li></ul> | Ad esempio, quando [configuri la visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), puoi utilizzare i seguenti componenti e valori per vedere quali campagne funzionano bene in alcune aree geografiche ma non in altre:<ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Campagna_</li><li>[!UICONTROL **Dimensione colonna**]: _Area geografica_</li><li>[!UICONTROL **Metrica**]: _Ordini_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Sessione**]</li></ul><p>Ogni cella mostra gli ordini delle sessioni che includevano sia la campagna che l’area. Confronta le celle nella riga di una campagna per visualizzare le aree in cui la campagna ha prestazioni buone o cattive.</p> |
 | Analizza quali prodotti vengono acquistati o visualizzati insieme. | <ul><li>Quali prodotti vengono acquistati insieme nello stesso ordine?</li><li>Quali coppie di prodotti vengono visualizzate, aggiunte al carrello o acquistate dalle stesse persone in qualsiasi combinazione?</li></ul> | Ad esempio, quando [configuri la visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), puoi utilizzare i seguenti componenti e valori per vedere quali prodotti vengono acquistati insieme nello stesso ordine:<ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Nome prodotto_</li><li>[!UICONTROL **Dimensione colonna**]: _Nome prodotto_</li><li>[!UICONTROL **Metrica**]: _Ordini_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Evento**]</li></ul><p>Ogni cella mostra il numero di ordini che includevano entrambi i prodotti.</p><p>Per vedere con quali coppie di prodotti interagiscono le stesse persone, utilizza _Persone_ come metrica e [!UICONTROL **Persona**] come contenitore. Ogni cella mostra il numero di persone che avevano entrambi i prodotti in uno qualsiasi dei loro eventi, ad esempio visualizzando un prodotto e acquistando l’altro.</p> |
-| Analizzare il comportamento tra canali diversi. | <ul><li>Quante persone provengono da ogni combinazione di canali di marketing?</li><li>Quante persone utilizzano ogni combinazione di dispositivi o origini dati, ad esempio un telefono cellulare e un tablet?</li></ul> | Ad esempio, quando [configuri la visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), puoi utilizzare i seguenti componenti e valori per vedere quante persone provengono da ogni combinazione di canali di marketing:<ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Canale marketing_</li><li>[!UICONTROL **Dimensione colonna**]: _Canale marketing_</li><li>[!UICONTROL **Metrica**]: _Persone_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Persona**]</li></ul><p>Ogni cella mostra il numero di persone provenienti da entrambi i canali di marketing.</p> |
+| Analizzare il comportamento tra canali diversi. | <ul><li>Quante persone provengono da ogni combinazione di canali di marketing?</li><li>Quante persone utilizzano ogni combinazione di dispositivi o origini dati (ad esempio un telefono cellulare e un tablet) nella stessa sessione?</li></ul> | Ad esempio, quando [configuri la visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), puoi utilizzare i seguenti componenti e valori per vedere quante persone provengono da ogni combinazione di canali di marketing:<ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Canale marketing_</li><li>[!UICONTROL **Dimensione colonna**]: _Canale marketing_</li><li>[!UICONTROL **Metrica**]: _Persone_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Persona**]</li></ul><p>Ogni cella mostra il numero di persone provenienti da entrambi i canali di marketing.</p><p>Puoi utilizzare i componenti e i valori seguenti per vedere quante persone utilizzano ciascuna combinazione di dispositivi o origini dati (ad esempio un telefono cellulare e un tablet) all’interno della stessa sessione:</p> <ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Dispositivo_</li><li>[!UICONTROL **Dimensione colonna**]: _Dispositivo_</li><li>[!UICONTROL **Metrica**]: _Persone_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Sessione**]</li></ul> <p>Ogni cella mostra il numero di persone che hanno utilizzato entrambi i dispositivi nella stessa sessione.</p> |
+| Trovate le serie e gli spazi vuoti tra due dimensioni. | <ul><li>Quali campagne ottengono buoni risultati in alcune aree geografiche ma non in altre?</li><li>Quali tipi di contenuto hanno prestazioni migliori su ciascun tipo di dispositivo?</li></ul> | Ad esempio, quando [configuri la visualizzazione della matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), puoi utilizzare i seguenti componenti e valori per vedere quali campagne funzionano bene in alcune aree geografiche ma non in altre:<ul><li>[!UICONTROL **Tipo di matrice**]: [!UICONTROL **Conteggio sovrapposizioni**]</li><li>[!UICONTROL **Dimensione riga**]: _Campagna_</li><li>[!UICONTROL **Dimensione colonna**]: _Area geografica_</li><li>[!UICONTROL **Metrica**]: _Ordini_</li><li>[!UICONTROL **Contenitore**]: [!UICONTROL **Sessione**]</li></ul><p>Ogni cella mostra gli ordini delle sessioni che includevano sia la campagna che l’area. Confronta le celle nella riga di una campagna per visualizzare le aree in cui la campagna ha prestazioni buone o cattive.</p> |
 
 {style="table-layout:auto"}
 
 ### Correlazione
 
-Scegli [!UICONTROL **Forza di correlazione**] quando crei la visualizzazione della matrice per trovare elementi dimensionali le cui linee di tendenza si spostano insieme o in direzioni opposte.
+Scegli [!UICONTROL **Forza di correlazione**] quando crei la visualizzazione della matrice per trovare elementi dimensionali le cui linee di tendenza si spostano insieme o in direzioni opposte. Puoi fare clic con il pulsante destro del mouse su qualsiasi cella della visualizzazione per [visualizzare i dati di tendenza](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#view-trend-data).
 
 | Insight | Esempi | Configurazione matrice |
 |---------|----------|---------|
@@ -93,7 +93,7 @@ Scegli [!UICONTROL **Forza di correlazione**] quando crei la visualizzazione del
 
 ## Scegli tra visualizzazioni a matrice, tabella a forma libera, Venn o a dispersione
 
-La visualizzazione della matrice ha analogie con [l&#39;utilizzo di più colonne di dimensione in una tabella a forma libera](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), la [visualizzazione Venn](/help/analysis-workspace/visualizations/venn.md) e la [visualizzazione a dispersione](/help/analysis-workspace/visualizations/scatterplot.md). Ogni visualizzazione mostra la correlazione tra i componenti, ma le differenze riguardano i componenti utilizzati e il modo in cui visualizzano i risultati.
+La visualizzazione della matrice ha analogie con [l&#39;utilizzo di più colonne di dimensione in una tabella a forma libera](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), la [visualizzazione Venn](/help/analysis-workspace/visualizations/venn.md) e la [visualizzazione a dispersione](/help/analysis-workspace/visualizations/scatterplot.md). Tutte queste visualizzazioni mostrano la correlazione tra i componenti, ma differiscono nei componenti utilizzati e nel modo in cui visualizzano i risultati.
 
 ### Quando utilizzare ciascuna visualizzazione
 
