@@ -810,7 +810,7 @@ Per abilitare il filtro righe, selezionare **[!UICONTROL Abilita filtro righe]**
 
 * Per aggiungere una condizione:
 
-  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
+  1. Seleziona ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Aggiungi condizione]**.
   1. Fornisci i dettagli della condizione.
      1. Per selezionare un campo dai dati dell&#39;evento, utilizzare il menu a discesa **[!UICONTROL Campo]**. Tutti i campi definiti nello schema associato al set di dati dell’evento sono disponibili per la selezione.
      1. Per selezionare un operatore, utilizzare il menu a discesa **[!UICONTROL Operatore]**. Puoi scegliere tra:
